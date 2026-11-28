@@ -1,117 +1,117 @@
 {
-  "lastUpdated": "2026-11-28T14:59:48.927Z",
+  "lastUpdated": "2026-11-28T23:19:34.359Z",
   "ticker": [
-    "India bottled water crackdown expands",
-    "Global fashion brands shift to India",
-    "US bank failure closes United Fidelity",
-    "Chinese military tests Taiwan tactics",
-    "Public sector bank profits soar"
+    "US Black Friday Online Spend Hits Record $13.1B",
+    "Magnitude 5.0 Earthquake Rattles Los Angeles Area",
+    "India Defeats China to Win Women's Asian Hockey Crown",
+    "Netanyahu Appeals to Rival Eisenkot Amid Coalition Risks",
+    "Pakistan Celebrates First Astronaut Aboard Chinese Craft"
   ],
   "articles": [
     {
-      "headline": "India Expands Bottled Water Crackdown Over Bacteria Found",
-      "brief": "Authorities in India have widened their bottled-water crackdown after fresh testing of Bisleri samples detected bacterial contamination, raising significant public health and regulatory concerns across the domestic beverage manufacturing sector.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
-      "dateLocation": "2026-11-28 | Reuters"
+      "headline": "US Black Friday Online Spend Reaches $13.1 Billion",
+      "brief": "US online consumer spending for Black Friday surged by 11% to reach a record-breaking $13.1 billion, driven by robust e-commerce engagement and shifting retail habits across digital platforms.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5",
+      "dateLocation": "November 28, 2026 | Reuters"
     },
     {
-      "headline": "Volkswagen Pulls Rivals Into Massive India Tax Fight",
-      "brief": "Volkswagen has reportedly drawn rival German automakers Mercedes-Benz and BMW into an escalating 1.2 billion dollar tax dispute in India, complicating the regulatory landscape for luxury automotive giants operating within the South Asian market.",
+      "headline": "8th Pay Commission Report Warns of Fiscal Strain",
+      "brief": "A new economic report warns that implementing the 8th Pay Commission could elevate central government expenditures by ₹3 lakh crore in fiscal 2028, complicating national fiscal deficit reduction targets.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmMzM2R4OXZYcTVXODQ1TnFvVldUOGtBQmhhV1lHS29wOThxUmpDRXVBTHhfZDY3d1QxZF9rTmlVTU5PQXhVWDlSdWtTUHBCOTlVbmlRLUhpWW9aTUFURUN5WHhMOGtMV0hHUGY0QjZIbVROOExQNUlMU21YU0hYUktmcGo0RU5DNGl4Uy1RTnBkOEVYV3lSSzZYZ1lfM094U2JJTnhadm43aFlNZGtvb0MxOXFESVk?oc=5",
-      "dateLocation": "2026-11-28 | Reuters"
+      "sourceUrl": "https://www.livemint.com/news/india/8th-pay-commission-centres-expenditure-in-fy28-may-rise-by-3-lakh-crore-warns-a-report-what-did-it-reveal-11795879825707.html",
+      "dateLocation": "November 28, 2026 | LiveMint"
     },
     {
-      "headline": "Global Fashion Brands Shift Orders to India From Bangladesh",
-      "brief": "Amid ongoing unrest in Bangladesh, international fashion and apparel brands are actively reallocating their manufacturing orders to India, seeking supply chain stability and consistent output across the subcontinent.",
+      "headline": "Magnitude 5.0 Earthquake Strikes Los Angeles",
+      "brief": "A magnitude 5.0 earthquake rattled the Los Angeles area on Saturday morning, triggering phone alerts and minor shaking, though local fire departments reported no immediate structural damage or injuries.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
+      "dateLocation": "November 29, 2026 | The Hindu"
+    },
+    {
+      "headline": "Netanyahu Makes Unity Appeal to Rival Eisenkot",
+      "brief": "Facing potential loss of power in parliament, Israeli Prime Minister Benjamin Netanyahu reached out to political rival Eisenkot with a coalition and rotating premiership offer ahead of upcoming talks.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnZ056Z3ZHbzZZRmc?oc=5",
+      "dateLocation": "November 29, 2026 | Reuters"
+    },
+    {
+      "headline": "India Defeats China for Asian Hockey Title",
+      "brief": "The Indian women's hockey team defeated China 3-1 to successfully claim their third consecutive Women's Asian Champions Trophy title in a commanding performance on Saturday.",
+      "category": "sports",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
+      "dateLocation": "November 29, 2026 | Economic Times"
+    },
+    {
+      "headline": "New Bisleri Bottled-Water Sample Found With Bacteria",
+      "brief": "India's broader bottled-water quality crackdown expanded further after regulatory authorities discovered bacteria in a newly tested sample of Bisleri packaged drinking water.",
+      "category": "health",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1FjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
+      "dateLocation": "November 28, 2026 | Reuters"
+    },
+    {
+      "headline": "Pakistan Astronaut Joins Chinese Crewed Space Program",
+      "brief": "Pakistan leadership hailed its first national astronaut aboard a Chinese spacecraft, marking a historic milestone under bilateral cooperative space agreements signed between Islamabad and Beijing.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/world/pakistans-leaders-hail-first-astronaut-aboard-chinese-craft-proud-one-of-us-has-gone-in-space-11795882013645.html",
+      "dateLocation": "November 29, 2026 | LiveMint"
+    },
+    {
+      "headline": "Microsoft Faces Worker Backlash Over AI Buyouts",
+      "brief": "A group of Microsoft employees published an open letter utilizing CEO Satya Nadella's own words against him, protesting corporate buyout offers and demanding transparency in internal AI deployments.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-employees-use-satya-nadellas-own-words-in-open-letter-as-company-offers-buyouts-to-60000-staff-sends-reminder-to-ceo-everyone-is-a-stakeholder-in-/articleshow/136240658.cms",
+      "dateLocation": "November 29, 2026 | Times of India"
+    },
+    {
+      "headline": "Global Fashion Brands Shift Orders From Bangladesh",
+      "brief": "Amid ongoing local labor unrest, international apparel and fashion brands are actively shifting production and sourcing orders away from Bangladesh factories toward suppliers in India.",
       "category": "business",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw?oc=5",
-      "dateLocation": "2026-11-28 | Reuters"
+      "dateLocation": "November 28, 2026 | Reuters"
     },
     {
-      "headline": "Software Giant SAP Weighs Major Job Cuts Amid AI Shift",
-      "brief": "European software leader SAP is reportedly considering substantial workforce reductions as artificial intelligence rapidly transforms the tech sector, forcing traditional enterprise software giants to restructure their operational models.",
+      "headline": "SAP Flags Security Incident With Customer Data Secure",
+      "brief": "Enterprise software giant SAP reported a security network incident but confirmed preliminary investigations show no evidence of unauthorized access to confidential customer databases.",
       "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXlTRnczX1kzVVFWNmpBWWZscmx0cGVUUGNOMFctTUV5WmJVa1NrQ3N1NmFURDhfNUVEUXJiU09lc1NPV1UyUms1ZUdpMFMwZHdnaHcxcjJHdjBuQWRpZ2dwZ3ZVUUxBTU1fMHpLYl9pSExQOTVURGpSZ3JLazhwSVpWUkdJeGVsaElsZTNPVUY3N0JoUlVfcm5qbEhoQ2JYQ3lpWXBJU2g?oc=5",
-      "dateLocation": "2026-11-28 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN095Q1ozZFFLS1labVpzakhmSEJWeWljRVN2RmxUWlBPOUVvNU5kQVB0NVpOTmhDRjZndEw4RFJwMDd4cWVOWTR1djR1R1BfOEtyVUU3cUQ0a0ZqdTNlZUNJV1V1bXBNSkF2WUNLOUR2ejFqcTJXdlRYd0c3cHlsOUh2cndMWHNOczJjdG0xam9ULUhfU0hPaDJrbUFOWGp1SFJyaWxyNURyaHd1Q2kweGJ2N0trMHRPWVFlM0E1UEJBZWc?oc=5",
+      "dateLocation": "November 28, 2026 | Reuters"
     },
     {
-      "headline": "Armed Group Boards and Seizes Cargo Ship Off Yemen",
-      "brief": "Maritime security monitors report that an unidentified armed group has successfully boarded and taken control of a commercial cargo ship off the coast of Yemen, escalating security concerns along vital global shipping lanes.",
+      "headline": "British Pensions Department Hit by Cyberattack",
+      "brief": "The UK Department for Work and Pensions confirmed experiencing a cyberattack, though officials assured the public that welfare payments and core pension distributions remain unaffected.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmJza0RDY1R0YmlvRDBuNkxHYkRHc012MDVlS0stTzcwTVZuNGpTZ3dHZFI4UlFXekZlek1VbE1rYTV2OXhJRUdkLWZDa0dUX0NxNWVUb3FCY3dBSlc0T1Y5d0NHdjhmeXVvSTA4Sk1EamlUaTdYMXJoMHRNWm5TQXJTcWYxRi1qTy1mNzk5NkxQNlhyTTlsYzJNVExXNHBoamlfNTVGbXlkbWwwTkZYcFVpOWVRdXJZZEE?oc=5",
-      "dateLocation": "2026-11-28 | UKMTO via Reuters"
+      "sourceUrl": "https://www.livemint.com/news/world/british-pensions-department-hit-by-cyberattack-welfare-payments-unaffected-11795888936708.html",
+      "dateLocation": "November 29, 2026 | LiveMint"
     },
     {
-      "headline": "Chinese Military Tests New Landing Tactics Near Taiwan",
-      "brief": "The Chinese military has conducted coastal drills practicing specialized amphibious landing tactics targeting Taiwan, keeping regional defense forces on high alert amid persistent geopolitical tensions in the strait.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHU2ODhzTFRNUi1YM1VpRVZEZlg4MXFpaGxIZU5SZ2xxNVZFTWlFWHlITkJLNXhSendCb3RYckhpQkhqcDRVeDdRdVJWRl9WWnJWYlZvV2tMM1VaalU2SlRQQTRYNVZzc0Y2SVp0WmJKai1kN3NtSEU1MkxLSkhGN0M2TW9JOHFianYwZEtrNTE2NW81aGlLTWRpc18xd2hwUmI1XzdQVGxON0dJREhldE5R?oc=5",
-      "dateLocation": "2026-11-28 | Reuters"
-    },
-    {
-      "headline": "Nvidia Restricts Advanced Chip Shipments to Four Nations",
-      "brief": "Following updated U.S. export controls, semiconductor titan Nvidia has ordered manufacturing partners to immediately halt server chip shipments to Malaysia, Singapore, Thailand, and Indonesia to block unauthorized rerouting to China.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/less-than-a-week-after-jensen-huang-joining-back-as-ceo-nvidia-sends-message-to-manufacturing-partners-strict-instruction-says-stop-shipping-server-chips-to-four-countries/articleshow/136236984.cms",
-      "dateLocation": "2026-11-28 | Times of India"
-    },
-    {
-      "headline": "India Pushes Forward With Parliament Expansion and Women Quota",
-      "brief": "The Indian government is moving to revive legislation expanding parliamentary capacity and implementing a long-awaited 33 percent reservation for women, sparking fierce political debates among national parties regarding electoral boundaries.",
+      "headline": "Congress Faces Isolation Over Parliamentary Delimitation Bill",
+      "brief": "The Congress party found itself politically isolated after key INDIA bloc allies expressed divergent views and supported the central government's proposed parliamentary delimitation bill.",
       "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGVmSDBaZjd6MF8xcFA3WEZUTEItZ2sxLXVDaDVCbS03YUtRM2NWWGJkMnlLS2dJak11aGRucTJZREc2dE9heUt2bnV5NENmeS11SWRRbUtQaWdUeUpKV2V5VXZRdFRaUlJNUU9VZXpORmZVbGZjeWVKZXlEa3gzOU5Ha09lTERuMU5OSG56c1ljNXpPb0NkeG1Rbnd5aVR2eHFWZUxQU3l5N0lkdGFmb2o4aVlSRXB1dDlGdS1SRQ?oc=5",
-      "dateLocation": "2026-11-28 | Reuters"
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/congress-in-near-isolation-as-india-bloc-allies-take-divergent-path-on-bill/articleshow/136257319.cms",
+      "dateLocation": "November 29, 2026 | Times of India"
     },
     {
-      "headline": "United Fidelity Shuts Down in Largest US Bank Failure",
-      "brief": "U.S. federal regulators have closed Indiana-based United Fidelity Bank after determining the lender could no longer meet its obligations, marking the country's largest commercial bank failure in two years.",
+      "headline": "Consumer Forum Orders Groww to Refund Mutual Funds",
+      "brief": "A Bengaluru consumer disputes commission ordered digital investment platform Groww to issue an ₹11.85 lakh refund with interest after a user's mutual fund portfolio crashed during withdrawal attempts.",
       "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/us-news/united-fidelity-shut-in-biggest-us-bank-failure-in-two-years-11795867548511.html",
-      "dateLocation": "2026-11-28 | Livemint"
+      "sourceUrl": "https://www.livemint.com/news/bengaluru-woman-wins-11-85-lakh-refund-from-groww-after-mutual-fund-portfolio-crashes-during-withdrawal-attempt-11795877956883.html",
+      "dateLocation": "November 28, 2026 | LiveMint"
     },
     {
-      "headline": "Indian Public Sector Banks Post Record Aggregate Net Profit",
-      "brief": "India's public sector banks have announced a historic milestone, with their combined aggregate net profit surging to an unprecedented 1.09 lakh crore rupees, reflecting strong credit growth and improved asset quality.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/banking/finance/banking/public-sector-banks-aggregate-net-profit-soars-to-record-rs-1-09-lakh-cr/articleshow/136245915.cms",
-      "dateLocation": "2026-11-28 | Economic Times"
-    },
-    {
-      "headline": "Gukesh and Sindarov Battle to Deadlock in Chess Championship",
-      "brief": "Grandmasters Gukesh and Sindarov remain deadlocked at 1.5-1.5 after three consecutive high-intensity draws in the World Chess Championship matches hosted in Geneva, setting the stage for a tight tactical showdown.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/gukesh-sindarov-live-world-chess-championship-2026-geneva-game-4-live-score-latest-updates/article71754751.ece",
-      "dateLocation": "2026-11-28 | The Hindu"
-    },
-    {
-      "headline": "Mohun Bagan and East Bengal Renew Fierce ISL Rivalry",
-      "brief": "Indian Super League heavyweights Mohun Bagan and East Bengal are set to clash once again in a historic fixture, with East Bengal hunting for its maiden league victory over its crosstown adversaries.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/football/isl-bagan-east-bengal-set-to-renew-rivalry/article71755090.ece",
-      "dateLocation": "2026-11-28 | The Hindu"
-    },
-    {
-      "headline": "Political Showdown Escalates Over Proposed Delimitation Bill",
-      "brief": "Indian opposition leaders have criticized upcoming electoral delimitation proposals, accusing the ruling coalition of reshaping the political map for partisan advantage, while allied regional factions navigate shifting stances.",
-      "category": "politics",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/how-dmk-changed-its-stand-on-delimitation/articleshow/136246565.cms",
-      "dateLocation": "2026-11-28 | Economic Times"
-    },
-    {
-      "headline": "Mumbai Airport Shifts App-Based Cab Pickups to Ease Chaos",
-      "brief": "Mumbai International Airport has officially relocated Uber and Ola pickup zones to parking reorganisation areas, triggering mixed reactions from travelers grappling with initial confusion, long wait times, and cancellations.",
+      "headline": "Explosion at Eastern Afghanistan School Kills Ten",
+      "brief": "At least 10 people were killed and over 100 injured following an explosion at a middle school in eastern Afghanistan's Kunar province, reportedly linked to an adjacent mining storage depot.",
       "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/mumbai-airport-shifts-uber-ola-pickup-points-to-ease-congestion-passengers-report-hour-long-waits-and-cancellations-11795870634438.html",
-      "dateLocation": "2026-11-28 | Livemint"
+      "sourceUrl": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+      "dateLocation": "November 29, 2026 | The Hindu"
     },
     {
-      "headline": "Bombay High Court Orders Return of Property to Senior Citizen",
-      "brief": "In a landmark ruling protecting elder rights, the Bombay High Court ordered a couple to return a gifted flat to their 88-year-old father after he was forced to live in an old-age home, citing maintenance laws.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/88yearold-father-sent-to-old-age-home-after-gifting-flat-to-son-bombay-hc-orders-couple-to-return-property-11795864246360.html",
-      "dateLocation": "2026-11-28 | Livemint"
+      "headline": "India Women's Parliamentary Representation Stagnates at 14%",
+      "brief": "With women constituting nearly 49% of the population, civil advocates highlight that female representation in India's parliament currently stagnates at just 14%, ahead of projected quota expansions.",
+      "category": "health",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/women-are-49-of-india-but-only-14-of-parliament-now/articleshow/136257271.cms",
+      "dateLocation": "November 29, 2026 | Times of India"
     }
   ]
 }
