@@ -1,117 +1,96 @@
 {
-  "lastUpdated": "2026-11-29T05:30:00.759Z",
+  "lastUpdated": "2026-11-29T15:00:06.084Z",
   "ticker": [
-    "Netanyahu makes unity appeal to rival Eisenkot",
-    "US Black Friday online spend reaches record $13.1B",
-    "Bill Gates warns open-source AI risks critical infrastructure",
-    "Delhi air quality hits hazardous levels with AQI over 500",
-    "Magnitude 5 earthquake rattles Los Angeles area"
+    "Pakistan Deploys Troops in Saudi Arabia",
+    "Stalin Rebuffs Congress on Delimitation Bill",
+    "US Black Friday Online Spend Hits $13.1B",
+    "India Slams VW Import Claims As Misleading",
+    "Neutral Switzerland to Vote on Weapons Export"
   ],
   "articles": [
     {
-      "headline": "Netanyahu Proposes Unity Government and Leadership Transition",
-      "brief": "Israeli Prime Minister Benjamin Netanyahu has offered a major political compromise, proposing to step aside to let rival Gadi Eisenkot lead a unity government as his administration faces severe political pressure and risks losing power.",
-      "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
-      "dateLocation": "2026-11-29 | Jerusalem/Reuters"
-    },
-    {
-      "headline": "China Calls for Reunification Following Taiwan Local Elections",
-      "brief": "Beijing has reiterated its firm stance on Taiwan, issuing a renewed call for reunification and stating that the process cannot be stopped following the conclusion of local elections on the democratically governed island.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
-      "dateLocation": "2026-11-29 | Beijing/Reuters"
-    },
-    {
-      "headline": "US Black Friday Online Spending Climbs to Record $13.1 Billion",
-      "brief": "American consumers set a new shopping milestone this holiday season, pushing online spending on Black Friday up by 11% to reach an unprecedented high of $13.1 billion despite broader economic anxieties.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5",
-      "dateLocation": "2026-11-29 | New York/Reuters"
-    },
-    {
-      "headline": "Bill Gates Warns Open-Source AI Threatens Critical Infrastructure",
-      "brief": "Microsoft co-founder Bill Gates warned at a summit that open-source artificial intelligence models with safety guardrails removed pose a severe threat, potentially allowing malicious actors to target hospitals, financial institutions, and power grids.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-says-open-source-ai-can-now-break-the-software-that-runs-hospitals-banks-and-power-grids-warns-youre-going-to-see-a-dramatic-increase-in-/articleshow/136259749.cms",
-      "dateLocation": "2026-11-29 | London/Times of India"
-    },
-    {
-      "headline": "Magnitude 5.0 Earthquake Strikes Southern California Area",
-      "brief": "A preliminary magnitude 5.0 earthquake shook the Los Angeles area on Saturday morning, triggering emergency phone alerts, rattling household items, and causing brief operational disruptions at local transport hubs with no immediate major damage reported.",
-      "category": "general",
-      "sourceUrl": "https://www.thehindu.com/videos/shorts/magnitude-5-earthquake-hits-near-californias-manhattan-beach-usgs/article71756952.ece",
-      "dateLocation": "2026-11-29 | Los Angeles/The Hindu"
-    },
-    {
-      "headline": "Saudi Arabia Intercepts Missiles Following Claims on Riyadh Airport",
-      "brief": "Saudi air defenses successfully intercepted incoming missiles after Houthi forces claimed responsibility for targeted attacks directed at Riyadh's international airport and crucial regional energy infrastructure facilities.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
-      "dateLocation": "2026-11-29 | Riyadh/Reuters"
-    },
-    {
-      "headline": "India Expands Bottled Water Probe After Bisleri Contamination",
-      "brief": "Regulatory authorities in India have widened their nationwide crackdown on packaged drinking water brands following the discovery of bacterial contamination in new commercial samples tested from prominent brand Bisleri.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
-      "dateLocation": "2026-11-29 | New Delhi/Reuters"
-    },
-    {
-      "headline": "Volkswagen Pulls Rival Automakers into Major India Tax Dispute",
-      "brief": "Automotive giant Volkswagen has escalated a complex dispute by drawing competitors Mercedes-Benz and BMW into a massive $1.2 billion regulatory and tax battle currently unfolding within the Indian market.",
+      "headline": "India rejects Volkswagen's car parts import claim as misleading.",
+      "brief": "The Indian government has dismissed Volkswagen's defense regarding the import of car parts as misleading, escalating regulatory scrutiny on foreign automakers operating within the domestic market.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmMzM2R4OXZYcTVXODQ1TnFvVldUOGtBQmhhV1lHS29wOThxUmpDRXVBTHhfZDY3d1QxZF9rTmlVTU5PQXhVWDlSdWtTUHBCOTlVbmlRLUhpWW9aTUFURUN5WHhMOGtMV0hHUGY0QjZIbVROOExQNUlMU21YU0hYUktmcGo0RU5DNGl4Uy1RTnBkOEVYV3lSSzZYZ1lfM094U2JJTnhadm43aFlNZGtvb0MxOXFESVk?oc=5",
-      "dateLocation": "2026-11-29 | New Delhi/Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlBvZldRT0RzZXhpZ1hhMHRVOHB1Zy1tSkgxZDNHcVhHYzJTamZKM2dsV1JvSmQ2MmZseTl4NkZ6WG5GX2MxZUNhUDMwRGtDQVJWN3MyM2FYQzFKX3RERGNqSnBiU0RDNThjQmVvRW5WdTZUU001bGlHNTFVUUcyMTgtcmtjNXlwWWhyaHRRSlg3QzlaQm5iQ2c0RndCelpvNWV4Zw?oc=5",
+      "dateLocation": "2026-11-29 | Reuters"
     },
     {
-      "headline": "Delhi Air Quality Plummets to Hazardous Levels Above 500 AQI",
-      "brief": "Delhi's air quality deteriorated sharply over the weekend, registering a hazardous citywide Air Quality Index of 522, with specific urban pockets like Baljit Nagar spiking to an alarming 797, vastly exceeding safety limits.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/india/delhi-air-pollution-today-more-than-10-times-who-guideline-aqi-at-baljit-nagar-records-797-on-november-29-11795923451867.html",
-      "dateLocation": "2026-11-29 | New Delhi/Livemint"
+      "headline": "Pakistan military announces troop deployment to Saudi Arabia.",
+      "brief": "The Pakistani army has confirmed the formal deployment of military troops to Saudi Arabia under existing bilateral defense cooperation agreements, marking a significant strategic move in regional security alignments.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+      "dateLocation": "2026-11-29 | Reuters"
     },
     {
-      "headline": "Ukraine Restricts Critical Infrastructure Media Coverage Ahead of Winter",
-      "brief": "The Ukrainian government has enacted strict wartime media reporting regulations to prevent public coverage of structural damage to vital energy facilities, aiming to deny strategic intelligence to Russian forces before winter.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/europe/ukraine-restricts-media-coverage-of-russian-strikes-on-critical-infrastructure-ahead-of-winter/articleshow/136259941.cms",
-      "dateLocation": "2026-11-29 | Kyiv/Times of India"
+      "headline": "Houthis threaten Saudi Red Sea ports amid military response.",
+      "brief": "Yemen's Houthi movement has issued direct threats against Saudi Red Sea ports as a regional coalition escalates active military responses to secure vital maritime shipping lanes.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
+      "dateLocation": "2026-11-29 | Reuters"
     },
     {
-      "headline": "Jasprit Bumrah Breaks Long Test Wicket Drought Against New Zealand",
-      "brief": "Indian fast bowler Jasprit Bumrah successfully ended an extensive 292-ball wicketless streak in Test cricket by dismissing New Zealand captain Tom Latham and teammate Henry Nicholls during a crucial morning session.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/jasprit-bumrah-ends-292-ball-wicket-drought-in-new-zealand-unwanted-record-comes-to-an-end/articleshow/136259474.cms",
-      "dateLocation": "2026-11-29 | Christchurch/Times of India"
-    },
-    {
-      "headline": "Saudi Arabia Adjusts Vision 2030 Strategy to Curb Non-Essential Costs",
-      "brief": "Under mounting fiscal scrutiny, Saudi Arabia has announced strategic adjustments to its ambitious Vision 2030 framework, cutting back on non-essential expenditures to prioritize core economic projects and long-term financial stability.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/world/saudi-arabia-shifts-vision-2030-spending-curbs-non-essential-expenditure-heres-why-and-what-it-means-for-megaprojects-11795915472773.html",
-      "dateLocation": "2026-11-29 | Riyadh/Livemint"
-    },
-    {
-      "headline": "Samsung Electronics Prepares for Commercial Debut of First Humanoid Robot",
-      "brief": "Tech major Samsung Electronics is actively scaling up manufacturing and operational preparations for the official market debut of its proprietary humanoid robotic assistant, joining a competitive global automation sector.",
+      "headline": "Samsung Electronics prepares for its debut humanoid robot launch.",
+      "brief": "Tech giant Samsung Electronics is gearing up to unveil its very first humanoid robot, signaling a major strategic push into advanced automation, artificial intelligence hardware, and robotics.",
       "category": "technology",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
-      "dateLocation": "2026-11-29 | Seoul/Reuters"
+      "dateLocation": "2026-11-29 | Reuters"
     },
     {
-      "headline": "Former Philippine President Rodrigo Duterte Faces ICC Trial Over Drug War",
-      "brief": "Former Philippine leader Rodrigo Duterte faces formal proceedings and potential life imprisonment as the International Criminal Court advances its high-profile prosecution regarding deadly human rights violations during his tenure's drug crackdown.",
+      "headline": "Neutral Switzerland set to vote on easing weapons exports.",
+      "brief": "Voters in historically neutral Switzerland are heading to the polls to decide on a measure that would significantly ease restrictions on the export of Swiss-made military weapons abroad.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmdmalRpdXpxLXlVaW5EY1RZZlc1Z0tZY1BhczhiZHMzOE8zM3MtT0ZEN0Z3bFNmWDJqRkRLZjlSZlgxVmowdnBGVk5CYWZFZE5aWkN5WVI0VExjNFlydVp1R0lRNDZVeWZhRTJfazY5RDY2M3hPd1Bnb1EwOHlJbVdhZW16X3FlVVFqLU1RaGZlekc1dmUxQ090YXJ1elU3Z0tLeW5CRjJpVjlZdC02WVJn?oc=5",
+      "dateLocation": "2026-11-29 | Reuters"
+    },
+    {
+      "headline": "Netanyahu makes unity appeal to Eisenkot amid power risk.",
+      "brief": "Facing mounting political threats to his governing coalition, Israeli Prime Minister Benjamin Netanyahu has reached out to political rival Eisenkot with an explicit appeal for a national unity government.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+      "dateLocation": "2026-11-29 | Reuters"
+    },
+    {
+      "headline": "Congo Ebola death toll surpasses 6,000, official data shows.",
+      "brief": "Government health figures in the Democratic Republic of Congo reveal that cumulative deaths from the ongoing Ebola outbreak have officially exceeded the 6,000 threshold, deepening humanitarian concerns.",
+      "category": "health",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
+      "dateLocation": "2026-11-29 | Reuters"
+    },
+    {
+      "headline": "US Black Friday online spending hits record $13.1 billion.",
+      "brief": "E-commerce data tracking indicates that US consumers spent a record-breaking $13.1 billion online during Black Friday shopping events, marking an 11% increase compared to previous years.",
       "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/rodrigo-duterte-trial-former-philippine-president-faces-icc-charges-over-drug-war-killings-could-face-life-imprisonment/articleshow/136259506.cms",
-      "dateLocation": "2026-11-29 | Manila/The Economic Times"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5",
+      "dateLocation": "2026-11-29 | Reuters"
     },
     {
-      "headline": "British Pensions Department Investigates Disruptive Cyberattack",
-      "brief": "The United Kingdom's Department for Work and Pensions confirmed a specialized cyberattack targeted its systems, though officials assured the public that essential welfare payments and beneficiary disbursements remained unaffected.",
+      "headline": "Centre introduces unified staffing model for public health hospitals.",
+      "brief": "The central government is overhauling health staff recruitment under the National Health Mission to resolve fragmented deployment models, curb operational delays, and optimize care delivery.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/national-health-mission-nhm-workforce-restructuring-fy28-healthcare-staff-11795943921300.html",
+      "dateLocation": "2026-11-29 | Mint"
+    },
+    {
+      "headline": "RBI likely to hike repo rate by 50 bps in December.",
+      "brief": "A recent SBI Research report indicates that the Reserve Bank of India may raise the repo rate by 50 basis points during its December policy review to tame inflation.",
+      "category": "finance",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/policy/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research/articleshow/136268531.cms",
+      "dateLocation": "2026-11-29 | Economic Times"
+    },
+    {
+      "headline": "Mohammad Kaif questions team management over Mohammed Siraj snub.",
+      "brief": "Former cricketer Mohammad Kaif has openly criticized team selectors for benching Mohammed Siraj during the ongoing Test match series despite his stellar wicket-taking form.",
       "category": "sports",
-      "sourceUrl": "https://www.livemint.com/news/world/british-pensions-department-hit-by-cyberattack-welfare-payments-unaffected-11795888936708.html",
-      "dateLocation": "2026-11-29 | London/Livemint"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/how-will-he-make-a-comeback-sitting-outside-mohammad-kaif-unleashes-scathing-attack-on-india-management-over-sirajs-snub/articleshow/136268954.cms",
+      "dateLocation": "2026-11-29 | Times of India"
+    },
+    {
+      "headline": "Stalin declines Congress request to oppose Delimitation Bill.",
+      "brief": "Tamil Nadu Chief Minister M.K. Stalin has firmly rejected appeals from Congress leadership to withdraw DMK's backing of the Delimitation Bill, arguing that rejection harms the state's political safeguards.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+      "dateLocation": "2026-11-29 | The Hindu"
     }
   ]
 }
