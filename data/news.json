@@ -1,117 +1,117 @@
 {
-  "lastUpdated": "2026-11-28T23:19:34.359Z",
+  "lastUpdated": "2026-11-29T05:30:00.759Z",
   "ticker": [
-    "US Black Friday Online Spend Hits Record $13.1B",
-    "Magnitude 5.0 Earthquake Rattles Los Angeles Area",
-    "India Defeats China to Win Women's Asian Hockey Crown",
-    "Netanyahu Appeals to Rival Eisenkot Amid Coalition Risks",
-    "Pakistan Celebrates First Astronaut Aboard Chinese Craft"
+    "Netanyahu makes unity appeal to rival Eisenkot",
+    "US Black Friday online spend reaches record $13.1B",
+    "Bill Gates warns open-source AI risks critical infrastructure",
+    "Delhi air quality hits hazardous levels with AQI over 500",
+    "Magnitude 5 earthquake rattles Los Angeles area"
   ],
   "articles": [
     {
-      "headline": "US Black Friday Online Spend Reaches $13.1 Billion",
-      "brief": "US online consumer spending for Black Friday surged by 11% to reach a record-breaking $13.1 billion, driven by robust e-commerce engagement and shifting retail habits across digital platforms.",
+      "headline": "Netanyahu Proposes Unity Government and Leadership Transition",
+      "brief": "Israeli Prime Minister Benjamin Netanyahu has offered a major political compromise, proposing to step aside to let rival Gadi Eisenkot lead a unity government as his administration faces severe political pressure and risks losing power.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+      "dateLocation": "2026-11-29 | Jerusalem/Reuters"
+    },
+    {
+      "headline": "China Calls for Reunification Following Taiwan Local Elections",
+      "brief": "Beijing has reiterated its firm stance on Taiwan, issuing a renewed call for reunification and stating that the process cannot be stopped following the conclusion of local elections on the democratically governed island.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+      "dateLocation": "2026-11-29 | Beijing/Reuters"
+    },
+    {
+      "headline": "US Black Friday Online Spending Climbs to Record $13.1 Billion",
+      "brief": "American consumers set a new shopping milestone this holiday season, pushing online spending on Black Friday up by 11% to reach an unprecedented high of $13.1 billion despite broader economic anxieties.",
       "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5",
-      "dateLocation": "November 28, 2026 | Reuters"
+      "dateLocation": "2026-11-29 | New York/Reuters"
     },
     {
-      "headline": "8th Pay Commission Report Warns of Fiscal Strain",
-      "brief": "A new economic report warns that implementing the 8th Pay Commission could elevate central government expenditures by ₹3 lakh crore in fiscal 2028, complicating national fiscal deficit reduction targets.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/india/8th-pay-commission-centres-expenditure-in-fy28-may-rise-by-3-lakh-crore-warns-a-report-what-did-it-reveal-11795879825707.html",
-      "dateLocation": "November 28, 2026 | LiveMint"
+      "headline": "Bill Gates Warns Open-Source AI Threatens Critical Infrastructure",
+      "brief": "Microsoft co-founder Bill Gates warned at a summit that open-source artificial intelligence models with safety guardrails removed pose a severe threat, potentially allowing malicious actors to target hospitals, financial institutions, and power grids.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-says-open-source-ai-can-now-break-the-software-that-runs-hospitals-banks-and-power-grids-warns-youre-going-to-see-a-dramatic-increase-in-/articleshow/136259749.cms",
+      "dateLocation": "2026-11-29 | London/Times of India"
     },
     {
-      "headline": "Magnitude 5.0 Earthquake Strikes Los Angeles",
-      "brief": "A magnitude 5.0 earthquake rattled the Los Angeles area on Saturday morning, triggering phone alerts and minor shaking, though local fire departments reported no immediate structural damage or injuries.",
+      "headline": "Magnitude 5.0 Earthquake Strikes Southern California Area",
+      "brief": "A preliminary magnitude 5.0 earthquake shook the Los Angeles area on Saturday morning, triggering emergency phone alerts, rattling household items, and causing brief operational disruptions at local transport hubs with no immediate major damage reported.",
       "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
-      "dateLocation": "November 29, 2026 | The Hindu"
+      "sourceUrl": "https://www.thehindu.com/videos/shorts/magnitude-5-earthquake-hits-near-californias-manhattan-beach-usgs/article71756952.ece",
+      "dateLocation": "2026-11-29 | Los Angeles/The Hindu"
     },
     {
-      "headline": "Netanyahu Makes Unity Appeal to Rival Eisenkot",
-      "brief": "Facing potential loss of power in parliament, Israeli Prime Minister Benjamin Netanyahu reached out to political rival Eisenkot with a coalition and rotating premiership offer ahead of upcoming talks.",
+      "headline": "Saudi Arabia Intercepts Missiles Following Claims on Riyadh Airport",
+      "brief": "Saudi air defenses successfully intercepted incoming missiles after Houthi forces claimed responsibility for targeted attacks directed at Riyadh's international airport and crucial regional energy infrastructure facilities.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+      "dateLocation": "2026-11-29 | Riyadh/Reuters"
+    },
+    {
+      "headline": "India Expands Bottled Water Probe After Bisleri Contamination",
+      "brief": "Regulatory authorities in India have widened their nationwide crackdown on packaged drinking water brands following the discovery of bacterial contamination in new commercial samples tested from prominent brand Bisleri.",
+      "category": "health",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
+      "dateLocation": "2026-11-29 | New Delhi/Reuters"
+    },
+    {
+      "headline": "Volkswagen Pulls Rival Automakers into Major India Tax Dispute",
+      "brief": "Automotive giant Volkswagen has escalated a complex dispute by drawing competitors Mercedes-Benz and BMW into a massive $1.2 billion regulatory and tax battle currently unfolding within the Indian market.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmMzM2R4OXZYcTVXODQ1TnFvVldUOGtBQmhhV1lHS29wOThxUmpDRXVBTHhfZDY3d1QxZF9rTmlVTU5PQXhVWDlSdWtTUHBCOTlVbmlRLUhpWW9aTUFURUN5WHhMOGtMV0hHUGY0QjZIbVROOExQNUlMU21YU0hYUktmcGo0RU5DNGl4Uy1RTnBkOEVYV3lSSzZYZ1lfM094U2JJTnhadm43aFlNZGtvb0MxOXFESVk?oc=5",
+      "dateLocation": "2026-11-29 | New Delhi/Reuters"
+    },
+    {
+      "headline": "Delhi Air Quality Plummets to Hazardous Levels Above 500 AQI",
+      "brief": "Delhi's air quality deteriorated sharply over the weekend, registering a hazardous citywide Air Quality Index of 522, with specific urban pockets like Baljit Nagar spiking to an alarming 797, vastly exceeding safety limits.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/india/delhi-air-pollution-today-more-than-10-times-who-guideline-aqi-at-baljit-nagar-records-797-on-november-29-11795923451867.html",
+      "dateLocation": "2026-11-29 | New Delhi/Livemint"
+    },
+    {
+      "headline": "Ukraine Restricts Critical Infrastructure Media Coverage Ahead of Winter",
+      "brief": "The Ukrainian government has enacted strict wartime media reporting regulations to prevent public coverage of structural damage to vital energy facilities, aiming to deny strategic intelligence to Russian forces before winter.",
       "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnZ056Z3ZHbzZZRmc?oc=5",
-      "dateLocation": "November 29, 2026 | Reuters"
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/europe/ukraine-restricts-media-coverage-of-russian-strikes-on-critical-infrastructure-ahead-of-winter/articleshow/136259941.cms",
+      "dateLocation": "2026-11-29 | Kyiv/Times of India"
     },
     {
-      "headline": "India Defeats China for Asian Hockey Title",
-      "brief": "The Indian women's hockey team defeated China 3-1 to successfully claim their third consecutive Women's Asian Champions Trophy title in a commanding performance on Saturday.",
+      "headline": "Jasprit Bumrah Breaks Long Test Wicket Drought Against New Zealand",
+      "brief": "Indian fast bowler Jasprit Bumrah successfully ended an extensive 292-ball wicketless streak in Test cricket by dismissing New Zealand captain Tom Latham and teammate Henry Nicholls during a crucial morning session.",
       "category": "sports",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
-      "dateLocation": "November 29, 2026 | Economic Times"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/jasprit-bumrah-ends-292-ball-wicket-drought-in-new-zealand-unwanted-record-comes-to-an-end/articleshow/136259474.cms",
+      "dateLocation": "2026-11-29 | Christchurch/Times of India"
     },
     {
-      "headline": "New Bisleri Bottled-Water Sample Found With Bacteria",
-      "brief": "India's broader bottled-water quality crackdown expanded further after regulatory authorities discovered bacteria in a newly tested sample of Bisleri packaged drinking water.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1FjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
-      "dateLocation": "November 28, 2026 | Reuters"
-    },
-    {
-      "headline": "Pakistan Astronaut Joins Chinese Crewed Space Program",
-      "brief": "Pakistan leadership hailed its first national astronaut aboard a Chinese spacecraft, marking a historic milestone under bilateral cooperative space agreements signed between Islamabad and Beijing.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/world/pakistans-leaders-hail-first-astronaut-aboard-chinese-craft-proud-one-of-us-has-gone-in-space-11795882013645.html",
-      "dateLocation": "November 29, 2026 | LiveMint"
-    },
-    {
-      "headline": "Microsoft Faces Worker Backlash Over AI Buyouts",
-      "brief": "A group of Microsoft employees published an open letter utilizing CEO Satya Nadella's own words against him, protesting corporate buyout offers and demanding transparency in internal AI deployments.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-employees-use-satya-nadellas-own-words-in-open-letter-as-company-offers-buyouts-to-60000-staff-sends-reminder-to-ceo-everyone-is-a-stakeholder-in-/articleshow/136240658.cms",
-      "dateLocation": "November 29, 2026 | Times of India"
-    },
-    {
-      "headline": "Global Fashion Brands Shift Orders From Bangladesh",
-      "brief": "Amid ongoing local labor unrest, international apparel and fashion brands are actively shifting production and sourcing orders away from Bangladesh factories toward suppliers in India.",
+      "headline": "Saudi Arabia Adjusts Vision 2030 Strategy to Curb Non-Essential Costs",
+      "brief": "Under mounting fiscal scrutiny, Saudi Arabia has announced strategic adjustments to its ambitious Vision 2030 framework, cutting back on non-essential expenditures to prioritize core economic projects and long-term financial stability.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw?oc=5",
-      "dateLocation": "November 28, 2026 | Reuters"
+      "sourceUrl": "https://www.livemint.com/news/world/saudi-arabia-shifts-vision-2030-spending-curbs-non-essential-expenditure-heres-why-and-what-it-means-for-megaprojects-11795915472773.html",
+      "dateLocation": "2026-11-29 | Riyadh/Livemint"
     },
     {
-      "headline": "SAP Flags Security Incident With Customer Data Secure",
-      "brief": "Enterprise software giant SAP reported a security network incident but confirmed preliminary investigations show no evidence of unauthorized access to confidential customer databases.",
+      "headline": "Samsung Electronics Prepares for Commercial Debut of First Humanoid Robot",
+      "brief": "Tech major Samsung Electronics is actively scaling up manufacturing and operational preparations for the official market debut of its proprietary humanoid robotic assistant, joining a competitive global automation sector.",
       "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN095Q1ozZFFLS1labVpzakhmSEJWeWljRVN2RmxUWlBPOUVvNU5kQVB0NVpOTmhDRjZndEw4RFJwMDd4cWVOWTR1djR1R1BfOEtyVUU3cUQ0a0ZqdTNlZUNJV1V1bXBNSkF2WUNLOUR2ejFqcTJXdlRYd0c3cHlsOUh2cndMWHNOczJjdG0xam9ULUhfU0hPaDJrbUFOWGp1SFJyaWxyNURyaHd1Q2kweGJ2N0trMHRPWVFlM0E1UEJBZWc?oc=5",
-      "dateLocation": "November 28, 2026 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
+      "dateLocation": "2026-11-29 | Seoul/Reuters"
     },
     {
-      "headline": "British Pensions Department Hit by Cyberattack",
-      "brief": "The UK Department for Work and Pensions confirmed experiencing a cyberattack, though officials assured the public that welfare payments and core pension distributions remain unaffected.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/world/british-pensions-department-hit-by-cyberattack-welfare-payments-unaffected-11795888936708.html",
-      "dateLocation": "November 29, 2026 | LiveMint"
-    },
-    {
-      "headline": "Congress Faces Isolation Over Parliamentary Delimitation Bill",
-      "brief": "The Congress party found itself politically isolated after key INDIA bloc allies expressed divergent views and supported the central government's proposed parliamentary delimitation bill.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/congress-in-near-isolation-as-india-bloc-allies-take-divergent-path-on-bill/articleshow/136257319.cms",
-      "dateLocation": "November 29, 2026 | Times of India"
-    },
-    {
-      "headline": "Consumer Forum Orders Groww to Refund Mutual Funds",
-      "brief": "A Bengaluru consumer disputes commission ordered digital investment platform Groww to issue an ₹11.85 lakh refund with interest after a user's mutual fund portfolio crashed during withdrawal attempts.",
+      "headline": "Former Philippine President Rodrigo Duterte Faces ICC Trial Over Drug War",
+      "brief": "Former Philippine leader Rodrigo Duterte faces formal proceedings and potential life imprisonment as the International Criminal Court advances its high-profile prosecution regarding deadly human rights violations during his tenure's drug crackdown.",
       "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/bengaluru-woman-wins-11-85-lakh-refund-from-groww-after-mutual-fund-portfolio-crashes-during-withdrawal-attempt-11795877956883.html",
-      "dateLocation": "November 28, 2026 | LiveMint"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/rodrigo-duterte-trial-former-philippine-president-faces-icc-charges-over-drug-war-killings-could-face-life-imprisonment/articleshow/136259506.cms",
+      "dateLocation": "2026-11-29 | Manila/The Economic Times"
     },
     {
-      "headline": "Explosion at Eastern Afghanistan School Kills Ten",
-      "brief": "At least 10 people were killed and over 100 injured following an explosion at a middle school in eastern Afghanistan's Kunar province, reportedly linked to an adjacent mining storage depot.",
-      "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
-      "dateLocation": "November 29, 2026 | The Hindu"
-    },
-    {
-      "headline": "India Women's Parliamentary Representation Stagnates at 14%",
-      "brief": "With women constituting nearly 49% of the population, civil advocates highlight that female representation in India's parliament currently stagnates at just 14%, ahead of projected quota expansions.",
-      "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/women-are-49-of-india-but-only-14-of-parliament-now/articleshow/136257271.cms",
-      "dateLocation": "November 29, 2026 | Times of India"
+      "headline": "British Pensions Department Investigates Disruptive Cyberattack",
+      "brief": "The United Kingdom's Department for Work and Pensions confirmed a specialized cyberattack targeted its systems, though officials assured the public that essential welfare payments and beneficiary disbursements remained unaffected.",
+      "category": "sports",
+      "sourceUrl": "https://www.livemint.com/news/world/british-pensions-department-hit-by-cyberattack-welfare-payments-unaffected-11795888936708.html",
+      "dateLocation": "2026-11-29 | London/Livemint"
     }
   ]
 }
