@@ -1,118 +1,89 @@
 {
-  "lastUpdated": "2026-11-30T06:01:40.340Z",
+  "lastUpdated": "2026-12-01T00:57:16.534Z",
   "ticker": [
-    "Indian markets surge toward record month",
-    "Spanish government falls in snap election",
-    "US targets Iranian sea drone in Hormuz",
-    "Delhi air quality remains hazardous",
-    "Nvidia faces scrutiny over China chips"
+    "India GDP Beats Forecasts",
+    "US-India Trade Talks Resume",
+    "Tata Sons Clears Public Listing",
+    "Zaporizhzhia Ceasefire Proposed",
+    "Los Angeles Issues Flood Alert"
   ],
   "articles": [
     {
-      "headline": "Indian Shares Surge Toward Record Six-Year Month",
-      "brief": "Indian equities continue their strong upward momentum, putting the markets on track for their best monthly performance in six years, driven by robust investor participation and positive broader economic sentiment.",
+      "headline": "India's GDP Growth Beats Forecasts on Strong Consumer Spending",
+      "brief": "India's gross domestic product growth has outperformed expert forecasts, driven by resilient domestic consumer spending. Economists note that strong retail activity has cushioned the broader economy against external global pressures, providing a significant boost to key sectors and reinforcing positive market sentiment across the country.",
       "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzE1eXRnR1JUWkdFTHlYbnFXR05WWFdmNkJVZEItMVRBR05NOVRjbVJqUHlCMlExeDRTTndMdVFVV3dZN3NZQ0thOWo0WXFBWVgxRm5kRUY0NC1zWHVUUkVGeXBFVXBIbWVaRHJXV3ZmSkJ4YVRNTkVoTkdwV2w3SGNRbkd4R1J0NTJaYUt1NEphSzVXd0xNMElHMWNYYi0xM1ZDdk1DWWtlUEw0ZW9oMA?oc=5",
-      "dateLocation": "November 30, 2026 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
+      "dateLocation": "2026-12-01 | Reuters"
     },
     {
-      "headline": "Oil Heads for First Monthly Loss in Five",
-      "brief": "Global crude prices are tracking toward their first monthly decline in five months, pressured by shifting Middle East export dynamics and ongoing debates over future output quotas.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
-      "dateLocation": "November 30, 2026 | Reuters"
-    },
-    {
-      "headline": "North Korea's Kim Jong Un to Visit China",
-      "brief": "North Korean leader Kim Jong Un is scheduled to visit China, state media reports, as bilateral ties deepen amid heightened international attention and shifting geopolitical speculations.",
+      "headline": "Russia Proposes Local Ceasefire to Repair Zaporizhzhia Power Line",
+      "brief": "Moscow has proposed a temporary, localized ceasefire starting December 5 to facilitate critical repair work on a damaged power line supplying the Zaporizhzhia nuclear power plant. Ensuring stable external power is crucial for maintaining cooling systems and preventing nuclear safety hazards at the contested facility.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5",
-      "dateLocation": "November 30, 2026 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5",
+      "dateLocation": "2026-12-01 | Reuters"
     },
     {
-      "headline": "US Lawmaker to Question Nvidia CEO Over Chips",
-      "brief": "US lawmakers plan to question Nvidia CEO Jensen Huang regarding allegations that advanced artificial intelligence chips were smuggled into China, raising critical national security and compliance concerns.",
+      "headline": "OpenAI Asks Indian Court to Exclude Overseas AI Training from Copyright",
+      "brief": "OpenAI has petitioned an Indian court to establish that local copyright laws cannot legally encompass or restrict artificial intelligence model training conducted overseas. The legal battle highlights rising global tensions over intellectual property rights, data scraping, and regulatory jurisdiction concerning generative AI technologies.",
       "category": "technology",
-      "sourceUrl": "https://www.livemint.com/news/us-news/us-lawmaker-ro-khanna-to-question-nvidia-ceo-jensen-huang-over-chip-smuggling-to-china-what-are-the-allegations-11796004878865.html",
-      "dateLocation": "November 30, 2026 | Livemint"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5",
+      "dateLocation": "2026-12-01 | Reuters"
     },
     {
-      "headline": "Spain Prime Minister Sanchez Concedes Defeat",
-      "brief": "Spain's left-wing government has suffered a major electoral defeat as conservative and far-right parties secure a combined majority following a snap election driven by economic and housing discontent.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5",
-      "dateLocation": "November 30, 2026 | EFE"
+      "headline": "Meta Updates Content Reporting Tools to Avoid Steep EU Tech Fines",
+      "brief": "Meta has rolled out streamlined features making it significantly easier for users to report illegal content across its platforms. The platform adjustments are designed to ensure strict compliance with European Union digital regulations, effectively helping the tech giant sidestep potentially massive financial penalties from EU watchdogs.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclpaeHhIcGFWS2dKV3J6WW1YT3JVNDR4TjlXam9VN0hIdUdLZWtoVjJLYV9qSWRZbF9hampjSUZVblRRSk9aT045Nzl5UDJ2c19JZ2tCS1Jud0ZKR0NPQm1sUTk4c3o3WWhhSm9HQW10bmxRcUx3bVNuYTNnZ0RNRWxKMy1sWktKZGUwZFFDQ2RSY3g5b2p6WUJxZGxyODBiMHFjM3ZmV0tBV0hC?oc=5",
+      "dateLocation": "2026-12-01 | Reuters"
     },
     {
-      "headline": "Supreme Court Questions FSSAI on Food Warnings",
-      "brief": "The Supreme Court has questioned the Food Safety and Standards Authority of India regarding threshold levels for high sugar, salt, and fat warning labels on packaged foods, emphasizing national health interests.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/front-of-pack-labels-on-packaged-food-supreme-court-says-it-is-concerned-about-health-of-people/article71450760.ece",
-      "dateLocation": "November 30, 2026 | The Hindu"
-    },
-    {
-      "headline": "Lok Sabha Sets 14-Hour Debate on Delimitation",
-      "brief": "The Lok Sabha has scheduled a 14-hour discussion on the contentious Delimitation Bill, with voting set for Tuesday afternoon amid intense opposition protests and political alignment shifts.",
-      "category": "politics",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/delimitation-bill-lok-sabha-sets-14-hours-hours-for-debate-voting-on-tuesday-at-4-pm/articleshow/136282616.cms",
-      "dateLocation": "November 30, 2026 | Economic Times"
-    },
-    {
-      "headline": "Delhi Air Quality Remains at Hazardous Levels",
-      "brief": "Delhi's air quality index hovered at a severe 464, offering little relief to residents as vehicular emissions and unfavourable meteorological conditions continue to batter northern India.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/delhi-aqi-today-national-capital-s-air-quality-improves-slightly-to-464-but-no-relief-for-residents-still-11796009163179.html",
-      "dateLocation": "November 30, 2026 | Livemint"
-    },
-    {
-      "headline": "KL Rahul Scores Historic Test Century in SENA",
-      "brief": "Indian cricketer KL Rahul has entered the record books by surpassing 2,000 Test runs in SENA countries, joining legendary opener Sunil Gavaskar in achieving the rare and challenging milestone.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/kl-rahul-scripts-history-becomes-only-the-second-indian-after-sunil-gavaskar-to-achieve-this-feat/articleshow/136282417.cms",
-      "dateLocation": "November 30, 2026 | Times of India"
-    },
-    {
-      "headline": "US Military Targets Iranian Sea Drone in Hormuz",
-      "brief": "US Central Command forces successfully struck an Iranian unmanned vessel attempting to lay sea mines in the strategic Strait of Hormuz, maintaining regional commercial shipping protection.",
-      "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/middle-east/watch-us-strikes-iranian-sea-drone-attempting-to-lay-mines-in-hormuz/articleshow/136281065.cms",
-      "dateLocation": "November 30, 2026 | Times of India"
-    },
-    {
-      "headline": "Oracle Shareholders Approve Massive Executive Pay",
-      "brief": "Oracle shareholders have approved substantial compensation packages for top executives, including Larry Ellison, despite significant institutional opposition during the annual general meeting.",
+      "headline": "Tata Sons Board Clears Public Listing Despite Noel's Dissent",
+      "brief": "The board of Tata Sons has officially cleared a long-awaited public listing with a 5-1 majority vote, with Noel Tata standing as the lone dissenter. The decision marks a historic milestone for the sprawling salt-to-software conglomerate, paving the way for one of the largest initial public offerings in corporate history.",
       "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/oracle-approves-884-million-executive-pay-package-larry-ellison-and-co-ceos-compensation-gets-passed-despite-851-4-million-votes-against-it-as-the-companys-board-is-legally-not-/articleshow/136282130.cms",
-      "dateLocation": "November 30, 2026 | Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-board-clears-public-listing-5-1-noel-lone-dissenter/articleshow/136310046.cms",
+      "dateLocation": "2026-12-01 | Times of India"
     },
     {
-      "healthWrap": "Health Wrap Focuses on Antimicrobial Resistance Trends",
-      "headline": "Health Wrap Focuses on Antimicrobial Resistance Trends",
-      "brief": "Recent healthcare discussions highlight growing challenges surrounding antimicrobial resistance, changing healthcare expenditures across India, and tighter regulatory oversight for fertility services.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/health/health-wrap-episode-60-discusses-healthcare-spending-reproductive-health-antimicrobial-resistance-and-more/article71730685.ece",
-      "dateLocation": "November 30, 2026 | The Hindu"
+      "headline": "US Trade Team Visits India as Tariff Threat Looms Large",
+      "brief": "A high-level United States trade delegation has arrived in India to resume crucial bilateral negotiations. The talks follow Washington's proposal for steep tariffs on Indian imports, raising urgent pressure on New Delhi to secure a favorable trade pact and avert broader economic friction between the two allies.",
+      "category": "politics",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-talks-resume-as-tariff-threat-looms/articleshow/136307293.cms",
+      "dateLocation": "2026-12-01 | Economic Times"
     },
     {
-      "headline": "OPEC+ Delays 2027 Output Decision Amid Rifts",
-      "brief": "OPEC+ has postponed decisions regarding its 2027 oil production targets following internal disputes over capacity reviews, reflecting growing fractures within the broader producer alliance.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/world/opec-fails-to-agree-on-2027-oil-output-plan-what-is-behind-the-rift-and-how-could-it-affect-global-supply-11796000268587.html",
-      "dateLocation": "November 30, 2026 | Livemint"
+      "headline": "KL Rahul and Devdutt Padikkal Resist New Zealand in Second Test",
+      "brief": "Batting resiliently on Day 5 of the second Test, K.L. Rahul and Devdutt Padikkal frustrated New Zealand's bowling attack with a stellar partnership. Despite intermittent rain interruptions halting play, the duo's crucial defensive stand successfully kept India's hopes alive in a tense, hard-fought fourth innings chase.",
+      "category": "sports",
+      "sourceUrl": "https://www.thehindu.com/sport/cricket/india-vs-new-zealand/article71762924.ece",
+      "dateLocation": "2026-12-01 | The Hindu"
     },
     {
-      "headline": "Israel Approves International Peacekeeping Force",
-      "brief": "Israel's security cabinet has approved the initial deployment of an international stabilization force to Gaza aimed at disarming militant groups following intense diplomatic pressure.",
+      "headline": "US Federal Judge Pauses Execution of Fort Hood Shooter Nidal Hasan",
+      "brief": "A U.S. federal judge has granted a temporary stay halting the planned execution of Nidal Hasan, the military base shooter convicted of killing 13 people in 2009. The ruling gives defense counsel additional time to file formal petitions challenging the death sentence under ongoing federal legal frameworks.",
       "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/middle-east/israel-approves-first-deployment-of-international-peacekeeping-force-in-gaza-report/articleshow/136282821.cms",
-      "dateLocation": "November 30, 2026 | Times of India"
+      "sourceUrl": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-execution-of-fort-hood-military-base-shooter/article71762925.ece",
+      "dateLocation": "2026-12-01 | The Hindu"
     },
     {
-      "headline": "Supreme Court Rules on Wrongful Dismissal Cases",
-      "brief": "In a major labor ruling, the Supreme Court awarded compensation to dismissed employees after finding their termination over alleged fund misuse was unlawful and procedurally flawed.",
-      "category": "general",
-      "sourceUrl": "https://economictimes.indiatimes.com/wealth/legal/will/two-dismissed-employees-win-rs-10-lakh-each-after-sc-rules-their-dismissal-over-alleged-fund-misuse-was-wrongful/articleshow/136282902.cms",
-      "dateLocation": "November 30, 2026 | Economic Times"
+      "headline": "Los Angeles Issues Alert for Life-Threatening Floods and Mudslides",
+      "brief": "Neighborhoods across Los Angeles are on high alert for torrential rainstorms threatening to trigger catastrophic flooding and dangerous mudslides. The approaching weather system poses severe risks to communities still struggling to recover from recent wildfire damage, prompting local emergency services to issue urgent safety warnings.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/us-news/los-angeles-on-alert-for-life-threatening-flooding-mudslides-11796065629682.html",
+      "dateLocation": "2026-12-01 | Livemint"
+    },
+    {
+      "headline": "Lok Sabha Debates Spark Showdown Over Delimitation and Women's Quota",
+      "brief": "Intense parliamentary debates in the Lok Sabha erupted into a major political showdown as opposition parties questioned the timing and motives behind delimitation-linked women's reservation bills. Government leaders strongly defended the legislative moves, asserting full constitutional backing against mounting opposition criticism.",
+      "category": "politics",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/lok-sabha-debates-govt-asserts-nothing-unconstitutional-as-opposition-questions-intention-beyond-delimitation-linked-women-quota-bills/articleshow/136301744.cms",
+      "dateLocation": "2026-12-01 | Economic Times"
+    },
+    {
+      "headline": "Accenture to Acquire Majority Stake in Volkswagen Subsidiary IAV",
+      "brief": "Professional services giant Accenture has announced plans to acquire a majority ownership stake in IAV, the automotive engineering subsidiary of Volkswagen. The strategic acquisition is aimed at bolstering Accenture's automotive software development and digital transformation capabilities within the evolving global mobility sector.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmU0NFQ0OHhDNkQzZGZMeTdSM0NxWGluaWg2eWNXWnhSamcyWEZzcTVDYm5wdlJTdEFNaDhSYnNmR0Q5aGhMOEVTVW5oRklkWEh5b0JOc0VkRXQtMV9rUFgwWUNENm1NVVRyWDVUZXVhQjZGaE1RQkFkQk5UVDNKbHF0eHNEc3hOclZyNi1FSlhDeldkVlZIN0ZhUHpESzF1djhCXzdRQmhpOTA?oc=5",
+      "dateLocation": "2026-12-01 | Reuters"
     }
   ]
 }
