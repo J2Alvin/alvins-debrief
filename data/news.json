@@ -1,89 +1,110 @@
 {
-  "lastUpdated": "2026-12-01T00:57:16.534Z",
+  "lastUpdated": "2026-12-02T01:07:46.379Z",
   "ticker": [
-    "India GDP Beats Forecasts",
-    "US-India Trade Talks Resume",
-    "Tata Sons Clears Public Listing",
-    "Zaporizhzhia Ceasefire Proposed",
-    "Los Angeles Issues Flood Alert"
+    "Warren Buffett passes away at age 96",
+    "US House passes Bill for Epstein files release",
+    "UK Ambassador residence damaged in Kyiv drone attack",
+    "Amazon unveils open-weight AI model and new chip",
+    "US warns American firms against China investments"
   ],
   "articles": [
     {
-      "headline": "India's GDP Growth Beats Forecasts on Strong Consumer Spending",
-      "brief": "India's gross domestic product growth has outperformed expert forecasts, driven by resilient domestic consumer spending. Economists note that strong retail activity has cushioned the broader economy against external global pressures, providing a significant boost to key sectors and reinforcing positive market sentiment across the country.",
+      "headline": "Investing Titan Warren Buffett Dies at 96",
+      "brief": "Warren Buffett, the legendary billionaire investor known as the 'Oracle of Omaha,' has passed away at 96. He transformed Berkshire Hathaway from a struggling textile maker into a trillion-dollar colossus owning nearly 200 businesses, leaving behind a massive philanthropic legacy after giving away over $60 billion.",
       "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
-      "dateLocation": "2026-12-01 | Reuters"
+      "sourceUrl": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+      "dateLocation": "December 2, 2026 | Omaha, US"
     },
     {
-      "headline": "Russia Proposes Local Ceasefire to Repair Zaporizhzhia Power Line",
-      "brief": "Moscow has proposed a temporary, localized ceasefire starting December 5 to facilitate critical repair work on a damaged power line supplying the Zaporizhzhia nuclear power plant. Ensuring stable external power is crucial for maintaining cooling systems and preventing nuclear safety hazards at the contested facility.",
+      "headline": "US House Approves Bill to Release Epstein Files",
+      "brief": "The US House of Representatives overwhelmingly passed a bipartisan Bill in a 419-4 vote to force the Department of Justice to release more records related to Jeffrey Epstein. The legislation allows state attorneys general, victims, and members of Congress to challenge DOJ withholding decisions.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5",
-      "dateLocation": "2026-12-01 | Reuters"
+      "sourceUrl": "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
+      "dateLocation": "December 2, 2026 | Washington, US"
     },
     {
-      "headline": "OpenAI Asks Indian Court to Exclude Overseas AI Training from Copyright",
-      "brief": "OpenAI has petitioned an Indian court to establish that local copyright laws cannot legally encompass or restrict artificial intelligence model training conducted overseas. The legal battle highlights rising global tensions over intellectual property rights, data scraping, and regulatory jurisdiction concerning generative AI technologies.",
+      "headline": "UK Ambassador Residence Hit in Kyiv Drone Attack",
+      "brief": "The UK Ambassador’s residence in Kyiv was damaged after Russian drone and missile strikes hit the Ukrainian capital. In response, the British government summoned Russia's charge d'affaires, with Foreign Secretary Ed Miliband confirming that no injuries were reported from the blast fragments.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-missiles/article71767462.ece",
+      "dateLocation": "December 2, 2026 | Kyiv, Ukraine"
+    },
+    {
+      "headline": "Amazon Unveils New Open-Weight AI Model and Chip",
+      "brief": "At its annual AWS conference, Amazon announced a new open-weight AI model and a faster custom chip to bolster its cloud computing competitive edge. Simultaneously, the company confirmed corporate white-collar job cuts across various units during the flashy tech event.",
       "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5",
-      "dateLocation": "2026-12-01 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+      "dateLocation": "December 2, 2026 | Seattle, US"
     },
     {
-      "headline": "Meta Updates Content Reporting Tools to Avoid Steep EU Tech Fines",
-      "brief": "Meta has rolled out streamlined features making it significantly easier for users to report illegal content across its platforms. The platform adjustments are designed to ensure strict compliance with European Union digital regulations, effectively helping the tech giant sidestep potentially massive financial penalties from EU watchdogs.",
+      "headline": "Amazon Taps Lila Sciences in $100 Million Deal",
+      "brief": "Amazon has partnered with AI startup Lila Sciences in a deal worth up to $100 million aimed at discovering advanced new materials through artificial intelligence. The collaboration underscores Big Tech's expanding investments in scientific AI applications.",
       "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclpaeHhIcGFWS2dKV3J6WW1YT3JVNDR4TjlXam9VN0hIdUdLZWtoVjJLYV9qSWRZbF9hampjSUZVblRRSk9aT045Nzl5UDJ2c19JZ2tCS1Jud0ZKR0NPQm1sUTk4c3o3WWhhSm9HQW10bmxRcUx3bVNuYTNnZ0RNRWxKMy1sWktKZGUwZFFDQ2RSY3g5b2p6WUJxZGxyODBiMHFjM3ZmV0tBV0hC?oc=5",
-      "dateLocation": "2026-12-01 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5",
+      "dateLocation": "December 2, 2026 | Seattle, US"
     },
     {
-      "headline": "Tata Sons Board Clears Public Listing Despite Noel's Dissent",
-      "brief": "The board of Tata Sons has officially cleared a long-awaited public listing with a 5-1 majority vote, with Noel Tata standing as the lone dissenter. The decision marks a historic milestone for the sprawling salt-to-software conglomerate, paving the way for one of the largest initial public offerings in corporate history.",
-      "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-board-clears-public-listing-5-1-noel-lone-dissenter/articleshow/136310046.cms",
-      "dateLocation": "2026-12-01 | Times of India"
-    },
-    {
-      "headline": "US Trade Team Visits India as Tariff Threat Looms Large",
-      "brief": "A high-level United States trade delegation has arrived in India to resume crucial bilateral negotiations. The talks follow Washington's proposal for steep tariffs on Indian imports, raising urgent pressure on New Delhi to secure a favorable trade pact and avert broader economic friction between the two allies.",
+      "headline": "India Delimitation Bill Debated Amid High Drama",
+      "brief": "The controversial Delimitation Bill moved to the Rajya Sabha following high political drama in the Lok Sabha marked by intense debate, opposition alignments, and sudden floor management moves. Regional parties have expressed strong concerns regarding shifting legislative representations.",
       "category": "politics",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-talks-resume-as-tariff-threat-looms/articleshow/136307293.cms",
-      "dateLocation": "2026-12-01 | Economic Times"
+      "sourceUrl": "https://www.thehindu.com/news/the-hindu-morning-digest-december-1-2026/article71766633.ece",
+      "dateLocation": "December 2, 2026 | New Delhi, India"
     },
     {
-      "headline": "KL Rahul and Devdutt Padikkal Resist New Zealand in Second Test",
-      "brief": "Batting resiliently on Day 5 of the second Test, K.L. Rahul and Devdutt Padikkal frustrated New Zealand's bowling attack with a stellar partnership. Despite intermittent rain interruptions halting play, the duo's crucial defensive stand successfully kept India's hopes alive in a tense, hard-fought fourth innings chase.",
+      "headline": "Ladakh Body Pauses Protest Ahead of Council Polls",
+      "brief": "The Leh Apex Body temporarily suspended its 20-day protest stir ahead of the upcoming Ladakh Hill Council elections and the Losar festival. Organizers have urged the union territory administration to act as a crucial bridge between local citizens and the central government.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/ladakh/ladakh-body-pauses-protest-sit-in-in-view-of-of-dec-4-hill-council-elections-losar-festival/article71765997.ece",
+      "dateLocation": "December 2, 2026 | Leh, India"
+    },
+    {
+      "headline": "Canada Government Data Breached by Hackers",
+      "brief": "Canadian Prime Minister confirmed that hackers successfully breached government data networks. Foreign Affairs Minister Anita Anand stated that at least 125,000 files containing sensitive commercial and military information were stolen from the national export control system.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/international/hackers-breached-some-canadian-government-data-pm-carney/article71767572.ece",
+      "dateLocation": "December 2, 2026 | Ottawa, Canada"
+    },
+    {
+      "headline": "Paraguay Arrests Former First Lady in Bank Probe",
+      "brief": "Authorities in Paraguay arrested the former first lady as part of a high-stakes investigation into the collapse of Ueno Bank. The financial institution held hundreds of millions in public funds, including national retirement savings, before its central bank seizure following insolvency.",
+      "category": "business",
+      "sourceUrl": "https://www.thehindu.com/news/international/paraguay-arrests-former-first-lady-in-probe-of-bank-collapse-that-toppled-her-husband/article71766954.ece",
+      "dateLocation": "December 2, 2026 | Asuncion, Paraguay"
+    },
+    {
+      "headline": "Aditya Birla Group Taps Lenders for Rs 14,000 Cr Loan",
+      "brief": "Aditya Birla has approached major banking institutions including SBI, Axis Bank, and Union Bank for a Rs 14,000 crore acquisition loan. The funding is primarily targeted toward executing the strategic Sprng energy deal.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/banking/finance/banking/aditya-birla-taps-sbi-axis-union-bank-for-14000-cr-acquisition-loan-to-fund-sprng-deal/articleshow/136346281.cms",
+      "dateLocation": "December 2, 2026 | Mumbai, India"
+    },
+    {
+      "headline": "Ravi Shastri Mocks Gautam Gambhir After Test Row",
+      "brief": "Former India head coach Ravi Shastri took a sharp public dig at current coach Gautam Gambhir following comments criticizing former cricketers and commentators. The friction highlights ongoing tensions regarding team transitions after a drawn Test series against New Zealand.",
       "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/cricket/india-vs-new-zealand/article71762924.ece",
-      "dateLocation": "2026-12-01 | The Hindu"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/experience-optional-transition-permanent-ravi-shastri-mocks-gautam-gambhir-after-inida-head-coachs-remarks-on-commentators/articleshow/136353168.cms",
+      "dateLocation": "December 2, 2026 | New Delhi, India"
     },
     {
-      "headline": "US Federal Judge Pauses Execution of Fort Hood Shooter Nidal Hasan",
-      "brief": "A U.S. federal judge has granted a temporary stay halting the planned execution of Nidal Hasan, the military base shooter convicted of killing 13 people in 2009. The ruling gives defense counsel additional time to file formal petitions challenging the death sentence under ongoing federal legal frameworks.",
-      "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-execution-of-fort-hood-military-base-shooter/article71762925.ece",
-      "dateLocation": "2026-12-01 | The Hindu"
+      "headline": "South Africa to Offer 24-Hour ETA for World Cup",
+      "brief": "In a major boost for traveling fans ahead of the 2027 ODI World Cup, South Africa has announced plans to issue electronic travel authorization (ETA) visas to Indian supporters within just 24 hours of application.",
+      "category": "sports",
+      "sourceUrl": "https://www.livemint.com/news/world/good-news-for-indian-supporters-before-2027-odi-world-cup-south-africa-to-offer-eta-in-just-24-hours-what-to-know-11796121930639.html",
+      "dateLocation": "December 2, 2026 | Johannesburg, South Africa"
     },
     {
-      "headline": "Los Angeles Issues Alert for Life-Threatening Floods and Mudslides",
-      "brief": "Neighborhoods across Los Angeles are on high alert for torrential rainstorms threatening to trigger catastrophic flooding and dangerous mudslides. The approaching weather system poses severe risks to communities still struggling to recover from recent wildfire damage, prompting local emergency services to issue urgent safety warnings.",
+      "headline": "Madras HC Rules on Hindu Religious Identity",
+      "brief": "The Madras High Court ruled that a Hindu individual may visit a church, read the Bible, or keep religious images of Christ without forfeiting their Hindu identity. The bench emphasized that devotion does not automatically prove creedal conversion.",
       "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/us-news/los-angeles-on-alert-for-life-threatening-flooding-mudslides-11796065629682.html",
-      "dateLocation": "2026-12-01 | Livemint"
+      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/a-hindu-may-pray-in-a-church-read-the-bible-keep-image-of-christ-and-still-remain-a-hindu-madras-high-court/article71766476.ece",
+      "dateLocation": "December 2, 2026 | Chennai, India"
     },
     {
-      "headline": "Lok Sabha Debates Spark Showdown Over Delimitation and Women's Quota",
-      "brief": "Intense parliamentary debates in the Lok Sabha erupted into a major political showdown as opposition parties questioned the timing and motives behind delimitation-linked women's reservation bills. Government leaders strongly defended the legislative moves, asserting full constitutional backing against mounting opposition criticism.",
-      "category": "politics",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/lok-sabha-debates-govt-asserts-nothing-unconstitutional-as-opposition-questions-intention-beyond-delimitation-linked-women-quota-bills/articleshow/136301744.cms",
-      "dateLocation": "2026-12-01 | Economic Times"
-    },
-    {
-      "headline": "Accenture to Acquire Majority Stake in Volkswagen Subsidiary IAV",
-      "brief": "Professional services giant Accenture has announced plans to acquire a majority ownership stake in IAV, the automotive engineering subsidiary of Volkswagen. The strategic acquisition is aimed at bolstering Accenture's automotive software development and digital transformation capabilities within the evolving global mobility sector.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmU0NFQ0OHhDNkQzZGZMeTdSM0NxWGluaWg2eWNXWnhSamcyWEZzcTVDYm5wdlJTdEFNaDhSYnNmR0Q5aGhMOEVTVW5oRklkWEh5b0JOc0VkRXQtMV9rUFgwWUNENm1NVVRyWDVUZXVhQjZGaE1RQkFkQk5UVDNKbHF0eHNEc3hOclZyNi1FSlhDeldkVlZIN0ZhUHpESzF1djhCXzdRQmhpOTA?oc=5",
-      "dateLocation": "2026-12-01 | Reuters"
+      "headline": "Massive Pacific Storm Threatens Deadly Floods in LA",
+      "brief": "A powerful Pacific storm fueled by El Niño is slamming Los Angeles with torrential rainfall, forcing emergency evacuations. Authorities warn that burn scars from recent wildfires face a severe and immediate threat of dangerous, life-threatening mudslides.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/us-news/massive-la-storm-charged-by-el-ni-o-threatens-deadly-floods-11796150489840.html",
+      "dateLocation": "December 2, 2026 | Los Angeles, US"
     }
   ]
 }
