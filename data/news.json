@@ -1,124 +1,96 @@
 {
-  "lastUpdated": "2026-12-03T06:10:37.685Z",
+  "lastUpdated": "2026-12-04T07:29:17.387Z",
   "ticker": [
-    "RBI rate decision anticipated amid market caution",
-    "Modi unveils electoral overhaul ahead of 2029 vote",
-    "Delhi wakes up to hazardous air quality levels",
-    "Oil prices rise as Gulf shipping attacks persist",
-    "US Congress passes bill allowing Epstein victims to sue DOJ"
+    "RBI raises repo rate by 50 bps to 6%",
+    "ISRO operationalises NVS-03 navigation satellite",
+    "Global billionaires cross 3,300 with $19.7T wealth",
+    "Japan court recognizes overseas same-sex marriages",
+    "Woolworths reports cyber incident affecting 14M records"
   ],
   "articles": [
     {
-      "headline": "Indian shares reverse early gains ahead of RBI decision",
-      "brief": "Indian benchmark indices turned negative in early trade as investor caution prevailed ahead of the upcoming Reserve Bank of India rate decision, with analysts predicting potential policy tightening amid persistent inflation pressures.",
+      "headline": "RBI Surprises With 50 bps Repo Rate Hike",
+      "brief": "The Reserve Bank of India has unexpectedly raised the policy repo rate by 50 basis points to 6% in a decisive move to tackle persistent inflationary pressures. Governor Sanjay Malhotra noted that retail inflation has surpassed the critical 6% threshold. Consequently, home, auto, and commercial loans are expected to become costlier for borrowers nationwide.",
       "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMU5qOHk2SkFPSEYtcGdET1RkNmlIVXVMLVI5Z29NRU9iT0NiVC05ejBGU2NydzRhVkxENDQ1VFdJVk1lY0pGd19VZmRqUjNDamVxckpsbTA0MDJzNHo2YWM0a19NS2xxc2lzMjVqbC0xVTlyeFdfakh5aVV3eVJla1VWY1hoRXdGS3k4aFl5UnRBa1p5MjRsWGUyNG5semFjNVM1aHczdmVpV2ozczMxeW85QV9VUQ?oc=5",
-      "dateLocation": "03 December 2026 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+      "dateLocation": "2026-12-04 | Mumbai, India"
     },
     {
-      "headline": "Modi charts path to 2029 vote with electoral overhaul",
-      "brief": "Prime Minister Narendra Modi's administration has introduced sweeping electoral reforms aimed at reshaping the political landscape ahead of the 2029 general elections, drawing intense debate and political realignment across parliamentary parties.",
-      "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1FDdnVsZVpCM3U1MHBMX3ZiN0dYRk1YU1J1cFVlTkV2OW9mN2pRN0FBSXJBdWJ2U2dlVGo5U1dtcFY1Zi1BQ1h2UkhpOHZoVE9hTGhKbnM5Rm1VWXVpSzRldU5uMHBuZDFoamRCMkFzc3Z1MXlXd2hVTlJWTzhISlM2NnNmVFJnWExneFJRUERKZDN0X0hDbzFKVlRETmJWV0ZiZ2Jwdm9iMUU2dmkyWWFlQQ?oc=5",
-      "dateLocation": "03 December 2026 | Reuters"
-    },
-    {
-      "headline": "Oil rises on escalating Gulf shipping supply worries",
-      "brief": "Global crude oil prices climbed for a third consecutive session following a fresh surge in attacks on commercial shipping in the Gulf region, heightening concerns over potential disruptions to international energy supply chains.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
-      "dateLocation": "03 December 2026 | Reuters"
-    },
-    {
-      "headline": "Tesla reportedly scraps AI4.5 chip over memory bandwidth",
-      "brief": "Industry reports indicate that Tesla has abandoned development of its proposed AI4.5 custom semiconductor due to persistent memory bandwidth bottlenecks, prompting the electric vehicle maker to refocus its autonomous driving hardware strategy.",
+      "headline": "ISRO Restores Navigation Services With NVS-03",
+      "brief": "The Indian Space Research Organisation has successfully operationalized the NVS-03 satellite, restoring crucial position, navigation, and timing services for the NavIC constellation. This deployment overcomes recent failures in atomic clocks and past orbital insertion challenges, reinforcing India's independent aerospace navigation capabilities.",
       "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
-      "dateLocation": "03 December 2026 | Reuters"
+      "sourceUrl": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+      "dateLocation": "2026-12-04 | Bengaluru, India"
     },
     {
-      "headline": "Pernod takes India to court over bulk Scotch imports",
-      "brief": "French beverage giant Pernod Ricard has initiated legal action against Indian authorities regarding restrictions on bulk Scotch whisky imports, escalating trade frictions amid broader UK-India bilateral trade negotiations.",
+      "headline": "Japan Court Recognizes Overseas Same-Sex Marriages",
+      "brief": "In a first-of-its-kind ruling, a Japanese court has officially recognized same-sex marriages performed overseas. Legal experts consider this landmark judicial decision a significant step forward for LGBTQ+ rights in Japan, increasing pressure on the national government to legalize same-sex unions domestically.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBsaFBoTXhGVlhQNktLYlFKUURhTzRUVUlXa2VNQUdLcWJHUGlDdkE1dHVwMUdua0FoY3Q3dmdsQXo3YmttTlFvOFpYMm94eWx6dmJScTBHUHhPbnpWRHctQ2taSXZaLVFwUmxfRzJzUU1QM0xOLUtsUVd3R0xRZjZlYXlXMmY3dXVsbXNMLTlTSjlOWlNOeVlVM0lxVzY5NEJEVUJTcTFFbENFLTRlR0tkdzNXNkhseVppSQ?oc=5",
-      "dateLocation": "03 December 2026 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5",
+      "dateLocation": "2026-12-04 | Tokyo, Japan"
     },
     {
-      "headline": "Delhi wakes up to hazardous air quality as AQI hits 489",
-      "brief": "The Indian capital experienced severe air pollution conditions as the Air Quality Index breached 489 during early morning hours, prompting emergency municipal reviews and health advisories across the national capital region.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/india/delhi-aqi-today-capital-wakes-up-to-hazardous-air-as-pollution-index-hits-489-most-polluted-indian-city-hits-824-11796262118961.html",
-      "dateLocation": "03 December 2026 | Mint"
-    },
-    {
-      "headline": "Gagan Narang takes charge of Indian Olympic Association",
-      "brief": "Olympic medalist Gagan Narang assumed the presidency of the Indian Olympic Association at a crucial juncture for national sports administration, as the country prepares to host major global events and pursue the 2036 Olympic bid.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/off-the-field/gagan-narangs-ioa-presidency-comes-at-a-defining-moment-for-india/articleshow/136401631.cms",
-      "dateLocation": "03 December 2026 | Times of India"
-    },
-    {
-      "headline": "US Congress passes bill allowing Epstein victims to sue DOJ",
-      "brief": "In a bipartisan push, the US Congress has passed legislation granting Jeffrey Epstein’s victims and public officials the legal standing to sue the Justice Department to compel the full release of classified investigative files.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/us-news/epstein-files-trump-faces-fresh-challenge-as-republican-led-us-congress-passes-bill-allowing-doj-lawsuits-11796268601429.html",
-      "dateLocation": "03 December 2026 | Mint"
-    },
-    {
-      "headline": "Intel CEO outlines strategy beyond traditional CPU and GPU chips",
-      "brief": "Intel chief executive Lip-Bu Tan announced ambitious plans for the semiconductor giant to pioneer new neuromorphic architectures over the next decade, focusing heavily on power efficiency for advanced artificial intelligence workloads.",
+      "headline": "Woolworths Cyber Incident Exposes 14M Records",
+      "brief": "Australian retail giant Woolworths has announced a major cyber incident that exposed a database containing 14 million member records. The company is currently investigating the breach's full extent and working alongside cybersecurity authorities to secure affected infrastructure and notify impacted customers.",
       "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/intel-ceo-wants-the-company-to-move-beyond-cpus-and-gpus-says-hope-to-spend-next-10-to-15-years-helping/articleshow/136400317.cms",
-      "dateLocation": "03 December 2026 | Times of India"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5",
+      "dateLocation": "2026-12-04 | Sydney, Australia"
     },
     {
-      "headline": "Gold prices slip as markets pivot toward US payrolls",
-      "brief": "Bullion prices retreated from recent highs as institutional investors adjusted positions ahead of the vital upcoming United States employment report, which is expected to influence Federal Reserve monetary policy direction.",
+      "headline": "Microsoft Offers Voluntary Buyouts to 60,000 Employees",
+      "brief": "Microsoft CEO Satya Nadella has confirmed that voluntary buyout options have been extended to nearly 60,000 employees globally as the company realigns its workforce priorities. The restructuring reflects an accelerating industry-wide shift toward capital-intensive, AI-driven operational workflows across multiple international markets.",
+      "category": "business",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-buyout-offer-to-60000-employees-ceo-satya-nadella-makes-it-clear-that-not-every-team-has-got-the-memo-says-that-if-you-are-in-a-team-where-/articleshow/136442368.cms",
+      "dateLocation": "2026-12-04 | Redmond, United States"
+    },
+    {
+      "headline": "Supreme Court Upholds Adani's Dharavi Redevelopment Win",
+      "brief": "The Supreme Court has dismissed a challenge by Seclink Technologies, officially upholding the Maharashtra government's decision to award the massive 259-hectare Dharavi redevelopment project to the Adani Group following a 2022 bidding process. The ruling clears legal hurdles for one of the world's largest urban renewal initiatives.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/adani-group-dharavi-redevelopment-project-supreme-court-seclink-technologies-adani-properties-mumbai-11796361439325.html",
+      "dateLocation": "2026-12-04 | New Delhi, India"
+    },
+    {
+      "headline": "Global Billionaires Cross 3,300 With $19.7T Wealth",
+      "brief": "A new UBS report reveals that the global billionaire population has surpassed 3,300 for the first time in history, with their combined wealth scaling to a record $19.7 trillion. Analysts attribute this massive accumulation to robust AI investments, ongoing business expansion, and substantial generational wealth transfers.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/world/number-of-billionaires-worldwide-crosses-3-300-for-the-first-time-as-their-combined-wealth-hits-a-record-19-7-trillion-11796322155411.html",
+      "dateLocation": "2026-12-04 | Zurich, Switzerland"
+    },
+    {
+      "headline": "Russia Threatens Retaliation Over Detained Journalist",
+      "brief": "Moscow has issued formal warnings of retaliatory measures against Washington unless U.S. immigration authorities immediately release a detained Russian state television journalist. The diplomatic standoff adds further strain to bilateral relations between the two nations.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/us-news/russia-threatens-retaliation-over-journalist-detained-in-us-11796339858689.html",
+      "dateLocation": "2026-12-04 | Moscow, Russia"
+    },
+    {
+      "headline": "Captain Amarinder Singh Returns to Congress",
+      "brief": "In a major political realignment ahead of the upcoming 2027 Punjab assembly elections, former Punjab Chief Minister Amarinder Singh has quit the BJP and officially returned to the Congress party. The homecoming is expected to reshape political calculations across the northern state.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/homecoming-for-captain-amarinder-singh-quits-bjp-returns-to-congress-ahead-of-2027-punjab-elections/articleshow/136443453.cms",
+      "dateLocation": "2026-12-04 | Chandigarh, India"
+    },
+    {
+      "headline": "Gukesh Warns Himself as Sindarov Nears Chess Crown",
+      "brief": "Grandmaster D. Gukesh has issued a stern self-warning as Javokhir Sindarov edges closer to clinching the world chess championship crown. With only six games remaining, Sindarov holds a commanding two-point lead, requiring just 2.5 more points to secure the prestigious world title.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/chess/i-shouldnt-be-wasting-games-gukeshs-warning-to-himself-as-sindarov-edges-closer-to-world-chess-championship-crown/articleshow/136439902.cms",
+      "dateLocation": "2026-12-04 | New Delhi, India"
+    },
+    {
+      "headline": "India Imposes Quality Control Orders on 17 Aluminum Products",
+      "brief": "The Indian government has brought 17 key aluminum items under new Quality Control Orders to regulate standards across pharmaceuticals, electrical, and aerospace sectors. To accommodate small and medium manufacturers, authorities have introduced phased compliance deadlines extending through June 2028.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/govt-brings-17-aluminium-products-under-new-qco-allows-phased-compliance-for-smaller-firms-11796321159039.html",
+      "dateLocation": "2026-12-04 | New Delhi, India"
+    },
+    {
+      "headline": "Oil Extends Losses Amid Rising U.S. Supply",
+      "brief": "Crude oil prices extended their downward trajectory as rising U.S. domestic supply successfully offset ongoing geopolitical supply disruptions in the Middle East. Markets continue to weigh global demand forecasts against robust non-OPEC production growth.",
       "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-      "dateLocation": "03 December 2026 | Reuters"
-    },
-    {
-      "headline": "Space war fears mount amid Chinese secret tests and US weapons",
-      "brief": "International defense analysts have raised fresh alarms regarding militarization beyond Earth orbit following classified space tests conducted by Beijing and ongoing development of space-based defense capabilities by Washington.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/world/is-the-orbit-next-battlefield-china-s-secret-test-us-weapons-and-russia-s-nuclear-satellite-fuel-space-war-fears-11796273343117.html",
-      "dateLocation": "03 December 2026 | Mint"
-    },
-    {
-      "headline": "Walmart names former BlackRock executive Rohit Bhagat Flipkart CEO",
-      "brief": "Walmart has appointed veteran financial executive Rohit Bhagat as the new chief executive officer of Indian e-commerce major Flipkart, succeeding long-serving head Kalyan Krishnamurthy as the company scales operations.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXh2SVdqT2JpX3daMHFqcmdMN0xDVG5OOXhIeHdETmw2R01zT2VSS25MVlRXcktDY3loaV8wNklOaDQ4WjZrLWgyWW1EOGdvZndqcXZhR1JRM0xuY2dNb0VEa2g3RUxNc1RjSHlzTDBDUk5PS3k5T2xnSExQY3g3cDBuUjdhSXpYMnk1R0h2NzRtUjllRzh4NDhyb2xEZUY5QmNKZTRhODJrWFJPNWc1dGpPR0tfUDhOaWNaQjJ6cms?oc=5",
-      "dateLocation": "03 December 2026 | Reuters"
-    },
-    {
-      "headline": "Norway ruling party moves to replace Nobel Peace Prize chief",
-      "brief": "The ruling political party in Norway has initiated steps to replace the current head of the Norwegian Nobel Committee, navigating mounting political scrutiny and international controversies surrounding recent prize selections.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece",
-      "dateLocation": "03 December 2026 | The Hindu"
-    },
-    {
-      "headline": "Lenders issue auction notices as gold price drops trigger margin calls",
-      "brief": "Commercial banks and financial institutions across India have started issuing auction notices for pledged gold loans after recent sharp drops in bullion prices pushed numerous borrower accounts past permitted loan-to-value thresholds.",
-      "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/multiple-lenders-issue-gold-auction-notices-as-price-drop-triggers-margin-calls-on-loans/articleshow/136403327.cms",
-      "dateLocation": "03 December 2026 | Times of India"
-    },
-    {
-      "headline": "AAP suspends parliamentarian over cross-voting on delimitation bill",
-      "brief": "The Aam Aadmi Party has taken strict disciplinary action by suspending Lok Sabha MP Malvinder Singh Kang after he voted in favor of contentious delimitation-linked legislation, sparking intense internal party friction.",
-      "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/aap-suspends-anandpur-sahib-mp-malvinder-singh-kang-over-backing-delimitation-bill/articleshow/136401963.cms",
-      "dateLocation": "03 December 2026 | Times of India"
-    },
-    {
-      "headline": "India vs Sri Lanka 2026 schedule announced for senior players",
-      "brief": "Cricket boards have finalized the upcoming bilateral limited-overs series schedule between India and Sri Lanka, detailing dates and venues for matches featuring senior star batsmen Rohit Sharma and Virat Kohli.",
-      "category": "sports",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/new-updates/india-vs-sri-lanka-2026-schedule-when-will-rohit-sharma-and-virat-kohli-play-check-full-odi-t20i-schedule-india-squads-dates-and-venues/articleshow/136402319.cms",
-      "dateLocation": "03 December 2026 | Economic Times"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "dateLocation": "2026-12-04 | London, United Kingdom"
     }
   ]
 }
