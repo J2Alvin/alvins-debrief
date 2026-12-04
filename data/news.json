@@ -1,96 +1,103 @@
 {
-  "lastUpdated": "2026-12-04T07:29:17.387Z",
+  "lastUpdated": "2026-12-04T20:16:32.637Z",
   "ticker": [
-    "RBI raises repo rate by 50 bps to 6%",
-    "ISRO operationalises NVS-03 navigation satellite",
-    "Global billionaires cross 3,300 with $19.7T wealth",
-    "Japan court recognizes overseas same-sex marriages",
-    "Woolworths reports cyber incident affecting 14M records"
+    "RBI raises repo rate to 6% to tackle inflation",
+    "US Supreme Court allows Fort Hood shooter execution",
+    "John Bolton sentenced to six months in prison",
+    "Five killed in explosion at Russian nuclear centre",
+    "SpiceJet ordered to pay over $100M by UK court"
   ],
   "articles": [
     {
-      "headline": "RBI Surprises With 50 bps Repo Rate Hike",
-      "brief": "The Reserve Bank of India has unexpectedly raised the policy repo rate by 50 basis points to 6% in a decisive move to tackle persistent inflationary pressures. Governor Sanjay Malhotra noted that retail inflation has surpassed the critical 6% threshold. Consequently, home, auto, and commercial loans are expected to become costlier for borrowers nationwide.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
-      "dateLocation": "2026-12-04 | Mumbai, India"
-    },
-    {
-      "headline": "ISRO Restores Navigation Services With NVS-03",
-      "brief": "The Indian Space Research Organisation has successfully operationalized the NVS-03 satellite, restoring crucial position, navigation, and timing services for the NavIC constellation. This deployment overcomes recent failures in atomic clocks and past orbital insertion challenges, reinforcing India's independent aerospace navigation capabilities.",
-      "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
-      "dateLocation": "2026-12-04 | Bengaluru, India"
-    },
-    {
-      "headline": "Japan Court Recognizes Overseas Same-Sex Marriages",
-      "brief": "In a first-of-its-kind ruling, a Japanese court has officially recognized same-sex marriages performed overseas. Legal experts consider this landmark judicial decision a significant step forward for LGBTQ+ rights in Japan, increasing pressure on the national government to legalize same-sex unions domestically.",
+      "headline": "US Supreme Court Allows Fort Hood Shooter Firing Squad Execution",
+      "brief": "The US Supreme Court has cleared the way for the Fort Hood shooter's death sentence to be carried out by a firing squad. Lawyers had argued he lacked proper federal district court review.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5",
-      "dateLocation": "2026-12-04 | Tokyo, Japan"
+      "sourceUrl": "https://www.livemint.com/news/us-news/supreme-court-allows-fort-hood-shooter-s-firing-squad-execution-11796414566484.html",
+      "dateLocation": "Dec 4, 2026 | Washington"
     },
     {
-      "headline": "Woolworths Cyber Incident Exposes 14M Records",
-      "brief": "Australian retail giant Woolworths has announced a major cyber incident that exposed a database containing 14 million member records. The company is currently investigating the breach's full extent and working alongside cybersecurity authorities to secure affected infrastructure and notify impacted customers.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5",
-      "dateLocation": "2026-12-04 | Sydney, Australia"
-    },
-    {
-      "headline": "Microsoft Offers Voluntary Buyouts to 60,000 Employees",
-      "brief": "Microsoft CEO Satya Nadella has confirmed that voluntary buyout options have been extended to nearly 60,000 employees globally as the company realigns its workforce priorities. The restructuring reflects an accelerating industry-wide shift toward capital-intensive, AI-driven operational workflows across multiple international markets.",
-      "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-buyout-offer-to-60000-employees-ceo-satya-nadella-makes-it-clear-that-not-every-team-has-got-the-memo-says-that-if-you-are-in-a-team-where-/articleshow/136442368.cms",
-      "dateLocation": "2026-12-04 | Redmond, United States"
-    },
-    {
-      "headline": "Supreme Court Upholds Adani's Dharavi Redevelopment Win",
-      "brief": "The Supreme Court has dismissed a challenge by Seclink Technologies, officially upholding the Maharashtra government's decision to award the massive 259-hectare Dharavi redevelopment project to the Adani Group following a 2022 bidding process. The ruling clears legal hurdles for one of the world's largest urban renewal initiatives.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/adani-group-dharavi-redevelopment-project-supreme-court-seclink-technologies-adani-properties-mumbai-11796361439325.html",
-      "dateLocation": "2026-12-04 | New Delhi, India"
-    },
-    {
-      "headline": "Global Billionaires Cross 3,300 With $19.7T Wealth",
-      "brief": "A new UBS report reveals that the global billionaire population has surpassed 3,300 for the first time in history, with their combined wealth scaling to a record $19.7 trillion. Analysts attribute this massive accumulation to robust AI investments, ongoing business expansion, and substantial generational wealth transfers.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/world/number-of-billionaires-worldwide-crosses-3-300-for-the-first-time-as-their-combined-wealth-hits-a-record-19-7-trillion-11796322155411.html",
-      "dateLocation": "2026-12-04 | Zurich, Switzerland"
-    },
-    {
-      "headline": "Russia Threatens Retaliation Over Detained Journalist",
-      "brief": "Moscow has issued formal warnings of retaliatory measures against Washington unless U.S. immigration authorities immediately release a detained Russian state television journalist. The diplomatic standoff adds further strain to bilateral relations between the two nations.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/us-news/russia-threatens-retaliation-over-journalist-detained-in-us-11796339858689.html",
-      "dateLocation": "2026-12-04 | Moscow, Russia"
-    },
-    {
-      "headline": "Captain Amarinder Singh Returns to Congress",
-      "brief": "In a major political realignment ahead of the upcoming 2027 Punjab assembly elections, former Punjab Chief Minister Amarinder Singh has quit the BJP and officially returned to the Congress party. The homecoming is expected to reshape political calculations across the northern state.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/homecoming-for-captain-amarinder-singh-quits-bjp-returns-to-congress-ahead-of-2027-punjab-elections/articleshow/136443453.cms",
-      "dateLocation": "2026-12-04 | Chandigarh, India"
-    },
-    {
-      "headline": "Gukesh Warns Himself as Sindarov Nears Chess Crown",
-      "brief": "Grandmaster D. Gukesh has issued a stern self-warning as Javokhir Sindarov edges closer to clinching the world chess championship crown. With only six games remaining, Sindarov holds a commanding two-point lead, requiring just 2.5 more points to secure the prestigious world title.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/chess/i-shouldnt-be-wasting-games-gukeshs-warning-to-himself-as-sindarov-edges-closer-to-world-chess-championship-crown/articleshow/136439902.cms",
-      "dateLocation": "2026-12-04 | New Delhi, India"
-    },
-    {
-      "headline": "India Imposes Quality Control Orders on 17 Aluminum Products",
-      "brief": "The Indian government has brought 17 key aluminum items under new Quality Control Orders to regulate standards across pharmaceuticals, electrical, and aerospace sectors. To accommodate small and medium manufacturers, authorities have introduced phased compliance deadlines extending through June 2028.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/govt-brings-17-aluminium-products-under-new-qco-allows-phased-compliance-for-smaller-firms-11796321159039.html",
-      "dateLocation": "2026-12-04 | New Delhi, India"
-    },
-    {
-      "headline": "Oil Extends Losses Amid Rising U.S. Supply",
-      "brief": "Crude oil prices extended their downward trajectory as rising U.S. domestic supply successfully offset ongoing geopolitical supply disruptions in the Middle East. Markets continue to weigh global demand forecasts against robust non-OPEC production growth.",
+      "headline": "RBI Hikes Repo Rate to 6 Percent to Tame Inflation",
+      "brief": "The Reserve Bank of India raised its benchmark repo rate by 50 basis points to 6.00% in its second hike within three months. The move aims to combat persistent inflationary pressures while maintaining economic growth.",
       "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
-      "dateLocation": "2026-12-04 | London, United Kingdom"
+      "sourceUrl": "https://www.livemint.com/news/rbi-mpc-rate-hike-50-bps-monetary-policy-economic-growth-11796386762091.html",
+      "dateLocation": "Dec 4, 2026 | Mumbai"
+    },
+    {
+      "headline": "Former US National Security Adviser John Bolton Sentenced",
+      "brief": "John Bolton, former national security adviser to Donald Trump, was sentenced to six months behind bars after pleading guilty to a single felony charge of illegally retaining classified information.",
+      "category": "world",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 4, 2026 | Washington"
+    },
+    {
+      "headline": "Five Killed in Explosion at Russian Nuclear Research Center",
+      "brief": "Emergency officials confirmed that five people died following an explosion at a nuclear weapons research and development facility in Sarov, Russia, though authorities noted there is currently no wider threat.",
+      "category": "general",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 4, 2026 | Moscow"
+    },
+    {
+      "headline": "SpiceJet Faces Severe Blow as UK Court Orders $100 Million Payment",
+      "brief": "The UK High Court rejected SpiceJet's pandemic and supply-chain defense arguments, ordering the carrier to pay a lessor over $100 million as its financial pressures intensify.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/spicejets-financial-woes-deepen-as-london-court-awards-lessor-over-100-million-11796385811726.html",
+      "dateLocation": "Dec 4, 2026 | London"
+    },
+    {
+      "headline": "Jensen Huang Receives Top-Tier US Nuclear Security Clearance",
+      "brief": "Nvidia CEO Jensen Huang has been granted a top-tier security clearance for U.S. nuclear weapons information, triggering intensive congressional scrutiny and debate over foreign technology supply chain connections.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/jensen-huangs-nuclear-clearance-sets-off-chain-reaction-in-us/articleshow/136459870.cms",
+      "dateLocation": "Dec 4, 2026 | Washington"
+    },
+    {
+      "headline": "KL Rahul Named Vice-Captain for Upcoming India ODI Series",
+      "brief": "Shreyas Iyer has lost his role as India's ODI vice-captain ahead of the national team's upcoming matches. KL Rahul has officially taken over the deputy role under skipper Shubman Gill.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/india-vs-sri-lanka-shreyas-iyer-loses-odi-vice-captaincy-kl-rahul-takes-over/articleshow/136461802.cms",
+      "dateLocation": "Dec 4, 2026 | New Delhi"
+    },
+    {
+      "headline": "Delhi Government Exempts Electric Trucks from Entry Restrictions",
+      "brief": "To curb severe urban pollution, Delhi has announced a ten-year exemption from no-entry hours for qualifying N-2 category electric commercial trucks registered between mid-2026 and early 2027.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/india/delhi-exempts-electric-trucks-from-entry-restrictions-for-10-years-check-eligibility-and-registration-deadline-11796393804749.html",
+      "dateLocation": "Dec 4, 2026 | New Delhi"
+    },
+    {
+      "headline": "CBI Files Chargesheet Against Jet Airways and Founder Naresh Goyal",
+      "brief": "The Central Bureau of Investigation has named Jet Airways and former promoter Naresh Goyal in a major fraud chargesheet concerning an alleged multi-crore financial irregularities case.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jet-airways-bank-fraud-case-cbi-names-naresh-goyal-former-cfo-in-rs-4085-cr-chargesheet/articleshow/136457192.cms",
+      "dateLocation": "Dec 4, 2026 | New Delhi"
+    },
+    {
+      "headline": "Amit Shah Directs Police Chiefs to Integrate Pan-India CCTV Network",
+      "brief": "Union Home Minister Amit Shah urged top police officials at an Intelligence Bureau conference to build a unified pan-India surveillance grid to bolster national security protocols.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/integrate-pan-india-cctv-network-amit-shah-tells-top-police-officers/article71778463.ece",
+      "dateLocation": "Dec 4, 2026 | New Delhi"
+    },
+    {
+      "headline": "RBI Plans Introduction of Polymer Currency Notes Next Year",
+      "brief": "The Reserve Bank of India plans to roll out polymer currency notes in Rs 10 and Rs 20 denominations within the upcoming fiscal year to enhance durability alongside standard paper tender.",
+      "category": "finance",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/plastic-notes-from-next-fiscal-year-rbi-targets-april-launch-says-governor-malhotra/articleshow/136450056.cms",
+      "dateLocation": "Dec 4, 2026 | Mumbai"
+    },
+    {
+      "headline": "British Student Sentenced to Life for Premeditated Murder",
+      "brief": "A UK university student obsessed with a television crime series was handed a life sentence with a 25-year minimum term for murdering a woman in a rented attack room.",
+      "category": "general",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 4, 2026 | London"
+    },
+    {
+      "headline": "Reliance Industries Expands Global AI Footprint via New Ventures",
+      "brief": "Mukesh Ambani's Reliance Industries is aggressively pivoting deeper into global artificial intelligence and software infrastructure through expansive new corporate partnerships.",
+      "category": "technology",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/company/corporate-trends/from-crude-to-code-mukesh-ambani-pushes-reliance-into-a-bigger-global-game-reliance-industries-accenture-joint-venture-reliance-ai-business-jio-platforms/articleshow/136446450.cms",
+      "dateLocation": "Dec 4, 2026 | Mumbai"
     }
   ]
 }
