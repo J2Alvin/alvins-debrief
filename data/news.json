@@ -1,103 +1,96 @@
 {
-  "lastUpdated": "2026-12-04T20:16:32.637Z",
+  "lastUpdated": "2026-12-05T15:11:08.781Z",
   "ticker": [
-    "RBI raises repo rate to 6% to tackle inflation",
-    "US Supreme Court allows Fort Hood shooter execution",
-    "John Bolton sentenced to six months in prison",
-    "Five killed in explosion at Russian nuclear centre",
-    "SpiceJet ordered to pay over $100M by UK court"
+    "World Bank targets $100 billion fund",
+    "IIT Kharagpur bags record package",
+    "US lawmakers target China vehicles",
+    "Bill Gates criticizes Elon Musk",
+    "Gagan Narang elected IOA chief"
   ],
   "articles": [
     {
-      "headline": "US Supreme Court Allows Fort Hood Shooter Firing Squad Execution",
-      "brief": "The US Supreme Court has cleared the way for the Fort Hood shooter's death sentence to be carried out by a firing squad. Lawyers had argued he lacked proper federal district court review.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/us-news/supreme-court-allows-fort-hood-shooter-s-firing-squad-execution-11796414566484.html",
-      "dateLocation": "Dec 4, 2026 | Washington"
-    },
-    {
-      "headline": "RBI Hikes Repo Rate to 6 Percent to Tame Inflation",
-      "brief": "The Reserve Bank of India raised its benchmark repo rate by 50 basis points to 6.00% in its second hike within three months. The move aims to combat persistent inflationary pressures while maintaining economic growth.",
+      "headline": "World Bank Aims For $100 Billion Poor Nations Fund",
+      "brief": "The World Bank is pushing to match its record $100 billion funding round aimed at supporting the world's poorest nations amidst ongoing global economic headwinds.",
       "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/rbi-mpc-rate-hike-50-bps-monetary-policy-economic-growth-11796386762091.html",
-      "dateLocation": "Dec 4, 2026 | Mumbai"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
+      "dateLocation": "Dec 5, 2026 | Reuters"
     },
     {
-      "headline": "Former US National Security Adviser John Bolton Sentenced",
-      "brief": "John Bolton, former national security adviser to Donald Trump, was sentenced to six months behind bars after pleading guilty to a single felony charge of illegally retaining classified information.",
-      "category": "world",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 4, 2026 | Washington"
+      "headline": "Gold Heads For Weekly Gain Amid Weak US Jobs",
+      "brief": "Gold prices are tracking toward a second consecutive weekly gain as weak US employment data eases investor worries surrounding higher interest rates.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+      "dateLocation": "Dec 5, 2026 | Reuters"
     },
     {
-      "headline": "Five Killed in Explosion at Russian Nuclear Research Center",
-      "brief": "Emergency officials confirmed that five people died following an explosion at a nuclear weapons research and development facility in Sarov, Russia, though authorities noted there is currently no wider threat.",
-      "category": "general",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 4, 2026 | Moscow"
-    },
-    {
-      "headline": "SpiceJet Faces Severe Blow as UK Court Orders $100 Million Payment",
-      "brief": "The UK High Court rejected SpiceJet's pandemic and supply-chain defense arguments, ordering the carrier to pay a lessor over $100 million as its financial pressures intensify.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/spicejets-financial-woes-deepen-as-london-court-awards-lessor-over-100-million-11796385811726.html",
-      "dateLocation": "Dec 4, 2026 | London"
-    },
-    {
-      "headline": "Jensen Huang Receives Top-Tier US Nuclear Security Clearance",
-      "brief": "Nvidia CEO Jensen Huang has been granted a top-tier security clearance for U.S. nuclear weapons information, triggering intensive congressional scrutiny and debate over foreign technology supply chain connections.",
+      "headline": "Bank Of England Urges Quantum Security Upgrades",
+      "brief": "The Bank of England has reportedly urged major financial lenders to upgrade their quantum security frameworks as soon as possible to mitigate future systemic risks.",
       "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/jensen-huangs-nuclear-clearance-sets-off-chain-reaction-in-us/articleshow/136459870.cms",
-      "dateLocation": "Dec 4, 2026 | Washington"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0o2NkVLWFZwZHlPNnhqYlJZVmJOTGdLYzlPYmRJVE5BdXZ3ak9OVU5DYTI4R19lM1prOVNNbTViczRQX3JidXpBdHBublZkTTZrblVSS3ZSZ0lTcnBRc2I5V0kyNTRoa0c0LUZYdWhhd2M4eFAxeFhvcm80RHBqLTNQOWVXZkZHUjEweTlNN3Y0dlhycWdSSjlXRGxsbUxuLVhMeG9tcHFQX3A1R1hJdUtON0pEUQ?oc=5",
+      "dateLocation": "Dec 5, 2026 | Reuters"
     },
     {
-      "headline": "KL Rahul Named Vice-Captain for Upcoming India ODI Series",
-      "brief": "Shreyas Iyer has lost his role as India's ODI vice-captain ahead of the national team's upcoming matches. KL Rahul has officially taken over the deputy role under skipper Shubman Gill.",
+      "headline": "US Lawmakers Agree To Ban China-Linked Vehicles",
+      "brief": "US lawmakers have reached a bipartisan deal aimed at banning China-linked connected vehicles along with associated software and hardware.",
+      "category": "technology",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/us-lawmakers-reach-bipartisan-deal-to-ban-china-linked-connected-vehicles-software-and-hardware/articleshow/136479994.cms",
+      "dateLocation": "Dec 5, 2026 | Economic Times"
+    },
+    {
+      "headline": "Uzbek Party Elects President's Daughter As Leader",
+      "brief": "The ruling party in Uzbekistan has elected the president's powerful daughter as its new leader, signaling a significant political transition within the nation.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw?oc=5",
+      "dateLocation": "Dec 5, 2026 | Reuters"
+    },
+    {
+      "headline": "Uttar Pradesh Gears Up For Major Assembly Polls",
+      "brief": "Uttar Pradesh is poised for a significant political showdown ahead of upcoming assembly elections, with the ruling BJP facing strong challenges from the opposition.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/up-elections-2027-yogis-3rd-term-challenge-akhileshs-pda-gamble-and-the-battle-ahead-explained-in-10-charts/articleshow/136475512.cms",
+      "dateLocation": "Dec 5, 2026 | Times of India"
+    },
+    {
+      "headline": "IIT Kharagpur Student Bags Record Placement Offer",
+      "brief": "An IIT Kharagpur student has secured a record-breaking placement offer of nine crore rupees from a prominent US quantitative finance firm during campus drives.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/india/9-cr-payday-at-iit-kharagpur-student-bags-record-annual-package-from-us-quant-firm/articleshow/136464687.cms",
+      "dateLocation": "Dec 5, 2026 | Economic Times"
+    },
+    {
+      "headline": "Finance Minister Sitharaman To Nudge India Inc On Wages",
+      "brief": "Union Finance Minister Nirmala Sitharaman has emphasized the necessity for Indian corporations to boost wage growth following notable increases in corporate profitability.",
+      "category": "business",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/wages-will-have-to-improve-sitharaman-to-nudge-india-inc-after-pm-modis-message/articleshow/136482340.cms",
+      "dateLocation": "Dec 5, 2026 | Times of India"
+    },
+    {
+      "headline": "Gagan Narang Elected Unopposed As IOA President",
+      "brief": "Olympic medalist Gagan Narang has been elected unopposed as the new president of the Indian Olympic Association, succeeding P.T. Usha.",
       "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/india-vs-sri-lanka-shreyas-iyer-loses-odi-vice-captaincy-kl-rahul-takes-over/articleshow/136461802.cms",
-      "dateLocation": "Dec 4, 2026 | New Delhi"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/gagan-narang-elected-unopposed-as-ioa-president-to-succeed-pt-usha/articleshow/136478532.cms",
+      "dateLocation": "Dec 5, 2026 | Economic Times"
     },
     {
-      "headline": "Delhi Government Exempts Electric Trucks from Entry Restrictions",
-      "brief": "To curb severe urban pollution, Delhi has announced a ten-year exemption from no-entry hours for qualifying N-2 category electric commercial trucks registered between mid-2026 and early 2027.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/india/delhi-exempts-electric-trucks-from-entry-restrictions-for-10-years-check-eligibility-and-registration-deadline-11796393804749.html",
-      "dateLocation": "Dec 4, 2026 | New Delhi"
+      "headline": "Bill Gates Criticizes Elon Musk Over USAID Cuts",
+      "brief": "Bill Gates sharply criticized Elon Musk's claims regarding USAID budget cuts, arguing that the reduction in funding critically impacts access to life-saving medicines globally.",
+      "category": "health",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-says-elon-musk-is-a-liar-tesla-ceo-responds-says-gates-is-just-/articleshow/136481431.cms",
+      "dateLocation": "Dec 5, 2026 | Times of India"
     },
     {
-      "headline": "CBI Files Chargesheet Against Jet Airways and Founder Naresh Goyal",
-      "brief": "The Central Bureau of Investigation has named Jet Airways and former promoter Naresh Goyal in a major fraud chargesheet concerning an alleged multi-crore financial irregularities case.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jet-airways-bank-fraud-case-cbi-names-naresh-goyal-former-cfo-in-rs-4085-cr-chargesheet/articleshow/136457192.cms",
-      "dateLocation": "Dec 4, 2026 | New Delhi"
+      "headline": "Hormuz Disruption Threatens Qatar Gas Expansion",
+      "brief": "Regional disruptions near the Strait of Hormuz are expected to cause delays in Qatar's massive North Field natural gas expansion project, according to officials.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaG85SGlyZW9WZWpPSDJPb0pYc3VYV1g5LXhVMm5RaHRCdmxEcDkxY3FobW1zdW4yRGV4N1gwbVNScWctNFRPQ1M4eThuQ1ZhSGFjQUV5MjRmMVlUSEViUW9Sa2FybXVBM3dFa20tbjZ4T2VaX3RqTTBnOGVGd1NZcy1EaHdtN2VhajNOa2xLeVRBZldUdTN3R1Z2S1ZqZV9lblk3TmFSYnk3cktkOUtYemROaXU4QVdMQmc?oc=5",
+      "dateLocation": "Dec 5, 2026 | Reuters"
     },
     {
-      "headline": "Amit Shah Directs Police Chiefs to Integrate Pan-India CCTV Network",
-      "brief": "Union Home Minister Amit Shah urged top police officials at an Intelligence Bureau conference to build a unified pan-India surveillance grid to bolster national security protocols.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/national/integrate-pan-india-cctv-network-amit-shah-tells-top-police-officers/article71778463.ece",
-      "dateLocation": "Dec 4, 2026 | New Delhi"
-    },
-    {
-      "headline": "RBI Plans Introduction of Polymer Currency Notes Next Year",
-      "brief": "The Reserve Bank of India plans to roll out polymer currency notes in Rs 10 and Rs 20 denominations within the upcoming fiscal year to enhance durability alongside standard paper tender.",
-      "category": "finance",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/plastic-notes-from-next-fiscal-year-rbi-targets-april-launch-says-governor-malhotra/articleshow/136450056.cms",
-      "dateLocation": "Dec 4, 2026 | Mumbai"
-    },
-    {
-      "headline": "British Student Sentenced to Life for Premeditated Murder",
-      "brief": "A UK university student obsessed with a television crime series was handed a life sentence with a 25-year minimum term for murdering a woman in a rented attack room.",
-      "category": "general",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 4, 2026 | London"
-    },
-    {
-      "headline": "Reliance Industries Expands Global AI Footprint via New Ventures",
-      "brief": "Mukesh Ambani's Reliance Industries is aggressively pivoting deeper into global artificial intelligence and software infrastructure through expansive new corporate partnerships.",
-      "category": "technology",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/company/corporate-trends/from-crude-to-code-mukesh-ambani-pushes-reliance-into-a-bigger-global-game-reliance-industries-accenture-joint-venture-reliance-ai-business-jio-platforms/articleshow/136446450.cms",
-      "dateLocation": "Dec 4, 2026 | Mumbai"
+      "headline": "Pakistan Mine Attack Poses Strategic Security Setback",
+      "brief": "A deadly mine attack in Pakistan has triggered major security concerns, creating diplomatic and strategic setbacks for regional leadership.",
+      "category": "world",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/pakistan/how-pakistan-mine-attack-is-a-major-setback-for-shehbaz-munir-trumps-ambitions/articleshow/136483642.cms",
+      "dateLocation": "Dec 5, 2026 | Times of India"
     }
   ]
 }
