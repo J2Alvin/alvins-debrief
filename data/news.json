@@ -1,96 +1,110 @@
 {
-  "lastUpdated": "2026-12-05T15:11:08.781Z",
+  "lastUpdated": "2026-12-05T23:48:35.037Z",
   "ticker": [
     "World Bank targets $100 billion fund",
-    "IIT Kharagpur bags record package",
-    "US lawmakers target China vehicles",
-    "Bill Gates criticizes Elon Musk",
-    "Gagan Narang elected IOA chief"
+    "Iran claims oil tankers explode in Hormuz",
+    "PM Modi visits Canada for trade pact",
+    "OpenAI and Anthropic uncover encryption flaws",
+    "Mercedes seals labor deal for German sites"
   ],
   "articles": [
     {
-      "headline": "World Bank Aims For $100 Billion Poor Nations Fund",
-      "brief": "The World Bank is pushing to match its record $100 billion funding round aimed at supporting the world's poorest nations amidst ongoing global economic headwinds.",
+      "headline": "World Bank Targets $100 Billion Fund",
+      "brief": "The World Bank aims to match a record $100 billion funding round dedicated to supporting the world's poorest nations amidst ongoing global economic challenges.",
       "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
-      "dateLocation": "Dec 5, 2026 | Reuters"
+      "dateLocation": "2026-12-05 | Reuters"
     },
     {
-      "headline": "Gold Heads For Weekly Gain Amid Weak US Jobs",
-      "brief": "Gold prices are tracking toward a second consecutive weekly gain as weak US employment data eases investor worries surrounding higher interest rates.",
+      "headline": "Gold Heads for Second Weekly Gain",
+      "brief": "Gold prices are heading for their second consecutive weekly gain as weak US jobs data eases market worries regarding higher interest rates from the Federal Reserve.",
       "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-      "dateLocation": "Dec 5, 2026 | Reuters"
+      "dateLocation": "2026-12-05 | Reuters"
     },
     {
-      "headline": "Bank Of England Urges Quantum Security Upgrades",
-      "brief": "The Bank of England has reportedly urged major financial lenders to upgrade their quantum security frameworks as soon as possible to mitigate future systemic risks.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0o2NkVLWFZwZHlPNnhqYlJZVmJOTGdLYzlPYmRJVE5BdXZ3ak9OVU5DYTI4R19lM1prOVNNbTViczRQX3JidXpBdHBublZkTTZrblVSS3ZSZ0lTcnBRc2I5V0kyNTRoa0c0LUZYdWhhd2M4eFAxeFhvcm80RHBqLTNQOWVXZkZHUjEweTlNN3Y0dlhycWdSSjlXRGxsbUxuLVhMeG9tcHFQX3A1R1hJdUtON0pEUQ?oc=5",
-      "dateLocation": "Dec 5, 2026 | Reuters"
+      "headline": "Iran Claims Five Oil Tankers Explode",
+      "brief": "Iran's Revolutionary Guard Corps reported that five oil tankers caught fire in the eastern Strait of Hormuz during crude transfers along unauthorized routes.",
+      "category": "world",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms",
+      "dateLocation": "2026-12-05 | Times of India"
     },
     {
-      "headline": "US Lawmakers Agree To Ban China-Linked Vehicles",
-      "brief": "US lawmakers have reached a bipartisan deal aimed at banning China-linked connected vehicles along with associated software and hardware.",
-      "category": "technology",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/us-lawmakers-reach-bipartisan-deal-to-ban-china-linked-connected-vehicles-software-and-hardware/articleshow/136479994.cms",
-      "dateLocation": "Dec 5, 2026 | Economic Times"
+      "headline": "India Slams Pakistan Over Proxy Link",
+      "brief": "Indian government sources have strongly dismissed allegations linking an Indian proxy to a recent attack in Balochistan, attributing the incident entirely to internal insurgency.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece",
+      "dateLocation": "2026-12-05 | The Hindu"
     },
     {
-      "headline": "Uzbek Party Elects President's Daughter As Leader",
-      "brief": "The ruling party in Uzbekistan has elected the president's powerful daughter as its new leader, signaling a significant political transition within the nation.",
+      "headline": "PM Modi to Visit Canada for Trade",
+      "brief": "Prime Minister Narendra Modi is scheduled to visit Ottawa and Toronto to advance economic ties and push for the conclusion of the Comprehensive Economic Partnership Agreement.",
       "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw?oc=5",
-      "dateLocation": "Dec 5, 2026 | Reuters"
+      "sourceUrl": "https://www.livemint.com/news/world/pm-modi-to-visit-ottawa-toronto-next-week-why-india-and-canada-want-to-seal-cepa-and-what-the-trade-pact-could-mean-11796484515272.html",
+      "dateLocation": "2026-12-05 | Livemint"
     },
     {
-      "headline": "Uttar Pradesh Gears Up For Major Assembly Polls",
-      "brief": "Uttar Pradesh is poised for a significant political showdown ahead of upcoming assembly elections, with the ruling BJP facing strong challenges from the opposition.",
+      "headline": "States Ratify Delimitation Women Quota Bill",
+      "brief": "At least seven Indian states are gearing up to ratify the Constitution Amendment Bill regarding delimitation and the women's quota following its passage in Parliament.",
       "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/up-elections-2027-yogis-3rd-term-challenge-akhileshs-pda-gamble-and-the-battle-ahead-explained-in-10-charts/articleshow/136475512.cms",
-      "dateLocation": "Dec 5, 2026 | Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms",
+      "dateLocation": "2026-12-05 | Times of India"
     },
     {
-      "headline": "IIT Kharagpur Student Bags Record Placement Offer",
-      "brief": "An IIT Kharagpur student has secured a record-breaking placement offer of nine crore rupees from a prominent US quantitative finance firm during campus drives.",
+      "headline": "Unreleased AI Models Find Encryption Weaknesses",
+      "brief": "Advanced unreleased AI models from OpenAI and Anthropic have successfully uncovered security weaknesses in encryption systems, prompting discussions on tightening cybersecurity standards globally.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms",
+      "dateLocation": "2026-12-05 | Times of India"
+    },
+    {
+      "headline": "Tesla Scraps AI4.5 Chip Due to Issues",
+      "brief": "Tesla has reportedly scrapped its planned AI4.5 chip development following significant memory bandwidth issues, according to industry sources and media reports.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
+      "dateLocation": "2026-12-05 | Reuters"
+    },
+    {
+      "headline": "Mercedes Seals German Labour Deal",
+      "brief": "Mercedes has successfully reached a crucial labour agreement designed to secure manufacturing sites in Germany amid ongoing cost-cutting initiatives.",
       "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/india/9-cr-payday-at-iit-kharagpur-student-bags-record-annual-package-from-us-quant-firm/articleshow/136464687.cms",
-      "dateLocation": "Dec 5, 2026 | Economic Times"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/business/mercedes-reaches-labour-deal-to-secure-german-sites-in-cost-row/articleshow/136485813.cms",
+      "dateLocation": "2026-12-05 | The Economic Times"
     },
     {
-      "headline": "Finance Minister Sitharaman To Nudge India Inc On Wages",
-      "brief": "Union Finance Minister Nirmala Sitharaman has emphasized the necessity for Indian corporations to boost wage growth following notable increases in corporate profitability.",
+      "headline": "Centre Overhauls Customs Warehousing Rules",
+      "brief": "The Indian government has overhauled customs warehousing regulations, introducing strict mandates for digital inventory tracking, electronic cargo monitoring, and enhanced insurance requirements.",
       "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/wages-will-have-to-improve-sitharaman-to-nudge-india-inc-after-pm-modis-message/articleshow/136482340.cms",
-      "dateLocation": "Dec 5, 2026 | Times of India"
+      "sourceUrl": "https://www.livemint.com/news/india/centre-overhauls-customs-warehousing-rules-tightens-licensing-and-tracking-11796486165776.html",
+      "dateLocation": "2026-12-05 | Livemint"
     },
     {
-      "headline": "Gagan Narang Elected Unopposed As IOA President",
-      "brief": "Olympic medalist Gagan Narang has been elected unopposed as the new president of the Indian Olympic Association, succeeding P.T. Usha.",
-      "category": "sports",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/gagan-narang-elected-unopposed-as-ioa-president-to-succeed-pt-usha/articleshow/136478532.cms",
-      "dateLocation": "Dec 5, 2026 | Economic Times"
-    },
-    {
-      "headline": "Bill Gates Criticizes Elon Musk Over USAID Cuts",
-      "brief": "Bill Gates sharply criticized Elon Musk's claims regarding USAID budget cuts, arguing that the reduction in funding critically impacts access to life-saving medicines globally.",
+      "headline": "Study Shows Proof for Older Egg Viability",
+      "brief": "An early medical study using human cells and donated eggs demonstrates a proof-of-concept method to potentially render older biological eggs viable for pregnancy.",
       "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-says-elon-musk-is-a-liar-tesla-ceo-responds-says-gates-is-just-/articleshow/136481431.cms",
-      "dateLocation": "Dec 5, 2026 | Times of India"
+      "sourceUrl": "https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece",
+      "dateLocation": "2026-12-05 | The Hindu"
     },
     {
-      "headline": "Hormuz Disruption Threatens Qatar Gas Expansion",
-      "brief": "Regional disruptions near the Strait of Hormuz are expected to cause delays in Qatar's massive North Field natural gas expansion project, according to officials.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaG85SGlyZW9WZWpPSDJPb0pYc3VYV1g5LXhVMm5RaHRCdmxEcDkxY3FobW1zdW4yRGV4N1gwbVNScWctNFRPQ1M4eThuQ1ZhSGFjQUV5MjRmMVlUSEViUW9Sa2FybXVBM3dFa20tbjZ4T2VaX3RqTTBnOGVGd1NZcy1EaHdtN2VhajNOa2xLeVRBZldUdTN3R1Z2S1ZqZV9lblk3TmFSYnk3cktkOUtYemROaXU4QVdMQmc?oc=5",
-      "dateLocation": "Dec 5, 2026 | Reuters"
+      "headline": "Rohit Sharma's Message to Harmanpreet",
+      "brief": "In a special video shared by the ICC, cricketer Rohit Sharma shared words of encouragement and experience with Harmanpreet Kaur following leadership changes.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
+      "dateLocation": "2026-12-05 | Times of India"
     },
     {
-      "headline": "Pakistan Mine Attack Poses Strategic Security Setback",
-      "brief": "A deadly mine attack in Pakistan has triggered major security concerns, creating diplomatic and strategic setbacks for regional leadership.",
-      "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/pakistan/how-pakistan-mine-attack-is-a-major-setback-for-shehbaz-munir-trumps-ambitions/articleshow/136483642.cms",
-      "dateLocation": "Dec 5, 2026 | Times of India"
+      "headline": "Mumbai Launches Massive Water Taxi Network",
+      "brief": "Mumbai has officially inaugurated a 340-kilometer water taxi network featuring 44 routes across 27 different locations to alleviate metropolitan transit congestion.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/cities/mumbai/mumbai-launches-340-km-water-taxi-network-with-44-routes-across-27-locations-devyan-service-starts/article71781502.ece",
+      "dateLocation": "2026-12-05 | The Hindu"
+    },
+    {
+      "headline": "Goa Nightclub Fire Report Still Under Wraps",
+      "brief": "A full year after a tragic nightclub fire claimed 25 lives in Goa, the official magisterial inquiry report remains undisclosed, delaying further disciplinary actions.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/365-days-after-25-died-goa-nightclub-blaze-report-still-under-wraps/articleshow/136491320.cms",
+      "dateLocation": "2026-12-05 | Times of India"
     }
   ]
 }
