@@ -1,110 +1,110 @@
 {
-  "lastUpdated": "2026-12-05T23:48:35.037Z",
+  "lastUpdated": "2026-12-06T05:42:39.691Z",
   "ticker": [
-    "World Bank targets $100 billion fund",
-    "Iran claims oil tankers explode in Hormuz",
-    "PM Modi visits Canada for trade pact",
-    "OpenAI and Anthropic uncover encryption flaws",
-    "Mercedes seals labor deal for German sites"
+    "World Bank targets $100B fund for poorest nations",
+    "Strait of Hormuz disruptions severely impact energy markets",
+    "US proposes major rule change for work visa extensions",
+    "China successfully tests advanced space-based missile interceptor",
+    "Uzbekistan's ruling party elects president's daughter as leader"
   ],
   "articles": [
     {
-      "headline": "World Bank Targets $100 Billion Fund",
-      "brief": "The World Bank aims to match a record $100 billion funding round dedicated to supporting the world's poorest nations amidst ongoing global economic challenges.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
-      "dateLocation": "2026-12-05 | Reuters"
-    },
-    {
-      "headline": "Gold Heads for Second Weekly Gain",
-      "brief": "Gold prices are heading for their second consecutive weekly gain as weak US jobs data eases market worries regarding higher interest rates from the Federal Reserve.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-      "dateLocation": "2026-12-05 | Reuters"
-    },
-    {
-      "headline": "Iran Claims Five Oil Tankers Explode",
-      "brief": "Iran's Revolutionary Guard Corps reported that five oil tankers caught fire in the eastern Strait of Hormuz during crude transfers along unauthorized routes.",
-      "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms",
-      "dateLocation": "2026-12-05 | Times of India"
-    },
-    {
-      "headline": "India Slams Pakistan Over Proxy Link",
-      "brief": "Indian government sources have strongly dismissed allegations linking an Indian proxy to a recent attack in Balochistan, attributing the incident entirely to internal insurgency.",
-      "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece",
-      "dateLocation": "2026-12-05 | The Hindu"
-    },
-    {
-      "headline": "PM Modi to Visit Canada for Trade",
-      "brief": "Prime Minister Narendra Modi is scheduled to visit Ottawa and Toronto to advance economic ties and push for the conclusion of the Comprehensive Economic Partnership Agreement.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/world/pm-modi-to-visit-ottawa-toronto-next-week-why-india-and-canada-want-to-seal-cepa-and-what-the-trade-pact-could-mean-11796484515272.html",
-      "dateLocation": "2026-12-05 | Livemint"
-    },
-    {
-      "headline": "States Ratify Delimitation Women Quota Bill",
-      "brief": "At least seven Indian states are gearing up to ratify the Constitution Amendment Bill regarding delimitation and the women's quota following its passage in Parliament.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms",
-      "dateLocation": "2026-12-05 | Times of India"
-    },
-    {
-      "headline": "Unreleased AI Models Find Encryption Weaknesses",
-      "brief": "Advanced unreleased AI models from OpenAI and Anthropic have successfully uncovered security weaknesses in encryption systems, prompting discussions on tightening cybersecurity standards globally.",
+      "headline": "New York Times To Shutdown APIs To Protect Content",
+      "brief": "The New York Times has announced plans to shut down its APIs to protect its proprietary content from unauthorized scraping and use by external parties and AI models.",
       "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms",
-      "dateLocation": "2026-12-05 | Times of India"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDdHam94eGxZUGI1NGIzWU0ydUdHX3l1ZzcyTmwzOTFwRE5lZmcwRGowa1haYVF5YVJxOHB0R3ZMUGU2RFZVc0hBcUpURmZKaXhSaUphVVptUTdRZGJOVzBTbF9qWU5jd1poYkVXYnE2dXM5dXFta0FNOHRZSm5hS0RTVGMzcl9XMTZFQllMWUxwYXZPQno0YnNsZEN6UVJMYnRzQ08wZW1sdmVScF9sY21CVjlxNTA5anp4T3Zn?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
     },
     {
-      "headline": "Tesla Scraps AI4.5 Chip Due to Issues",
-      "brief": "Tesla has reportedly scrapped its planned AI4.5 chip development following significant memory bandwidth issues, according to industry sources and media reports.",
+      "headline": "Tesla Scraps AI4.5 Chip Over Memory Bandwidth Issues",
+      "brief": "According to reports, Tesla has decided to scrap its planned AI4.5 chip due to ongoing memory bandwidth limitations, forcing a pivot in its hardware roadmap for autonomous driving.",
       "category": "technology",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
-      "dateLocation": "2026-12-05 | Reuters"
+      "dateLocation": "2026-12-06 | Reuters"
     },
     {
-      "headline": "Mercedes Seals German Labour Deal",
-      "brief": "Mercedes has successfully reached a crucial labour agreement designed to secure manufacturing sites in Germany amid ongoing cost-cutting initiatives.",
+      "headline": "World Bank Aims For $100 Billion Poorest Nations Fund",
+      "brief": "The World Bank is seeking to match its record $100 billion funding round aimed at supporting financial development and recovery programs for the world's poorest nations.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
+    },
+    {
+      "headline": "India Finance Minister Confident Of Fiscal Deficit Target",
+      "brief": "India's finance minister has expressed strong confidence that the government will successfully meet its upcoming fiscal deficit targets outlined for the financial year.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQkJMakpZR3JFZ19QeFhuYzZRUlAtcFlGMVVLZTB3X25VUk5jREFDemxZRElYVS1NclhTYmVUUEgxMktCYkRqTnFwN0k1YXRDTFk5M01aUjhJdFBvTk5TdlhXa3NjUXNqM0s1dTJzc08zMTZQeDNyWG9Ud3N3d3hpQjdZY3FqQ1Rtb3dQVUhHMzhYWGpmanFnLUtVTEtGVHM1dVNZekR5RGdlZVBlNVVlTFpvZTkxRkk?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
+    },
+    {
+      "headline": "Uzbek Ruling Party Elects President's Daughter New Leader",
+      "brief": "Uzbekistan's ruling party has formally elected the president's powerful daughter as its new leader, marking a significant political transition within the Central Asian nation.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
+    },
+    {
+      "headline": "Rahul Gandhi Counters Criticism Over Delimitation Vote",
+      "brief": "Congress leader Rahul Gandhi is pushing back against criticism following the BJP's gains in a recent delimitation vote, framing the resistance around ideological clarity.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/politics-is-not-management-rahul-gandhi-counters-criticism-after-BJP-scores-in-delimitation-vote/article71783087.ece",
+      "dateLocation": "2026-12-06 | The Hindu"
+    },
+    {
+      "headline": "India's JSW Launches Own-Brand Car With Chinese Tech",
+      "brief": "India's JSW has officially launched its own-brand car utilizing advanced Chinese automotive technology to break into the growing domestic passenger vehicle market.",
       "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/business/mercedes-reaches-labour-deal-to-secure-german-sites-in-cost-row/articleshow/136485813.cms",
-      "dateLocation": "2026-12-05 | The Economic Times"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
     },
     {
-      "headline": "Centre Overhauls Customs Warehousing Rules",
-      "brief": "The Indian government has overhauled customs warehousing regulations, introducing strict mandates for digital inventory tracking, electronic cargo monitoring, and enhanced insurance requirements.",
+      "headline": "Maharashtra FDA Cracks Down On Quick-Commerce Establishments",
+      "brief": "The Maharashtra FDA has launched a major crackdown on dark stores and e-commerce food establishments, leading to suspended licenses for platforms like Blinkit, Zepto, and Swiggy.",
       "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/india/centre-overhauls-customs-warehousing-rules-tightens-licensing-and-tracking-11796486165776.html",
-      "dateLocation": "2026-12-05 | Livemint"
+      "sourceUrl": "https://www.livemint.com/news/india/tukaram-mundhe-led-maharashtra-fda-crackdown-on-blinkit-swiggy-zepto-bigbasket-establishments-what-is-behind-the-action-11796533972703.html",
+      "dateLocation": "2026-12-06 | LiveMint"
     },
     {
-      "headline": "Study Shows Proof for Older Egg Viability",
-      "brief": "An early medical study using human cells and donated eggs demonstrates a proof-of-concept method to potentially render older biological eggs viable for pregnancy.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece",
-      "dateLocation": "2026-12-05 | The Hindu"
-    },
-    {
-      "headline": "Rohit Sharma's Message to Harmanpreet",
-      "brief": "In a special video shared by the ICC, cricketer Rohit Sharma shared words of encouragement and experience with Harmanpreet Kaur following leadership changes.",
+      "headline": "Virender Sehwag Honoured With Lifetime Achievement Award",
+      "brief": "Former India cricket great Virender Sehwag received the Lifetime Achievement award at TOISA 2026 for his stellar international career and fearless legacy in world cricket.",
       "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
-      "dateLocation": "2026-12-05 | Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/toisa/virender-sehwags-fearless-legacy-honoured-india-great-wins-lifetime-achievement-award-at-toisa-2026/articleshow/136492269.cms",
+      "dateLocation": "2026-12-06 | Times of India"
     },
     {
-      "headline": "Mumbai Launches Massive Water Taxi Network",
-      "brief": "Mumbai has officially inaugurated a 340-kilometer water taxi network featuring 44 routes across 27 different locations to alleviate metropolitan transit congestion.",
-      "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/cities/mumbai/mumbai-launches-340-km-water-taxi-network-with-44-routes-across-27-locations-devyan-service-starts/article71781502.ece",
-      "dateLocation": "2026-12-05 | The Hindu"
+      "headline": "Tamil Nadu Implements Cancer Patient Nutrition Support",
+      "brief": "The Tamil Nadu government is rolling out a comprehensive nutritional support program specifically designed for patients undergoing cancer treatment across government hospitals.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/news/cities/chennai/tn-to-implement-nutrition-support-programme-for-patients-undergoing-treatment-for-cancer-in-government-hospitals/article71761493.ece",
+      "dateLocation": "2026-12-06 | The Hindu"
     },
     {
-      "headline": "Goa Nightclub Fire Report Still Under Wraps",
-      "brief": "A full year after a tragic nightclub fire claimed 25 lives in Goa, the official magisterial inquiry report remains undisclosed, delaying further disciplinary actions.",
+      "headline": "China Tests New Space Weapon Capable Of Intercepting Missiles",
+      "brief": "Recent reports indicate China has successfully tested a space-based interceptor capable of destroying surface-launched missiles in low-Earth orbit, raising strategic concerns in Washington.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/world/chinas-new-space-weapon-can-intercept-missiles-how-does-it-work-and-why-is-the-us-concerned-11796524019632.html",
+      "dateLocation": "2026-12-06 | LiveMint"
+    },
+    {
+      "headline": "Sri Lanka Arrests 120 In Chinese-Backed Scam Crackdown",
+      "brief": "Sri Lankan authorities have arrested 120 individuals in a series of coordinated raids targeting transnational financial scam operations aided by a visiting Chinese security team.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown/article71783132.ece",
+      "dateLocation": "2026-12-06 | The Hindu"
+    },
+    {
+      "headline": "India Finds Expired Flavouring At Reliance Bottler",
+      "brief": "Indian food safety inspectors have discovered expired flavoring materials at a Reliance bottling plant associated with former cricketer Muttiah Muralitharan.",
       "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/365-days-after-25-died-goa-nightclub-blaze-report-still-under-wraps/articleshow/136491320.cms",
-      "dateLocation": "2026-12-05 | Times of India"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzR2SXZWbC1LU2d4bnphZnVuVWg2Q2pqU3dsQ3JlSFRTNHhKeDdzTWRoZzRqS21LOHotNjZaQmg2NktGV0QtbUhjWDRyNWoxLTgyay1iVFpWTUVnUU55NGFOSURDZG5naDZTOGRlNnlIYUNtTEp1MkUyRW1UUkt0Sm9DSnRDUW9ROXpZR1dLandaZUNCZng1QUt2Nk1aNTFBR1pKRG1ud1AzQWd1UzY3LWx4M01fa0JUaVM3alp3?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
+    },
+    {
+      "headline": "Market Building Collapse In Indonesia Leaves Three Dead",
+      "brief": "A commercial market building collapsed suddenly in Indonesia's East Java province, resulting in three fatalities and leaving several others feared trapped beneath the rubble.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/international/market-building-collapses-in-indonesia-east-java-leaving-several-dead-december-6-2026/article71783131.ece",
+      "dateLocation": "2026-12-06 | The Hindu"
     }
   ]
 }
