@@ -1,110 +1,96 @@
 {
-  "lastUpdated": "2026-12-06T05:42:39.691Z",
+  "lastUpdated": "2026-12-06T15:12:02.115Z",
   "ticker": [
-    "World Bank targets $100B fund for poorest nations",
-    "Strait of Hormuz disruptions severely impact energy markets",
-    "US proposes major rule change for work visa extensions",
-    "China successfully tests advanced space-based missile interceptor",
-    "Uzbekistan's ruling party elects president's daughter as leader"
+    "Car bomb attacks Pakistan gold mine",
+    "SpiceJet auditors raise survival doubts",
+    "World Bank targets $100B funding",
+    "Oil tanker strikes Hormuz naval mine",
+    "NYT to shut down content APIs"
   ],
   "articles": [
     {
-      "headline": "New York Times To Shutdown APIs To Protect Content",
-      "brief": "The New York Times has announced plans to shut down its APIs to protect its proprietary content from unauthorized scraping and use by external parties and AI models.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDdHam94eGxZUGI1NGIzWU0ydUdHX3l1ZzcyTmwzOTFwRE5lZmcwRGowa1haYVF5YVJxOHB0R3ZMUGU2RFZVc0hBcUpURmZKaXhSaUphVVptUTdRZGJOVzBTbF9qWU5jd1poYkVXYnE2dXM5dXFta0FNOHRZSm5hS0RTVGMzcl9XMTZFQllMWUxwYXZPQno0YnNsZEN6UVJMYnRzQ08wZW1sdmVScF9sY21CVjlxNTA5anp4T3Zn?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "headline": "Massive car bomb strikes Pakistan gold mine",
+      "brief": "A massive car bomb was utilized in a major attack on a gold mine in Pakistan, according to a regional minister, causing significant security concerns and highlighting escalating unrest in the resource-rich region.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+      "dateLocation": "December 6, 2026 | Pakistan"
     },
     {
-      "headline": "Tesla Scraps AI4.5 Chip Over Memory Bandwidth Issues",
-      "brief": "According to reports, Tesla has decided to scrap its planned AI4.5 chip due to ongoing memory bandwidth limitations, forcing a pivot in its hardware roadmap for autonomous driving.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
-    },
-    {
-      "headline": "World Bank Aims For $100 Billion Poorest Nations Fund",
-      "brief": "The World Bank is seeking to match its record $100 billion funding round aimed at supporting financial development and recovery programs for the world's poorest nations.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
-    },
-    {
-      "headline": "India Finance Minister Confident Of Fiscal Deficit Target",
-      "brief": "India's finance minister has expressed strong confidence that the government will successfully meet its upcoming fiscal deficit targets outlined for the financial year.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQkJMakpZR3JFZ19QeFhuYzZRUlAtcFlGMVVLZTB3X25VUk5jREFDemxZRElYVS1NclhTYmVUUEgxMktCYkRqTnFwN0k1YXRDTFk5M01aUjhJdFBvTk5TdlhXa3NjUXNqM0s1dTJzc08zMTZQeDNyWG9Ud3N3d3hpQjdZY3FqQ1Rtb3dQVUhHMzhYWGpmanFnLUtVTEtGVHM1dVNZekR5RGdlZVBlNVVlTFpvZTkxRkk?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
-    },
-    {
-      "headline": "Uzbek Ruling Party Elects President's Daughter New Leader",
-      "brief": "Uzbekistan's ruling party has formally elected the president's powerful daughter as its new leader, marking a significant political transition within the Central Asian nation.",
+      "headline": "Uzbek ruling party elects new president daughter leader",
+      "brief": "In a major political shift, the ruling party in Uzbekistan has elected the president's powerful daughter as its new leader, consolidating familial political influence within the Central Asian nation.",
       "category": "politics",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "dateLocation": "December 6, 2026 | Uzbekistan"
     },
     {
-      "headline": "Rahul Gandhi Counters Criticism Over Delimitation Vote",
-      "brief": "Congress leader Rahul Gandhi is pushing back against criticism following the BJP's gains in a recent delimitation vote, framing the resistance around ideological clarity.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/national/politics-is-not-management-rahul-gandhi-counters-criticism-after-BJP-scores-in-delimitation-vote/article71783087.ece",
-      "dateLocation": "2026-12-06 | The Hindu"
+      "headline": "New York Times shuts down APIs to protect content",
+      "brief": "The New York Times has announced plans to shut down its application programming interfaces to safeguard its proprietary content from unauthorized scraping and use by external parties.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDdHam94eGxZUGI1NGIzWU0ydUdHX3l1ZzcyTmwzOTFwRE5lZmcwRGowa1haYVF5YVJxOHB0R3ZMUGU2RFZVc0hBcUpURmZKaXhSaUphVVptUTdRZGJOVzBTbF9qWU5jd1poYkVXYnE2dXM5dXFta0FNOHRZSm5hS0RTVGMzcl9XMTZFQllMWUxwYXZPQno0YnNsZEN6UVJMYnRzQ08wZW1sdmVScF9sY21CVjlxNTA5anp4T3Zn?oc=5",
+      "dateLocation": "December 6, 2026 | New York"
     },
     {
-      "headline": "India's JSW Launches Own-Brand Car With Chinese Tech",
-      "brief": "India's JSW has officially launched its own-brand car utilizing advanced Chinese automotive technology to break into the growing domestic passenger vehicle market.",
+      "headline": "Wall Street faces upcoming Federal Reserve interest rate test",
+      "brief": "US stocks face a fragile rebound as market analysts brace for the upcoming Federal Reserve interest rate outlook, which will test investor confidence and economic resilience.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+      "dateLocation": "December 6, 2026 | Wall Street"
+    },
+    {
+      "headline": "World Bank aims for $100 billion poorest nations fund",
+      "brief": "The World Bank is targeting a record $100 billion funding round aimed at supporting the world's poorest nations, mirroring past historic financial commitments to global development.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
+      "dateLocation": "December 6, 2026 | Washington"
     },
     {
-      "headline": "Maharashtra FDA Cracks Down On Quick-Commerce Establishments",
-      "brief": "The Maharashtra FDA has launched a major crackdown on dark stores and e-commerce food establishments, leading to suspended licenses for platforms like Blinkit, Zepto, and Swiggy.",
+      "headline": "SpiceJet auditors flag significant doubts over airline survival",
+      "brief": "Auditors for Indian carrier SpiceJet have raised significant doubts regarding the airline's long-term survival, compounding financial pressures following a massive quarterly loss.",
       "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/india/tukaram-mundhe-led-maharashtra-fda-crackdown-on-blinkit-swiggy-zepto-bigbasket-establishments-what-is-behind-the-action-11796533972703.html",
-      "dateLocation": "2026-12-06 | LiveMint"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEY1X3c5SGVqclBVbW1vS09EbGt2a293Y09tS0kySGhlNXRpTG9ldmNnd0VJczZWaldNdUQ1NlVCWnV0Q2lRNUxYanEyLTV2WXNObUlvRk5iOWdHVkFFZERQRTByem9wbTVRZDZKMGFtbHJKc3BhOEJCY3k1eEkxbnlmOWMxSTgtVzZYM3Q3Z29sTFBqeHFPNVk3Xy1oU2dkNnQtZUN0RlFTMFB2ZGNGSUw2aE5HbFk?oc=5",
+      "dateLocation": "December 6, 2026 | India"
     },
     {
-      "headline": "Virender Sehwag Honoured With Lifetime Achievement Award",
-      "brief": "Former India cricket great Virender Sehwag received the Lifetime Achievement award at TOISA 2026 for his stellar international career and fearless legacy in world cricket.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/toisa/virender-sehwags-fearless-legacy-honoured-india-great-wins-lifetime-achievement-award-at-toisa-2026/articleshow/136492269.cms",
-      "dateLocation": "2026-12-06 | Times of India"
+      "headline": "Oil tanker strikes naval mine and catches fire",
+      "brief": "An oil tanker struck a naval mine and caught fire in the Strait of Hormuz after allegedly ignoring prior warnings, posing renewed threats to regional maritime security.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
+      "dateLocation": "December 6, 2026 | Hormuz"
     },
     {
-      "headline": "Tamil Nadu Implements Cancer Patient Nutrition Support",
-      "brief": "The Tamil Nadu government is rolling out a comprehensive nutritional support program specifically designed for patients undergoing cancer treatment across government hospitals.",
+      "headline": "Odisha hooch tragedy claims 41 lives with arrests",
+      "brief": "Authorities in Odisha have arrested 500 individuals and seized massive quantities of illicit liquor following a major hooch tragedy that left 41 people dead across the region.",
       "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/cities/chennai/tn-to-implement-nutrition-support-programme-for-patients-undergoing-treatment-for-cancer-in-government-hospitals/article71761493.ece",
-      "dateLocation": "2026-12-06 | The Hindu"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/india/odisha-hooch-tragedy-41-dead-500-arrested-illicit-liquor-worth-rs-5-35-cr-seized/articleshow/136497490.cms",
+      "dateLocation": "December 6, 2026 | Odisha, India"
     },
     {
-      "headline": "China Tests New Space Weapon Capable Of Intercepting Missiles",
-      "brief": "Recent reports indicate China has successfully tested a space-based interceptor capable of destroying surface-launched missiles in low-Earth orbit, raising strategic concerns in Washington.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/world/chinas-new-space-weapon-can-intercept-missiles-how-does-it-work-and-why-is-the-us-concerned-11796524019632.html",
-      "dateLocation": "2026-12-06 | LiveMint"
+      "headline": "Supreme Court restricts fresh probe in Vantara case",
+      "brief": "The Supreme Court has barred fresh inquiries into matters already cleared by its appointed SIT in the Vantara case, while referring broader animal import laws to a larger bench.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/india/vantara-case-sc-bars-fresh-probe-into-sit-cleared-matters-refers-animal-import-law-to-larger-bench-what-did-it-say-11796561026433.html",
+      "dateLocation": "December 6, 2026 | New Delhi"
     },
     {
-      "headline": "Sri Lanka Arrests 120 In Chinese-Backed Scam Crackdown",
-      "brief": "Sri Lankan authorities have arrested 120 individuals in a series of coordinated raids targeting transnational financial scam operations aided by a visiting Chinese security team.",
-      "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown/article71783132.ece",
-      "dateLocation": "2026-12-06 | The Hindu"
+      "headline": "US launches labor audit of H-1B visa programs",
+      "brief": "The US Department of Labor's Office of the Inspector General has launched an audit of H-1B visa and PERM programs as part of a targeted crackdown on immigration fraud.",
+      "category": "finance",
+      "sourceUrl": "https://www.livemint.com/news/world/why-has-us-launched-audit-of-h-1b-visa-perm-programmes-what-indian-job-seekers-green-card-aspirants-should-know-11796546853067.html",
+      "dateLocation": "December 6, 2026 | Washington"
     },
     {
-      "headline": "India Finds Expired Flavouring At Reliance Bottler",
-      "brief": "Indian food safety inspectors have discovered expired flavoring materials at a Reliance bottling plant associated with former cricketer Muttiah Muralitharan.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzR2SXZWbC1LU2d4bnphZnVuVWg2Q2pqU3dsQ3JlSFRTNHhKeDdzTWRoZzRqS21LOHotNjZaQmg2NktGV0QtbUhjWDRyNWoxLTgyay1iVFpWTUVnUU55NGFOSURDZG5naDZTOGRlNnlIYUNtTEp1MkUyRW1UUkt0Sm9DSnRDUW9ROXpZR1dLandaZUNCZng1QUt2Nk1aNTFBR1pKRG1ud1AzQWd1UzY3LWx4M01fa0JUaVM3alp3?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "headline": "AI giants rattled by critical internet security flaws",
+      "brief": "Recent discoveries of critical internet security vulnerabilities have rattled major artificial intelligence developers, prompting urgent infrastructure assessments across the technology sector.",
+      "category": "technology",
+      "sourceUrl": "https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-openai-and-anthropic-found-and-why-it-matters-for-internet-security/articleshow/136492719.cms",
+      "dateLocation": "December 6, 2026 | Silicon Valley"
     },
     {
-      "headline": "Market Building Collapse In Indonesia Leaves Three Dead",
-      "brief": "A commercial market building collapsed suddenly in Indonesia's East Java province, resulting in three fatalities and leaving several others feared trapped beneath the rubble.",
-      "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/international/market-building-collapses-in-indonesia-east-java-leaving-several-dead-december-6-2026/article71783131.ece",
-      "dateLocation": "2026-12-06 | The Hindu"
+      "headline": "Government increases regulatory scrutiny of physiotherapy clinics",
+      "brief": "India's government plans to enforce stringent regulations and standardise practices across standalone physiotherapy clinics under a dedicated national framework.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/govt-to-increase-scrutiny-of-physiotherapists-clinics-with-stringent-new-regulations-standardise-physiotherapy-practice-11796537459936.html",
+      "dateLocation": "December 6, 2026 | New Delhi"
     }
   ]
 }
