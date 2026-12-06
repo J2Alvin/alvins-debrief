@@ -1,96 +1,117 @@
 {
-  "lastUpdated": "2026-12-06T15:12:02.115Z",
+  "lastUpdated": "2026-12-06T23:53:22.925Z",
   "ticker": [
-    "Car bomb attacks Pakistan gold mine",
-    "SpiceJet auditors raise survival doubts",
-    "World Bank targets $100B funding",
-    "Oil tanker strikes Hormuz naval mine",
-    "NYT to shut down content APIs"
+    "Carney plans to attend Modi rally in Toronto",
+    "Eisenkot forms minority government to oust Netanyahu",
+    "BOJ plans to raise interest rate to 1.5% next week",
+    "Ukraine army chief reports 25% drop in casualties",
+    "Indonesia discovers $200B rare earth reserves"
   ],
   "articles": [
     {
-      "headline": "Massive car bomb strikes Pakistan gold mine",
-      "brief": "A massive car bomb was utilized in a major attack on a gold mine in Pakistan, according to a regional minister, causing significant security concerns and highlighting escalating unrest in the resource-rich region.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
-      "dateLocation": "December 6, 2026 | Pakistan"
-    },
-    {
-      "headline": "Uzbek ruling party elects new president daughter leader",
-      "brief": "In a major political shift, the ruling party in Uzbekistan has elected the president's powerful daughter as its new leader, consolidating familial political influence within the Central Asian nation.",
+      "headline": "Mark Carney to join PM Modi at Toronto rally",
+      "brief": "Canadian Prime Minister Mark Carney is expected to attend a major rally with Indian Prime Minister Narendra Modi during his upcoming visit to Toronto. The high-profile event is anticipated to draw tens of thousands of attendees amidst security concerns and protests from separatist groups.",
       "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw?oc=5",
-      "dateLocation": "December 6, 2026 | Uzbekistan"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
     },
     {
-      "headline": "New York Times shuts down APIs to protect content",
-      "brief": "The New York Times has announced plans to shut down its application programming interfaces to safeguard its proprietary content from unauthorized scraping and use by external parties.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDdHam94eGxZUGI1NGIzWU0ydUdHX3l1ZzcyTmwzOTFwRE5lZmcwRGowa1haYVF5YVJxOHB0R3ZMUGU2RFZVc0hBcUpURmZKaXhSaUphVVptUTdRZGJOVzBTbF9qWU5jd1poYkVXYnE2dXM5dXFta0FNOHRZSm5hS0RTVGMzcl9XMTZFQllMWUxwYXZPQno0YnNsZEN6UVJMYnRzQ08wZW1sdmVScF9sY21CVjlxNTA5anp4T3Zn?oc=5",
-      "dateLocation": "December 6, 2026 | New York"
+      "headline": "Eisenkot announces new government formation to oust Netanyahu",
+      "brief": "Gadi Eisenkot has informed Israeli President Isaac Herzog that he has successfully formed a minority government to replace long-serving Prime Minister Benjamin Netanyahu. The proposed administration aims to secure parliamentary approval this week.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+      "dateLocation": "2026-12-06 | The Hindu"
     },
     {
-      "headline": "Wall Street faces upcoming Federal Reserve interest rate test",
-      "brief": "US stocks face a fragile rebound as market analysts brace for the upcoming Federal Reserve interest rate outlook, which will test investor confidence and economic resilience.",
+      "headline": "BOJ plans to raise interest rate to 1.5%",
+      "brief": "The Bank of Japan has reportedly informed the government of its intention to raise interest rates to 1.5% next week. The move signals a continued shift away from long-held ultra-loose monetary policies in the country.",
       "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-      "dateLocation": "December 6, 2026 | Wall Street"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
     },
     {
-      "headline": "World Bank aims for $100 billion poorest nations fund",
-      "brief": "The World Bank is targeting a record $100 billion funding round aimed at supporting the world's poorest nations, mirroring past historic financial commitments to global development.",
+      "headline": "Indonesia discovers $200 billion in rare earth reserves",
+      "brief": "Indonesian leadership has announced the discovery of massive rare earth element reserves valued at over $200 billion. The find positions the nation as a crucial player in the global supply chain for advanced technology and green energy materials.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
-      "dateLocation": "December 6, 2026 | Washington"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnJmWVBFS20wLXFIdi1SNWE1Yjl6MjhNY2QxdlIwREJlSmdIME5hX1lMb3lra1EtTVdKRFJ5OHExMF9KVVVHTjNuYzcwbGRIcnowVkxCeGZXTk5CVE92WTc4eVI2djZ5c1BwVld5YUNydTRXS1JuN1p3N3ZQOEUyM2ZUdnVEUXQxc19mXzloaW1Wai12Z0VMWDM5S1pDNERGTWxIRjNiZkQ1VDFSTjVCMF9wNE1PclVhYlBCSW9LdWdxUld4?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
     },
     {
-      "headline": "SpiceJet auditors flag significant doubts over airline survival",
-      "brief": "Auditors for Indian carrier SpiceJet have raised significant doubts regarding the airline's long-term survival, compounding financial pressures following a massive quarterly loss.",
+      "headline": "Australia investigates possible Ebola case from Congo",
+      "brief": "Health authorities in New South Wales, Australia, are testing a traveler who recently returned from the Democratic Republic of Congo for a potential Ebola infection following a severe outbreak in the region.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/australia-tests-for-possible-ebola-case-in-traveler-from-congo-11796594814202.html",
+      "dateLocation": "2026-12-06 | Livemint"
+    },
+    {
+      "headline": "Ukraine army chief reports 25% drop in casualties",
+      "brief": "Ukraine's military commander-in-chief announced that troop deaths and missing personnel have decreased by 25% compared to four months ago. The armed forces have also successfully stabilized key sections of the frontline against Russian advances.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/world/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25-11796582138344.html",
+      "dateLocation": "2026-12-06 | Livemint"
+    },
+    {
+      "headline": "India's first spy satellite RISAT-1 re-enters atmosphere",
+      "brief": "ISRO's RISAT-1, India's inaugural all-weather radar imaging satellite, has completed its mission cycle and fallen back to Earth. Launched in 2012, the satellite vastly exceeded its operational lifespan and supported critical military surveillance.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/defence/news/first-desi-spy-satellite-risat-1-that-helped-plan-surgical-strikes-falls-back-to-earth/articleshow/136510350.cms",
+      "dateLocation": "2026-12-06 | Times of India"
+    },
+    {
+      "headline": "Congress sweeps Ladakh Autonomous Hill Council elections",
+      "brief": "The Congress party secured a decisive victory in the Ladakh Autonomous Hill Development Council elections by winning 50 out of 97 seats. The strong voter turnout reflects significant public engagement despite harsh winter weather conditions.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/congress-sweeps-ladakh-hill-council-polls-wins-50-seats/articleshow/136508479.cms",
+      "dateLocation": "2026-12-06 | Times of India"
+    },
+    {
+      "headline": "US transport agency rejects recall petition for 2.2M Teslas",
+      "brief": "NHTSA has dismissed a petition seeking to recall 2.2 million Tesla vehicles over unintended acceleration allegations. After reviewing incident reports and vehicle data, the agency concluded that driver error and pedal misapplication caused the incidents.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/us-transport-agency-rejects-petition-seeking-recall-of-2-2-million-tesla-vehicles-says-has-no-basis-calls-it-likely-error-of-/articleshow/136509154.cms",
+      "dateLocation": "2026-12-06 | Times of India"
+    },
+    {
+      "headline": "Uzbek ruling party elects president's daughter as leader",
+      "brief": "Uzbekistan's ruling party has elected the influential daughter of the nation's president as its new leader. The transition marks a significant political development in the Central Asian country's leadership hierarchy.",
+      "category": "general",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
+    },
+    {
+      "headline": "SpiceJet auditors flag significant survival doubts",
+      "brief": "Auditors for Indian carrier SpiceJet have raised serious concerns regarding the airline's financial viability, citing substantial doubts over its ability to continue operations without immediate capital infusion.",
       "category": "business",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEY1X3c5SGVqclBVbW1vS09EbGt2a293Y09tS0kySGhlNXRpTG9ldmNnd0VJczZWaldNdUQ1NlVCWnV0Q2lRNUxYanEyLTV2WXNObUlvRk5iOWdHVkFFZERQRTByem9wbTVRZDZKMGFtbHJKc3BhOEJCY3k1eEkxbnlmOWMxSTgtVzZYM3Q3Z29sTFBqeHFPNVk3Xy1oU2dkNnQtZUN0RlFTMFB2ZGNGSUw2aE5HbFk?oc=5",
-      "dateLocation": "December 6, 2026 | India"
+      "dateLocation": "2026-12-06 | Reuters"
     },
     {
-      "headline": "Oil tanker strikes naval mine and catches fire",
-      "brief": "An oil tanker struck a naval mine and caught fire in the Strait of Hormuz after allegedly ignoring prior warnings, posing renewed threats to regional maritime security.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
-      "dateLocation": "December 6, 2026 | Hormuz"
+      "headline": "World Chess Championship: Gukesh draws against Sindarov",
+      "brief": "D. Gukesh settled for a draw against Javokhir Sindarov in the World Chess Championship, missing an opportunity to capitalize on a winning position. Sindarov maintains his two-point lead in the ongoing match.",
+      "category": "sports",
+      "sourceUrl": "https://www.thehindu.com/sport/gukesh-lets-sindarov-off-the-hook-still-trails-by-two-points/article71784851.ece",
+      "dateLocation": "2026-12-06 | The Hindu"
     },
     {
-      "headline": "Odisha hooch tragedy claims 41 lives with arrests",
-      "brief": "Authorities in Odisha have arrested 500 individuals and seized massive quantities of illicit liquor following a major hooch tragedy that left 41 people dead across the region.",
-      "category": "health",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/india/odisha-hooch-tragedy-41-dead-500-arrested-illicit-liquor-worth-rs-5-35-cr-seized/articleshow/136497490.cms",
-      "dateLocation": "December 6, 2026 | Odisha, India"
+      "headline": "Shrachi Bengal Tigers withdraws from Hockey India League",
+      "brief": "The Shrachi Bengal Tigers have officially pulled out of the Hockey India League just ahead of the scheduled mini auction, prompting adjustments in league planning and team rosters.",
+      "category": "sports",
+      "sourceUrl": "https://www.thehindu.com/sport/shrachi-bengal-tigers-pulls-out-of-hil-ahead-of-mini-auction/article71784727.ece",
+      "dateLocation": "2026-12-06 | The Hindu"
     },
     {
-      "headline": "Supreme Court restricts fresh probe in Vantara case",
-      "brief": "The Supreme Court has barred fresh inquiries into matters already cleared by its appointed SIT in the Vantara case, while referring broader animal import laws to a larger bench.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/india/vantara-case-sc-bars-fresh-probe-into-sit-cleared-matters-refers-animal-import-law-to-larger-bench-what-did-it-say-11796561026433.html",
-      "dateLocation": "December 6, 2026 | New Delhi"
-    },
-    {
-      "headline": "US launches labor audit of H-1B visa programs",
-      "brief": "The US Department of Labor's Office of the Inspector General has launched an audit of H-1B visa and PERM programs as part of a targeted crackdown on immigration fraud.",
+      "headline": "India and US advance talks on bilateral trade deal",
+      "brief": "Commerce Minister Piyush Goyal expressed confidence that the first tranche of an India-US bilateral trade agreement will be finalized soon following recent constructive negotiations between delegations from both countries.",
       "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/world/why-has-us-launched-audit-of-h-1b-visa-perm-programmes-what-indian-job-seekers-green-card-aspirants-should-know-11796546853067.html",
-      "dateLocation": "December 6, 2026 | Washington"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms",
+      "dateLocation": "2026-12-06 | The Economic Times"
     },
     {
-      "headline": "AI giants rattled by critical internet security flaws",
-      "brief": "Recent discoveries of critical internet security vulnerabilities have rattled major artificial intelligence developers, prompting urgent infrastructure assessments across the technology sector.",
-      "category": "technology",
-      "sourceUrl": "https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-openai-and-anthropic-found-and-why-it-matters-for-internet-security/articleshow/136492719.cms",
-      "dateLocation": "December 6, 2026 | Silicon Valley"
-    },
-    {
-      "headline": "Government increases regulatory scrutiny of physiotherapy clinics",
-      "brief": "India's government plans to enforce stringent regulations and standardise practices across standalone physiotherapy clinics under a dedicated national framework.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/govt-to-increase-scrutiny-of-physiotherapists-clinics-with-stringent-new-regulations-standardise-physiotherapy-practice-11796537459936.html",
-      "dateLocation": "December 6, 2026 | New Delhi"
+      "headline": "Car bomb used in Pakistan gold mine attack",
+      "brief": "A massive car bomb was deployed in a coordinated attack targeting a gold mine in Pakistan, according to regional government ministers. Security forces are currently investigating the security breach and casualty figures.",
+      "category": "general",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+      "dateLocation": "2026-12-06 | Reuters"
     }
   ]
 }
