@@ -1,117 +1,124 @@
 {
-  "lastUpdated": "2026-12-06T23:53:22.925Z",
+  "lastUpdated": "2026-12-07T06:04:07.949Z",
   "ticker": [
-    "Carney plans to attend Modi rally in Toronto",
-    "Eisenkot forms minority government to oust Netanyahu",
-    "BOJ plans to raise interest rate to 1.5% next week",
-    "Ukraine army chief reports 25% drop in casualties",
-    "Indonesia discovers $200B rare earth reserves"
+    "India Supertanker Attacked Off UAE",
+    "BOJ Expected To Raise Rate",
+    "Gadi Eisenkot To Form Israeli Government",
+    "Pakistan Gold Mine Car Bomb Attack",
+    "AI Giants Pause Cryptography Research"
   ],
   "articles": [
     {
-      "headline": "Mark Carney to join PM Modi at Toronto rally",
-      "brief": "Canadian Prime Minister Mark Carney is expected to attend a major rally with Indian Prime Minister Narendra Modi during his upcoming visit to Toronto. The high-profile event is anticipated to draw tens of thousands of attendees amidst security concerns and protests from separatist groups.",
-      "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
-    },
-    {
-      "headline": "Eisenkot announces new government formation to oust Netanyahu",
-      "brief": "Gadi Eisenkot has informed Israeli President Isaac Herzog that he has successfully formed a minority government to replace long-serving Prime Minister Benjamin Netanyahu. The proposed administration aims to secure parliamentary approval this week.",
+      "headline": "India Supertanker Attacked Off UAE",
+      "brief": "An Indian supertanker was among multiple commercial vessels targeted in a series of attacks off the coast of the United Arab Emirates over the weekend, raising regional maritime security concerns.",
       "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
-      "dateLocation": "2026-12-06 | The Hindu"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5",
+      "dateLocation": "Dec 7, 2026 | Reuters"
     },
     {
-      "headline": "BOJ plans to raise interest rate to 1.5%",
-      "brief": "The Bank of Japan has reportedly informed the government of its intention to raise interest rates to 1.5% next week. The move signals a continued shift away from long-held ultra-loose monetary policies in the country.",
+      "headline": "Gadi Eisenkot to Form Israel Government",
+      "brief": "Former Israeli military chief Gadi Eisenkot has announced plans to form a new coalition government, seeking to oust Prime Minister Benjamin Netanyahu amid mounting political and social pressure.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/world/who-is-gadi-eisenkot-meet-former-idf-chief-of-staff-who-is-set-to-form-the-government-oust-netanyahu-11796606488813.html",
+      "dateLocation": "Dec 7, 2026 | Livemint"
+    },
+    {
+      "headline": "Pakistan Gold Mine Hit By Car Bomb",
+      "brief": "A massive car bomb targeted a major gold mine project in Pakistan's restive region, causing extensive damage and highlighting escalating security threats to multi-billion-dollar foreign investments.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+      "dateLocation": "Dec 7, 2026 | Reuters"
+    },
+    {
+      "headline": "AI Giants Pause Cryptography Research",
+      "brief": "Major artificial intelligence labs including Google, OpenAI, and Anthropic have agreed to temporarily halt advanced cryptography research following security concerns raised by the United States NSA.",
+      "category": "technology",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/google-openai-anthropic-pause-ai-cryptography-research-as-us-nsa-weighs-curbs/articleshow/136511676.cms",
+      "dateLocation": "Dec 7, 2026 | The Economic Times"
+    },
+    {
+      "headline": "BOJ Plans Rate Hike To 1.5%",
+      "brief": "The Bank of Japan has reportedly informed the central government of its intention to raise benchmark interest rates to 1.5% during its upcoming monetary policy meeting next week.",
       "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "dateLocation": "Dec 7, 2026 | Reuters"
     },
     {
-      "headline": "Indonesia discovers $200 billion in rare earth reserves",
-      "brief": "Indonesian leadership has announced the discovery of massive rare earth element reserves valued at over $200 billion. The find positions the nation as a crucial player in the global supply chain for advanced technology and green energy materials.",
+      "headline": "Oyo Parent PRISM Seeks $2.5B Valuation",
+      "brief": "PRISM, the parent company of hospitality firm Oyo, is targeting a $2.5 billion valuation for its upcoming initial public offering in India, reflecting renewed capital market enthusiasm.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnJmWVBFS20wLXFIdi1SNWE1Yjl6MjhNY2QxdlIwREJlSmdIME5hX1lMb3lra1EtTVdKRFJ5OHExMF9KVVVHTjNuYzcwbGRIcnowVkxCeGZXTk5CVE92WTc4eVI2djZ5c1BwVld5YUNydTRXS1JuN1p3N3ZQOEUyM2ZUdnVEUXQxc19mXzloaW1Wai12Z0VMWDM5S1pDNERGTWxIRjNiZkQ1VDFSTjVCMF9wNE1PclVhYlBCSW9LdWdxUld4?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTM5Q0hLbWhOLTk2MXNtVld6QmRDeGF5ODRCWkxtVi12TEE0aXdMUGF4bFFOTGRNR0xUTEpzaHhpbHFJVzI5OTJNdEhuRmExdFo2bDdfRlJsYWtHbGItQktvcmR5eHFONE1xMUVlRExzRjJfRlI1TFVJZnFFZUpZRlBTaFlhajVNQlB2TnNLdGFLWDFiOWhnS2hGRkdob0Q0V2ZJUEVRRzJqMTJzc3VkUVNIdlpfQ3RRWHk5TUZUbDNpTnc?oc=5",
+      "dateLocation": "Dec 7, 2026 | Reuters"
     },
     {
-      "headline": "Australia investigates possible Ebola case from Congo",
-      "brief": "Health authorities in New South Wales, Australia, are testing a traveler who recently returned from the Democratic Republic of Congo for a potential Ebola infection following a severe outbreak in the region.",
+      "headline": "Australia Tests Traveler For Possible Ebola",
+      "brief": "Health authorities in New South Wales, Australia, are currently investigating a suspected case of Ebola in a traveler who recently returned from the Democratic Republic of Congo.",
       "category": "health",
       "sourceUrl": "https://www.livemint.com/news/australia-tests-for-possible-ebola-case-in-traveler-from-congo-11796594814202.html",
-      "dateLocation": "2026-12-06 | Livemint"
+      "dateLocation": "Dec 7, 2026 | Livemint"
     },
     {
-      "headline": "Ukraine army chief reports 25% drop in casualties",
-      "brief": "Ukraine's military commander-in-chief announced that troop deaths and missing personnel have decreased by 25% compared to four months ago. The armed forces have also successfully stabilized key sections of the frontline against Russian advances.",
-      "category": "world",
+      "headline": "Ukraine Army Chief Reports Drop In Casualties",
+      "brief": "Ukraine's military commander-in-chief reported a 25% reduction in soldier fatalities and missing persons over the last four months alongside stabilized defensive lines across active fronts.",
+      "category": "politics",
       "sourceUrl": "https://www.livemint.com/news/world/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25-11796582138344.html",
-      "dateLocation": "2026-12-06 | Livemint"
+      "dateLocation": "Dec 7, 2026 | Livemint"
     },
     {
-      "headline": "India's first spy satellite RISAT-1 re-enters atmosphere",
-      "brief": "ISRO's RISAT-1, India's inaugural all-weather radar imaging satellite, has completed its mission cycle and fallen back to Earth. Launched in 2012, the satellite vastly exceeded its operational lifespan and supported critical military surveillance.",
+      "headline": "India's First Spy Satellite Re-enters Earth",
+      "brief": "ISRO's RISAT-1, India's inaugural all-weather radar imaging satellite that historically provided vital surveillance data during cross-border operations, has completed its orbital life and re-entered Earth's atmosphere.",
       "category": "technology",
       "sourceUrl": "https://timesofindia.indiatimes.com/defence/news/first-desi-spy-satellite-risat-1-that-helped-plan-surgical-strikes-falls-back-to-earth/articleshow/136510350.cms",
-      "dateLocation": "2026-12-06 | Times of India"
+      "dateLocation": "Dec 7, 2026 | Times of India"
     },
     {
-      "headline": "Congress sweeps Ladakh Autonomous Hill Council elections",
-      "brief": "The Congress party secured a decisive victory in the Ladakh Autonomous Hill Development Council elections by winning 50 out of 97 seats. The strong voter turnout reflects significant public engagement despite harsh winter weather conditions.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/congress-sweeps-ladakh-hill-council-polls-wins-50-seats/articleshow/136508479.cms",
-      "dateLocation": "2026-12-06 | Times of India"
-    },
-    {
-      "headline": "US transport agency rejects recall petition for 2.2M Teslas",
-      "brief": "NHTSA has dismissed a petition seeking to recall 2.2 million Tesla vehicles over unintended acceleration allegations. After reviewing incident reports and vehicle data, the agency concluded that driver error and pedal misapplication caused the incidents.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/us-transport-agency-rejects-petition-seeking-recall-of-2-2-million-tesla-vehicles-says-has-no-basis-calls-it-likely-error-of-/articleshow/136509154.cms",
-      "dateLocation": "2026-12-06 | Times of India"
-    },
-    {
-      "headline": "Uzbek ruling party elects president's daughter as leader",
-      "brief": "Uzbekistan's ruling party has elected the influential daughter of the nation's president as its new leader. The transition marks a significant political development in the Central Asian country's leadership hierarchy.",
+      "headline": "Congress Wins Ladakhi Hill Council Polls",
+      "brief": "The Congress party successfully ended the BJP's two-term rule by securing a majority in the Ladakh Autonomous Hill Development Council and winning control of the Leh Municipal Committee.",
       "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "sourceUrl": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
+      "dateLocation": "Dec 7, 2026 | The Hindu"
     },
     {
-      "headline": "SpiceJet auditors flag significant survival doubts",
-      "brief": "Auditors for Indian carrier SpiceJet have raised serious concerns regarding the airline's financial viability, citing substantial doubts over its ability to continue operations without immediate capital infusion.",
+      "headline": "Saudi Arabia Cuts January Crude Prices",
+      "brief": "Saudi Aramco has reduced its official selling prices for flagship Arab Light crude destined for Asian buyers to multi-year lows, responding to shifting regional supply and demand dynamics.",
+      "category": "finance",
+      "sourceUrl": "https://www.livemint.com/news/world/usiran-war-saudi-arabia-cuts-january-crude-prices-for-asia-to-decades-low-says-report-11796605983633.html",
+      "dateLocation": "Dec 7, 2026 | Livemint"
+    },
+    {
+      "headline": "SpiceJet Auditors Flag Survival Doubts",
+      "brief": "External auditors for Indian carrier SpiceJet have highlighted significant going-concern doubts regarding the airline's future financial stability and capacity to maintain ongoing business operations.",
       "category": "business",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEY1X3c5SGVqclBVbW1vS09EbGt2a293Y09tS0kySGhlNXRpTG9ldmNnd0VJczZWaldNdUQ1NlVCWnV0Q2lRNUxYanEyLTV2WXNObUlvRk5iOWdHVkFFZERQRTByem9wbTVRZDZKMGFtbHJKc3BhOEJCY3k1eEkxbnlmOWMxSTgtVzZYM3Q3Z29sTFBqeHFPNVk3Xy1oU2dkNnQtZUN0RlFTMFB2ZGNGSUw2aE5HbFk?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "dateLocation": "Dec 7, 2026 | Reuters"
     },
     {
-      "headline": "World Chess Championship: Gukesh draws against Sindarov",
-      "brief": "D. Gukesh settled for a draw against Javokhir Sindarov in the World Chess Championship, missing an opportunity to capitalize on a winning position. Sindarov maintains his two-point lead in the ongoing match.",
+      "headline": "Rachin Ravindra Targets Test Series Win",
+      "brief": "New Zealand batter Rachin Ravindra expressed ambitions of securing a historic Test cricket series victory on Australian soil, ending a decades-long drought for the national team.",
       "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/gukesh-lets-sindarov-off-the-hook-still-trails-by-two-points/article71784851.ece",
-      "dateLocation": "2026-12-06 | The Hindu"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/youre-allowed-to-dream-rachin-ravindra-eyes-historic-test-series-win-in-australia-after-41-years/articleshow/136515818.cms",
+      "dateLocation": "Dec 7, 2026 | The Economic Times"
     },
     {
-      "headline": "Shrachi Bengal Tigers withdraws from Hockey India League",
-      "brief": "The Shrachi Bengal Tigers have officially pulled out of the Hockey India League just ahead of the scheduled mini auction, prompting adjustments in league planning and team rosters.",
+      "headline": "Health Insurance Portability After Age 60",
+      "brief": "Financial advisors analyze whether policyholders should switch health insurance providers after turning sixty, evaluating how waiting periods, cumulative bonuses, and coverage benefits carry over.",
+      "category": "health",
+      "sourceUrl": "https://economictimes.indiatimes.com/wealth/insure/health-insurance-portability-after-60-will-your-waiting-period-benefits-and-coverage-remain-intact-if-you-switch/articleshow/136515294.cms",
+      "dateLocation": "Dec 7, 2026 | The Economic Times"
+    },
+    {
+      "headline": "Sania Mirza Advocates For Indian Olympics",
+      "brief": "Former tennis star Sania Mirza writes on the transformative national ambition of hosting the Olympic Games, emphasizing that the dream belongs to every citizen across the country.",
       "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/shrachi-bengal-tigers-pulls-out-of-hil-ahead-of-mini-auction/article71784727.ece",
-      "dateLocation": "2026-12-06 | The Hindu"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/more-sports/others/sania-mirza-writes-the-vision-of-olympic-dream-belongs-to-every-indian/articleshow/136513601.cms",
+      "dateLocation": "Dec 7, 2026 | Times of India"
     },
     {
-      "headline": "India and US advance talks on bilateral trade deal",
-      "brief": "Commerce Minister Piyush Goyal expressed confidence that the first tranche of an India-US bilateral trade agreement will be finalized soon following recent constructive negotiations between delegations from both countries.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms",
-      "dateLocation": "2026-12-06 | The Economic Times"
-    },
-    {
-      "headline": "Car bomb used in Pakistan gold mine attack",
-      "brief": "A massive car bomb was deployed in a coordinated attack targeting a gold mine in Pakistan, according to regional government ministers. Security forces are currently investigating the security breach and casualty figures.",
+      "headline": "India And Brazil Strengthen Strategic Ties",
+      "brief": "Brazilian ambassador Kenneth Félix Haczynski da Nóbrega discussed deepening bilateral trade, Mercosur expansion, and expanded defense cooperation to hit ambitious economic targets.",
       "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
-      "dateLocation": "2026-12-06 | Reuters"
+      "sourceUrl": "https://www.livemint.com/news/india-brazil-trade-deal-mercosur-expansion-defence-cooperation-11796612977308.html",
+      "dateLocation": "Dec 7, 2026 | Livemint"
     }
   ]
 }
