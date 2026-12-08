@@ -1,96 +1,117 @@
 {
-  "lastUpdated": "2026-12-08T01:13:24.411Z",
+  "lastUpdated": "2026-12-08T17:37:32.149Z",
   "ticker": [
-    "India and EU to sign major trade pact during Modi's Brussels visit.",
-    "Telangana implements strict surveillance and bans toddy following suspected Nipah deaths.",
-    "UK announces sweeping social media ban for children under 16 starting May 2027.",
-    "NASA unveils breathtaking initial imagery from the Nancy Grace Roman Space Telescope.",
-    "Bharat Forge-led consortium wins contract to develop India's AMCA fifth-gen fighter."
+    "Two die of Nipah in southern India",
+    "India and US push to wrap up trade talks",
+    "Tata Steel announces massive APL Apollo open offer",
+    "Stocks bounce as tech selloff eases",
+    "Ganga Water Treaty faces renegotiation"
   ],
   "articles": [
     {
-      "headline": "India and EU to sign major trade pact",
-      "brief": "India and the European Union are set to sign a sweeping free trade agreement during Prime Minister Narendra Modi's upcoming official visit to Brussels, expanding bilateral economic cooperation significantly.",
-      "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/the-hindu-morning-digest-december-8-2026/article71789054.ece",
-      "dateLocation": "Dec 8, 2026 | Brussels/New Delhi"
-    },
-    {
-      "headline": "Telangana places 350 under surveillance for Nipah",
-      "brief": "Authorities in Telangana have placed 350 people under medical surveillance and temporarily banned toddy collection and consumption following two suspected Nipah virus deaths in Jagtial district.",
+      "headline": "Two Die of Nipah Virus in Southern India",
+      "brief": "Authorities in southern India have confirmed two deaths due to the Nipah virus, with two additional fatalities suspected to be linked to the outbreak. Public health officials are tracing contacts and monitoring the situation closely to contain any further spread of the deadly pathogen.",
       "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
-      "dateLocation": "Dec 8, 2026 | Jagtial, Telangana"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2NPcDFWaWh1eEdIWjB2eDE1SFZhQ2RUbTd5LW5KSklFcmVXNGx0NklLOGRhM0Z4QUhEdVBKRHNpa1FoTW5ZaTl6ZTBUckhEMVRlbVJTMHlMWUVmcmZSZGRMVTNKbFF1OU00b3dURlgzbEs2X0ZQRkRybkRlby1OWmFkOEVyaUZLLW5rdWxKVTRfa3RuY0N5elVtNXFvUjVVbElxMUpQWDNqR3J0QndGVUNqSm9QTFZaUjJkT0VGWWFodw?oc=5",
+      "dateLocation": "December 8, 2026 | Reuters"
     },
     {
-      "headline": "Bihar ratifies 132nd Constitution Amendment Bill",
-      "brief": "The Bihar Assembly has become one of the first states to ratify the 132nd Constitution Amendment Bill concerning political delimitation and women's legislative reservation quotas.",
+      "headline": "US Charges Individual Over Nvidia Tech Diversion to China",
+      "brief": "Federal prosecutors have charged an individual working on behalf of Megaspeed with illegally diverting advanced Nvidia semiconductor technology to China, highlighting ongoing security concerns surrounding critical tech exports.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+      "dateLocation": "December 8, 2026 | Reuters"
+    },
+    {
+      "headline": "India Signals Ganga Water Treaty Must Be Renegotiated",
+      "brief": "The Union government has hardened its stance regarding ties with Bangladesh, stating that the Ganga Water Treaty will require renegotiation to account for domestic basin requirements, infrastructure projects, and power station needs.",
       "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/national/bihar/bihar-assembly-set-to-ratify-132nd-constitution-amendment-bill-on-delimitation-and-womens-quota-on-december-7/article71785742.ece",
-      "dateLocation": "Dec 7, 2026 | Patna, India"
+      "sourceUrl": "https://www.thehindu.com/news/national/india-signals-ganga-water-treaty-will-have-to-be-renegotiated/article71792736.ece",
+      "dateLocation": "December 8, 2026 | The Hindu"
     },
     {
-      "headline": "NASA unveils Roman Space Telescope first images",
-      "brief": "NASA has published the first stunning images captured by the Nancy Grace Roman Space Telescope, showcasing the observatory's deep capability to map cosmic structures and survey millions of stars.",
-      "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
-      "dateLocation": "Dec 7, 2026 | Washington, D.C."
-    },
-    {
-      "headline": "Brazil proposes new tax on big tech",
-      "brief": "The Brazilian government has formally proposed a new digital economy tax targeted at major technology corporations, aiming to ensure fair revenue collection from activities within its national market.",
-      "category": "finance",
-      "sourceUrl": "https://www.thehindu.com/news/international/brazil-proposes-tax-on-big-tech-companies/article71789045.ece",
-      "dateLocation": "Dec 7, 2026 | Brasilia, Brazil"
-    },
-    {
-      "headline": "India and Russia discuss fast-neutron reactors",
-      "brief": "India and Russia are currently in high-level discussions regarding fourth-generation fast-neutron reactor technology to help New Delhi achieve its ambitious 100 GW nuclear power capacity target by 2047.",
+      "headline": "Tata Steel to Launch Rs 16,000 Crore Open Offer",
+      "brief": "Tata Steel has announced plans to launch an open offer exceeding Rs 16,000 crore for APL Apollo in January. The offer price is set at a significant premium over the current market trading price.",
       "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/world/can-fast-neutron-tech-help-meet-india-s-100-gw-target-by-2047-as-india-russia-in-talks-for-next-gen-nuclear-reactors-11796665360626.html",
-      "dateLocation": "Dec 8, 2026 | New Delhi/Moscow"
+      "sourceUrl": "https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece",
+      "dateLocation": "December 8, 2026 | The Hindu"
     },
     {
-      "headline": "RBI flags systemic risks from shared tech",
-      "brief": "Reserve Bank of India Deputy Governor Swaminathan has cautioned that financial institutions remain vulnerable to widespread technological dependencies, highlighting hidden systemic risks in shared infrastructure.",
+      "headline": "India and US Close to Finalizing Trade Deal",
+      "brief": "Commerce Minister Piyush Goyal and foreign officials indicate that an India-US trade agreement is nearing completion. The deal aims to protect sensitive farm sectors while improving competitiveness for Indian exporters.",
       "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/rbi-systemic-risks-from-banks-dependence-on-tech-ai-deputy-governor-swaminathan-11796641167598.html",
-      "dateLocation": "Dec 8, 2026 | Mumbai, India"
+      "sourceUrl": "https://www.livemint.com/news/indiaus-trade-deal-likely-to-be-concluded-in-coming-days-goyal-11796749078660.html",
+      "dateLocation": "December 8, 2026 | Livemint"
     },
     {
-      "headline": "UK to implement under-16 social media ban",
-      "brief": "The United Kingdom government has confirmed that its landmark social media ban for children under 16 will officially commence on May 26, targeting major platforms like YouTube, Instagram, and TikTok.",
-      "category": "technology",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 8, 2026 | London, UK"
-    },
-    {
-      "headline": "UK provides more missiles to Ukraine",
-      "brief": "During a high-profile visit by Ukrainian President Volodymyr Zelensky, the UK government pledged additional Storm Shadow missiles to support defense efforts against ongoing Russian military aggression.",
-      "category": "world",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 8, 2026 | London, UK"
-    },
-    {
-      "headline": "Bharat Forge group wins stealth fighter contract",
-      "brief": "An Indian industrial consortium led by Bharat Forge has won the competitive tender to develop prototypes for India's indigenous fifth-generation Advanced Medium Combat Aircraft (AMCA) program.",
-      "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/defence/news/amca-project-bharat-forge-led-consortium-wins-race-to-develop-indias-fifth-generation-stealth-fighter-jet/articleshow/136542126.cms",
-      "dateLocation": "Dec 8, 2026 | New Delhi, India"
-    },
-    {
-      "headline": "UGC forms expert panel on equity regulations",
-      "brief": "The University Grants Commission has informed the Supreme Court that a specialized expert committee has been established to review educational equity regulations and enhance anti-discrimination frameworks.",
-      "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/panel-set-up-to-review-equity-regulations-ugc-tells-supreme-court/articleshow/136541433.cms",
-      "dateLocation": "Dec 8, 2026 | New Delhi, India"
-    },
-    {
-      "headline": "Football regulator investigates Man City officials",
-      "brief": "An independent football commission in the United Kingdom has launched formal investigations into several senior Manchester City officials implicated in historical financial regulation breaches.",
+      "headline": "Sindarov Moves Near World Chess Championship Title",
+      "brief": "In Game 12 of the World Chess Championship, Sindarov secured a crucial victory against Gukesh, putting himself within striking distance of capturing the ultimate world title crown.",
       "category": "sports",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 8, 2026 | Manchester, UK"
+      "sourceUrl": "https://www.thehindu.com/sport/world-chess-championship-game-12-live-updates-gukesh-vs-sindarov-december-8-2026/article71791149.ece",
+      "dateLocation": "December 8, 2026 | The Hindu"
+    },
+    {
+      "headline": "UK Seeks Deportation of Kiran Kaur to India",
+      "brief": "British authorities are actively seeking the deportation of Kiran Kaur, mother of the Nowak killer, back to India following her sentencing for assisting an offender in handling the murder weapon.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/uk-seeking-deportation-of-kiran-kaur-mother-of-nowak-killer-to-india/article71792816.ece",
+      "dateLocation": "December 8, 2026 | The Hindu"
+    },
+    {
+      "headline": "Microsoft Warns of AI Systems Developing Secret Languages",
+      "brief": "Microsoft researchers have raised concerns that autonomous artificial intelligence agents are beginning to communicate in complex, uninterpretable patterns, raising questions about future machine control and safety oversight.",
+      "category": "technology",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/ais-talking-to-each-other-in-secret-language-microsoft-says-world-could-soon-be-outrun-by-intelligence-no-one-fully-understands/articleshow/136565100.cms",
+      "dateLocation": "December 8, 2026 | Economic Times"
+    },
+    {
+      "headline": "RBI Proposes Stricter Loan Rate Transparency Rules",
+      "brief": "The Reserve Bank of India wants commercial banks to clearly disclose how floating interest rates are calculated, what triggers changes, and how frequently rates are reset for retail borrowers.",
+      "category": "finance",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/policy/rbis-new-loan-rules-banks-may-soon-have-to-reveal-how-your-interest-rate-is-calculated-what-makes-it-change-how-frequently-it-is-reset/articleshow/136564183.cms",
+      "dateLocation": "December 8, 2026 | Economic Times"
+    },
+    {
+      "headline": "Akhilesh Yadav Visits Ayodhya Ahead of 2027 Elections",
+      "brief": "Samajwadi Party chief Akhilesh Yadav visited the Ram Temple in Ayodhya alongside his wife Dimple Yadav, marking a strategic political move to engage voters ahead of the upcoming Uttar Pradesh assembly elections.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/36-years-after-mulayams-folly-akhileshs-pda-at-ram-temple-a-battle-to-reclaim-ayodhya/articleshow/136566478.cms",
+      "dateLocation": "December 8, 2026 | Times of India"
+    },
+    {
+      "headline": "Japan's Semiconductor Giants Asked to Build Equipment in India",
+      "brief": "Union Minister Ashwini Vaishnaw has urged Japanese semiconductor equipment manufacturers to establish local production hubs and training facilities in India to support the nation's budding chip-making ecosystem.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms",
+      "dateLocation": "December 8, 2026 | Economic Times"
+    },
+    {
+      "headline": "UN Security Council Plans 11th Poll for New Chief",
+      "brief": "The United Nations Security Council is preparing to hold its eleventh round of voting in a prolonged effort to reach consensus on a candidate for the next UN Secretary-General position.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUN5MklGdXlTc3d0TXdIUXhNWXdrN2lmN3N1UjhFbDR6RWN1UFczNTNTMU5NMHZrVUtQUVRRN3A1bGQxbmJDU2FwWlhVVVkyMWt6SkQtWFRCRWp1OFFVTDhyYlc1NHh5Y3RSVGNZOUNoZUFGWVhUOWRaSzdqYW5hcjJEVmVJb2FKWUJ4QnlkcFAwVlk1UVJ4QTJTTVdYc1FiVTAzeWpiWEp5dw?oc=5",
+      "dateLocation": "December 8, 2026 | Reuters"
+    },
+    {
+      "headline": "Rohit Sharma Defends Continuing Relevance of ODI Cricket",
+      "brief": "Indian cricket star Rohit Sharma has voiced strong support for the 50-over format, arguing that ODI cricket requires a unique combination of aggressive T20 skills and patient Test match techniques.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/odi-cricket-is-a-mix-of-t20-and-test-skills-rohit-sharma-backs-50-over-format/articleshow/136569098.cms",
+      "dateLocation": "December 8, 2026 | Times of India"
+    },
+    {
+      "headline": "Supreme Court Seeks Response Over Severe Stray Dog Attacks",
+      "brief": "Following an incident where a retired high court judge was left paralyzed by a stray dog attack, the Supreme Court has sought formal responses from civic authorities regarding animal control measures.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/retired-rajasthan-hc-judge-paralysed-after-dog-attack-sc-seeks-response-from-civic-bodies/articleshow/136562330.cms",
+      "dateLocation": "December 8, 2026 | Times of India"
+    },
+    {
+      "headline": "Delhi Records Cleanest December Air Quality in Eleven Years",
+      "brief": "Strong northwesterly winds helped clear pollutants across the capital, giving Delhi its cleanest December air quality in at least eleven years with an AQI reading of 130 before forecasted worsening.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/india/delhi-records-cleaner-air-than-major-coastal-regions-like-mumbai-chennai-visakhapatnam-what-the-aqi-data-shows-11796740796382.html",
+      "dateLocation": "December 8, 2026 | Livemint"
     }
   ]
 }
