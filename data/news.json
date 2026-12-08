@@ -1,124 +1,96 @@
 {
-  "lastUpdated": "2026-12-07T06:04:07.949Z",
+  "lastUpdated": "2026-12-08T01:13:24.411Z",
   "ticker": [
-    "India Supertanker Attacked Off UAE",
-    "BOJ Expected To Raise Rate",
-    "Gadi Eisenkot To Form Israeli Government",
-    "Pakistan Gold Mine Car Bomb Attack",
-    "AI Giants Pause Cryptography Research"
+    "India and EU to sign major trade pact during Modi's Brussels visit.",
+    "Telangana implements strict surveillance and bans toddy following suspected Nipah deaths.",
+    "UK announces sweeping social media ban for children under 16 starting May 2027.",
+    "NASA unveils breathtaking initial imagery from the Nancy Grace Roman Space Telescope.",
+    "Bharat Forge-led consortium wins contract to develop India's AMCA fifth-gen fighter."
   ],
   "articles": [
     {
-      "headline": "India Supertanker Attacked Off UAE",
-      "brief": "An Indian supertanker was among multiple commercial vessels targeted in a series of attacks off the coast of the United Arab Emirates over the weekend, raising regional maritime security concerns.",
+      "headline": "India and EU to sign major trade pact",
+      "brief": "India and the European Union are set to sign a sweeping free trade agreement during Prime Minister Narendra Modi's upcoming official visit to Brussels, expanding bilateral economic cooperation significantly.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5",
-      "dateLocation": "Dec 7, 2026 | Reuters"
+      "sourceUrl": "https://www.thehindu.com/news/the-hindu-morning-digest-december-8-2026/article71789054.ece",
+      "dateLocation": "Dec 8, 2026 | Brussels/New Delhi"
     },
     {
-      "headline": "Gadi Eisenkot to Form Israel Government",
-      "brief": "Former Israeli military chief Gadi Eisenkot has announced plans to form a new coalition government, seeking to oust Prime Minister Benjamin Netanyahu amid mounting political and social pressure.",
+      "headline": "Telangana places 350 under surveillance for Nipah",
+      "brief": "Authorities in Telangana have placed 350 people under medical surveillance and temporarily banned toddy collection and consumption following two suspected Nipah virus deaths in Jagtial district.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
+      "dateLocation": "Dec 8, 2026 | Jagtial, Telangana"
+    },
+    {
+      "headline": "Bihar ratifies 132nd Constitution Amendment Bill",
+      "brief": "The Bihar Assembly has become one of the first states to ratify the 132nd Constitution Amendment Bill concerning political delimitation and women's legislative reservation quotas.",
       "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/world/who-is-gadi-eisenkot-meet-former-idf-chief-of-staff-who-is-set-to-form-the-government-oust-netanyahu-11796606488813.html",
-      "dateLocation": "Dec 7, 2026 | Livemint"
+      "sourceUrl": "https://www.thehindu.com/news/national/bihar/bihar-assembly-set-to-ratify-132nd-constitution-amendment-bill-on-delimitation-and-womens-quota-on-december-7/article71785742.ece",
+      "dateLocation": "Dec 7, 2026 | Patna, India"
     },
     {
-      "headline": "Pakistan Gold Mine Hit By Car Bomb",
-      "brief": "A massive car bomb targeted a major gold mine project in Pakistan's restive region, causing extensive damage and highlighting escalating security threats to multi-billion-dollar foreign investments.",
+      "headline": "NASA unveils Roman Space Telescope first images",
+      "brief": "NASA has published the first stunning images captured by the Nancy Grace Roman Space Telescope, showcasing the observatory's deep capability to map cosmic structures and survey millions of stars.",
+      "category": "technology",
+      "sourceUrl": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
+      "dateLocation": "Dec 7, 2026 | Washington, D.C."
+    },
+    {
+      "headline": "Brazil proposes new tax on big tech",
+      "brief": "The Brazilian government has formally proposed a new digital economy tax targeted at major technology corporations, aiming to ensure fair revenue collection from activities within its national market.",
+      "category": "finance",
+      "sourceUrl": "https://www.thehindu.com/news/international/brazil-proposes-tax-on-big-tech-companies/article71789045.ece",
+      "dateLocation": "Dec 7, 2026 | Brasilia, Brazil"
+    },
+    {
+      "headline": "India and Russia discuss fast-neutron reactors",
+      "brief": "India and Russia are currently in high-level discussions regarding fourth-generation fast-neutron reactor technology to help New Delhi achieve its ambitious 100 GW nuclear power capacity target by 2047.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/world/can-fast-neutron-tech-help-meet-india-s-100-gw-target-by-2047-as-india-russia-in-talks-for-next-gen-nuclear-reactors-11796665360626.html",
+      "dateLocation": "Dec 8, 2026 | New Delhi/Moscow"
+    },
+    {
+      "headline": "RBI flags systemic risks from shared tech",
+      "brief": "Reserve Bank of India Deputy Governor Swaminathan has cautioned that financial institutions remain vulnerable to widespread technological dependencies, highlighting hidden systemic risks in shared infrastructure.",
+      "category": "finance",
+      "sourceUrl": "https://www.livemint.com/news/rbi-systemic-risks-from-banks-dependence-on-tech-ai-deputy-governor-swaminathan-11796641167598.html",
+      "dateLocation": "Dec 8, 2026 | Mumbai, India"
+    },
+    {
+      "headline": "UK to implement under-16 social media ban",
+      "brief": "The United Kingdom government has confirmed that its landmark social media ban for children under 16 will officially commence on May 26, targeting major platforms like YouTube, Instagram, and TikTok.",
+      "category": "technology",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 8, 2026 | London, UK"
+    },
+    {
+      "headline": "UK provides more missiles to Ukraine",
+      "brief": "During a high-profile visit by Ukrainian President Volodymyr Zelensky, the UK government pledged additional Storm Shadow missiles to support defense efforts against ongoing Russian military aggression.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
-      "dateLocation": "Dec 7, 2026 | Reuters"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 8, 2026 | London, UK"
     },
     {
-      "headline": "AI Giants Pause Cryptography Research",
-      "brief": "Major artificial intelligence labs including Google, OpenAI, and Anthropic have agreed to temporarily halt advanced cryptography research following security concerns raised by the United States NSA.",
-      "category": "technology",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/google-openai-anthropic-pause-ai-cryptography-research-as-us-nsa-weighs-curbs/articleshow/136511676.cms",
-      "dateLocation": "Dec 7, 2026 | The Economic Times"
-    },
-    {
-      "headline": "BOJ Plans Rate Hike To 1.5%",
-      "brief": "The Bank of Japan has reportedly informed the central government of its intention to raise benchmark interest rates to 1.5% during its upcoming monetary policy meeting next week.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
-      "dateLocation": "Dec 7, 2026 | Reuters"
-    },
-    {
-      "headline": "Oyo Parent PRISM Seeks $2.5B Valuation",
-      "brief": "PRISM, the parent company of hospitality firm Oyo, is targeting a $2.5 billion valuation for its upcoming initial public offering in India, reflecting renewed capital market enthusiasm.",
+      "headline": "Bharat Forge group wins stealth fighter contract",
+      "brief": "An Indian industrial consortium led by Bharat Forge has won the competitive tender to develop prototypes for India's indigenous fifth-generation Advanced Medium Combat Aircraft (AMCA) program.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTM5Q0hLbWhOLTk2MXNtVld6QmRDeGF5ODRCWkxtVi12TEE0aXdMUGF4bFFOTGRNR0xUTEpzaHhpbHFJVzI5OTJNdEhuRmExdFo2bDdfRlJsYWtHbGItQktvcmR5eHFONE1xMUVlRExzRjJfRlI1TFVJZnFFZUpZRlBTaFlhajVNQlB2TnNLdGFLWDFiOWhnS2hGRkdob0Q0V2ZJUEVRRzJqMTJzc3VkUVNIdlpfQ3RRWHk5TUZUbDNpTnc?oc=5",
-      "dateLocation": "Dec 7, 2026 | Reuters"
+      "sourceUrl": "https://timesofindia.indiatimes.com/defence/news/amca-project-bharat-forge-led-consortium-wins-race-to-develop-indias-fifth-generation-stealth-fighter-jet/articleshow/136542126.cms",
+      "dateLocation": "Dec 8, 2026 | New Delhi, India"
     },
     {
-      "headline": "Australia Tests Traveler For Possible Ebola",
-      "brief": "Health authorities in New South Wales, Australia, are currently investigating a suspected case of Ebola in a traveler who recently returned from the Democratic Republic of Congo.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/australia-tests-for-possible-ebola-case-in-traveler-from-congo-11796594814202.html",
-      "dateLocation": "Dec 7, 2026 | Livemint"
-    },
-    {
-      "headline": "Ukraine Army Chief Reports Drop In Casualties",
-      "brief": "Ukraine's military commander-in-chief reported a 25% reduction in soldier fatalities and missing persons over the last four months alongside stabilized defensive lines across active fronts.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/world/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25-11796582138344.html",
-      "dateLocation": "Dec 7, 2026 | Livemint"
-    },
-    {
-      "headline": "India's First Spy Satellite Re-enters Earth",
-      "brief": "ISRO's RISAT-1, India's inaugural all-weather radar imaging satellite that historically provided vital surveillance data during cross-border operations, has completed its orbital life and re-entered Earth's atmosphere.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/defence/news/first-desi-spy-satellite-risat-1-that-helped-plan-surgical-strikes-falls-back-to-earth/articleshow/136510350.cms",
-      "dateLocation": "Dec 7, 2026 | Times of India"
-    },
-    {
-      "headline": "Congress Wins Ladakhi Hill Council Polls",
-      "brief": "The Congress party successfully ended the BJP's two-term rule by securing a majority in the Ladakh Autonomous Hill Development Council and winning control of the Leh Municipal Committee.",
+      "headline": "UGC forms expert panel on equity regulations",
+      "brief": "The University Grants Commission has informed the Supreme Court that a specialized expert committee has been established to review educational equity regulations and enhance anti-discrimination frameworks.",
       "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
-      "dateLocation": "Dec 7, 2026 | The Hindu"
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/panel-set-up-to-review-equity-regulations-ugc-tells-supreme-court/articleshow/136541433.cms",
+      "dateLocation": "Dec 8, 2026 | New Delhi, India"
     },
     {
-      "headline": "Saudi Arabia Cuts January Crude Prices",
-      "brief": "Saudi Aramco has reduced its official selling prices for flagship Arab Light crude destined for Asian buyers to multi-year lows, responding to shifting regional supply and demand dynamics.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/world/usiran-war-saudi-arabia-cuts-january-crude-prices-for-asia-to-decades-low-says-report-11796605983633.html",
-      "dateLocation": "Dec 7, 2026 | Livemint"
-    },
-    {
-      "headline": "SpiceJet Auditors Flag Survival Doubts",
-      "brief": "External auditors for Indian carrier SpiceJet have highlighted significant going-concern doubts regarding the airline's future financial stability and capacity to maintain ongoing business operations.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEY1X3c5SGVqclBVbW1vS09EbGt2a293Y09tS0kySGhlNXRpTG9ldmNnd0VJczZWaldNdUQ1NlVCWnV0Q2lRNUxYanEyLTV2WXNObUlvRk5iOWdHVkFFZERQRTByem9wbTVRZDZKMGFtbHJKc3BhOEJCY3k1eEkxbnlmOWMxSTgtVzZYM3Q3Z29sTFBqeHFPNVk3Xy1oU2dkNnQtZUN0RlFTMFB2ZGNGSUw2aE5HbFk?oc=5",
-      "dateLocation": "Dec 7, 2026 | Reuters"
-    },
-    {
-      "headline": "Rachin Ravindra Targets Test Series Win",
-      "brief": "New Zealand batter Rachin Ravindra expressed ambitions of securing a historic Test cricket series victory on Australian soil, ending a decades-long drought for the national team.",
+      "headline": "Football regulator investigates Man City officials",
+      "brief": "An independent football commission in the United Kingdom has launched formal investigations into several senior Manchester City officials implicated in historical financial regulation breaches.",
       "category": "sports",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/youre-allowed-to-dream-rachin-ravindra-eyes-historic-test-series-win-in-australia-after-41-years/articleshow/136515818.cms",
-      "dateLocation": "Dec 7, 2026 | The Economic Times"
-    },
-    {
-      "headline": "Health Insurance Portability After Age 60",
-      "brief": "Financial advisors analyze whether policyholders should switch health insurance providers after turning sixty, evaluating how waiting periods, cumulative bonuses, and coverage benefits carry over.",
-      "category": "health",
-      "sourceUrl": "https://economictimes.indiatimes.com/wealth/insure/health-insurance-portability-after-60-will-your-waiting-period-benefits-and-coverage-remain-intact-if-you-switch/articleshow/136515294.cms",
-      "dateLocation": "Dec 7, 2026 | The Economic Times"
-    },
-    {
-      "headline": "Sania Mirza Advocates For Indian Olympics",
-      "brief": "Former tennis star Sania Mirza writes on the transformative national ambition of hosting the Olympic Games, emphasizing that the dream belongs to every citizen across the country.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/more-sports/others/sania-mirza-writes-the-vision-of-olympic-dream-belongs-to-every-indian/articleshow/136513601.cms",
-      "dateLocation": "Dec 7, 2026 | Times of India"
-    },
-    {
-      "headline": "India And Brazil Strengthen Strategic Ties",
-      "brief": "Brazilian ambassador Kenneth Félix Haczynski da Nóbrega discussed deepening bilateral trade, Mercosur expansion, and expanded defense cooperation to hit ambitious economic targets.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india-brazil-trade-deal-mercosur-expansion-defence-cooperation-11796612977308.html",
-      "dateLocation": "Dec 7, 2026 | Livemint"
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 8, 2026 | Manchester, UK"
     }
   ]
 }
