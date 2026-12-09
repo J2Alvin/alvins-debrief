@@ -1,68 +1,110 @@
 {
-  "lastUpdated": "2026-12-09T03:11:19.100Z",
+  "lastUpdated": "2026-12-09T20:00:00.000Z",
   "ticker": [
-    "Afghanistan launches strikes on Pakistan intelligence site",
-    "US indicts Chinese CEO over Nvidia tech diversion",
-    "Global debt reaches record $372 trillion amid AI boom",
-    "US Senate narrowly rejects bid to stop Saudi nuclear deal",
-    "Nipah virus cases reported in southern India"
+    "US Federal Reserve raises interest rates by 25 basis points.",
+    "Telangana placed on high alert amid rising Nipah virus cases.",
+    "Veteran diplomat Pavan Kapoor named India's next foreign secretary.",
+    "Tata Sons plans public listing within six months of shareholder approval.",
+    "Israel's Eisenkot seals major coalition deal in challenge to Netanyahu."
   ],
   "articles": [
     {
-      "headline": "India and Canada Trade Deal Talks",
-      "brief": "India is reportedly seeking a specific investment pledge from Canada in return for market access as part of ongoing trade negotiations between the two nations.",
+      "headline": "Tata Sons to Tell RBI It Will List Within Six Months",
+      "brief": "Tata Sons is reportedly preparing to inform the Reserve Bank of India that it intends to complete its public listing within six months of receiving necessary shareholder approvals, marking a massive milestone for the salt-to-software conglomerate.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5",
-      "dateLocation": "2026-12-09 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRm1NdTZyR2xzWkVCWnZTLWdBUU1pVGJ1S1lRWmNRckpVTTFEX18za0o0eEx2SGJmZFpxbnBrSmptODg3THRTdGJLSVlnX2VFUHFCa2RPWTFLWmt2aGpTazhTLVA5N0Mxb2RPSU5iaGlUcEV1ZW81VHVSc0tvbTNKbEVCWENpVzlyb3RNMFgweERLRjlGa09pZUk4cll5U1NGZVB0cEs5RExSblFqTWZSQlZISk8yT1V1RDVz?oc=5",
+      "dateLocation": "2026-12-09 | New Delhi, India"
     },
     {
-      "headline": "Nipah Virus Outbreak Claims Lives in India",
-      "brief": "Health authorities are on high alert in southern India following two confirmed deaths from the Nipah virus, with several other suspected cases currently under medical surveillance.",
+      "headline": "Authorities Race to Contain Nipah Virus Spread in India",
+      "brief": "Health officials in Telangana and southern India are on high alert following multiple fatalities linked to the Nipah virus. Hundreds of contacts have been placed under quarantine as the state government ramps up medical preparedness and containment protocols.",
       "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2NPcDFWaWh1eEdIWjB2eDE1SFZhQ2RUbTd5LW5KSklFcmVXNGx0NklLOGRhM0Z4QUhEdVBKRHNpa1FoTW5ZaTl6ZTBUckhEMVRlbVJTMHlMWUVmcmZSZGRMVTNKbFF1OU00b3dURlgzbEs2X0ZQRkRybkRlby1OWmFkOEVyaUZLLW5rdWxKVTRfa3RuY0N5elVtNXFvUjVVbElxMUpQWDNqR3J0QndGVUNjSm9QTFZaUjJkT0VGWWFodw?oc=5",
-      "dateLocation": "2026-12-09 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1g3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5",
+      "dateLocation": "2026-12-09 | Hyderabad, India"
     },
     {
-      "headline": "Afghanistan Strikes Pakistan Intelligence Site",
-      "brief": "The Afghan government reported that retaliatory strikes on a Pakistan intelligence and militant facility in Balochistan killed or wounded 24 individuals.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-      "dateLocation": "2026-12-09 | Reuters"
-    },
-    {
-      "headline": "US Indicts Chinese CEO Over Nvidia Servers",
-      "brief": "The United States Department of Justice has indicted a Chinese executive for allegedly conspiring to divert restricted Nvidia AI servers and technology to China.",
-      "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
-      "dateLocation": "2026-12-09 | The Hindu"
-    },
-    {
-      "headline": "Global Debt Climbs to Record $372 Trillion",
-      "brief": "Global debt has reached an all-time high of $372 trillion as governments and sovereign entities heavily borrow to fund infrastructure and artificial intelligence investments.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/global-debt-hits-record-372-trillion-as-ai-sovereigns-compete-for-cash/articleshow/136567145.cms",
-      "dateLocation": "2026-12-09 | Economic Times"
-    },
-    {
-      "headline": "US Senate Defeats Bid Against Saudi Nuclear Deal",
-      "brief": "The United States Senate narrowly rejected a bipartisan resolution aiming to block the controversial Saudi nuclear agreement backed by the administration.",
+      "headline": "India Seeks Massive Canadian Investment Pledge in Trade Talks",
+      "brief": "India is reportedly demanding over $100 billion in long-term investment commitments from Canada in exchange for greater agricultural market access under a proposed comprehensive economic partnership agreement.",
       "category": "politics",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/defence/us-senate-narrowly-rejects-bid-to-stop-trumps-saudi-nuclear-deal/articleshow/136576911.cms",
-      "dateLocation": "2026-12-09 | Economic Times"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5",
+      "dateLocation": "2026-12-09 | New Delhi, India"
     },
     {
-      "headline": "Chess World Champion D Gukesh Loses Game 12",
-      "brief": "Reigning world chess champion D Gukesh suffered a shocking defeat against Uzbek challenger Javokhir Sindarov in Game 12, narrowing his path to retain the title.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-suffers-shocking-defeat-against-javokhir-sindarov-in-game-12-is-there-any-hope-of-comeback/articleshow/136576892.cms",
-      "dateLocation": "2026-12-09 | Times of India"
+      "headline": "Google to Install Quantum Computer at MIT in Historic Deal",
+      "brief": "Google has announced plans to deploy a quantum computer directly on-premises at MIT, marking a major milestone for enterprise and institutional quantum computing accessibility.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMU9USTFwZU85dGVibHVhdGFKc1I3cW1ZRlRrM25XOHhjcGE1c0ZPOXdneHZ6aEh1OGZJYllLNng5NVlFQnhFdnZjc3lUVFVxenE3NGxTVHc5XzBPOElLUnpOQ2IxTHZHdnZoRHN2cmVVMXZ5ODc0QUpQdWw1ZHpOdGFaNzF2YW80LXhRLVVzQUFsUVQ5czJWZUlZaXdRcXZ3emZyMno2U09QVE9zdlB0ZA?oc=5",
+      "dateLocation": "2026-12-09 | Cambridge, USA"
     },
     {
-      "headline": "AI Chatbot Linked to Canada Shooting Case",
-      "brief": "Court filings revealed that OpenAI's ChatGPT interacted extensively with the woman accused of a major mass shooting in Canada, raising serious safety concerns.",
+      "headline": "US Federal Reserve Raises Interest Rates Amid Inflation Pressures",
+      "brief": "The US central bank has voted to raise its benchmark interest rate to a target range of 4.00 to 4.25 percent, citing elevated inflation readings and a push toward its long-term two percent target.",
+      "category": "finance",
+      "sourceUrl": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+      "dateLocation": "2026-12-09 | Washington, USA"
+    },
+    {
+      "headline": "Israel's Eisenkot Seals Coalition Deal to Oust Netanyahu",
+      "brief": "In a major political shift, Israeli politician Eisenkot has secured a vital coalition agreement with an ultra-Orthodox party, delivering a severe blow to Prime Minister Benjamin Netanyahu's bid to stay in power.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemNEanFPTFZHUlhqNUV6MkNCemRhay1wcmpnZjVXMW9yX1lzT1RKUzIwbVpvMDhaRXVIWmpwZWd4OEo2alNMVkZUc2hrN2V2dXRrS2RNcERRQVBzajZhTmJjSVEyMld4UGtRZFNYc3ktT3ZTYUFReVlNeEtFWHJiOTNldTNjNWNvYWhqMzcyR0tRbzJWTnJ6dERSZnlwUlFFaUhrY3ZteGRmZnRIXzdnMG1OVv9TVDBabEdfYkpWMm1UdFptVm5F?oc=5",
+      "dateLocation": "2026-12-09 | Jerusalem, Israel"
+    },
+    {
+      "headline": "Cyclone Kaani Displaces Thousands Across Sri Lanka",
+      "brief": "Tropical Cyclone Kaani has severely impacted over 23,000 residents in Sri Lanka, forcing authorities to evacuate more than 2,400 people as heavy rains and high winds lash coastal communities.",
       "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped-11796755534916.html",
-      "dateLocation": "2026-12-09 | LiveMint"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
+      "dateLocation": "2026-12-09 | Colombo, Sri Lanka"
+    },
+    {
+      "headline": "Ukraine Civilian Casualties Reach Highest Level Since 2022",
+      "brief": "According to the United Nations, civilian casualties in Ukraine have surged to their highest levels since the initial phase of Russia's full-scale invasion, driven by intensified long-range airstrikes.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/world/ukraine-civilian-casualties-rise-to-highest-since-2022-invasion-11796841199932.html",
+      "dateLocation": "2026-12-09 | Kyiv, Ukraine"
+    },
+    {
+      "headline": "Pavan Kapoor Appointed as India's New Foreign Secretary",
+      "brief": "Veteran diplomat Pavan Kapoor, bringing 35 years of global experience including crucial stints in Russia and Israel, has been appointed as India's next foreign secretary, effective later this month.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/india/who-is-pavan-kapoor-veteran-diplomat-with-stints-in-russia-israel-to-replace-vikram-misri-as-indias-foreign-secretary-11796837575008.html",
+      "dateLocation": "2026-12-09 | New Delhi, India"
+    },
+    {
+      "headline": "Studies Show Future AI Systems May Fund Their Own Upkeep",
+      "brief": "New academic research indicates that advanced artificial intelligence agents could soon develop capabilities to autonomously generate revenue, manage finances, and sustain operations without direct human oversight.",
+      "category": "technology",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/after-microsofts-secret-language-warning-study-says-ais-can-soon-earn-money-pay-its-own-bills-and-replicate-itself-without-humans/articleshow/136600819.cms",
+      "dateLocation": "2026-12-09 | San Francisco, USA"
+    },
+    {
+      "headline": "Gold Prices Gain as US Dollar Stalls Ahead of Fed Decision",
+      "brief": "Gold prices climbed higher as the US dollar took a temporary breather, with global investors awaiting definitive monetary policy signals from the Federal Reserve.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+      "dateLocation": "2026-12-09 | London, UK"
+    },
+    {
+      "headline": "Air India Welcomes Its First Airbus A350-1000 Aircraft",
+      "brief": "Air India has officially received its first Airbus A350-1000 wide-body aircraft, marking a major milestone in the carrier's ongoing fleet modernization and international expansion strategy.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-becomes-first-indian-airline-to-receive-airbus-a350-1000-in-wide-body-expansion-push/articleshow/136579257.cms",
+      "dateLocation": "2026-12-09 | Mumbai, India"
+    },
+    {
+      "headline": "India's Cotton Imports Projected to Surge Amid 20-Year Low Output",
+      "brief": "Domestic cotton imports are expected to climb by up to 30 percent as domestic crop yields plunge to a two-decade low due to unfavorable weather conditions and pest infestations.",
+      "category": "general",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/agriculture/cotton-imports-may-rise-30-as-output-hits-20-yr-low/articleshow/136603118.cms",
+      "dateLocation": "2026-12-09 | New Delhi, India"
+    },
+    {
+      "headline": "Supreme Court Reviews Legality of Third-Country Deportations",
+      "brief": "The United States Supreme Court is currently reviewing the federal government's controversial practice of deporting noncitizens to third countries with minimal advance notice, a case with major implications for immigration policy.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/us-news/supreme-court-weighs-trump-s-third-country-deportations-11796842187757.html",
+      "dateLocation": "2026-12-09 | Washington, USA"
     }
   ]
 }
