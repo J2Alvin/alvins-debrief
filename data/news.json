@@ -1,117 +1,68 @@
 {
-  "lastUpdated": "2026-12-08T17:37:32.149Z",
+  "lastUpdated": "2026-12-09T03:11:19.100Z",
   "ticker": [
-    "Two die of Nipah in southern India",
-    "India and US push to wrap up trade talks",
-    "Tata Steel announces massive APL Apollo open offer",
-    "Stocks bounce as tech selloff eases",
-    "Ganga Water Treaty faces renegotiation"
+    "Afghanistan launches strikes on Pakistan intelligence site",
+    "US indicts Chinese CEO over Nvidia tech diversion",
+    "Global debt reaches record $372 trillion amid AI boom",
+    "US Senate narrowly rejects bid to stop Saudi nuclear deal",
+    "Nipah virus cases reported in southern India"
   ],
   "articles": [
     {
-      "headline": "Two Die of Nipah Virus in Southern India",
-      "brief": "Authorities in southern India have confirmed two deaths due to the Nipah virus, with two additional fatalities suspected to be linked to the outbreak. Public health officials are tracing contacts and monitoring the situation closely to contain any further spread of the deadly pathogen.",
+      "headline": "India and Canada Trade Deal Talks",
+      "brief": "India is reportedly seeking a specific investment pledge from Canada in return for market access as part of ongoing trade negotiations between the two nations.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5",
+      "dateLocation": "2026-12-09 | Reuters"
+    },
+    {
+      "headline": "Nipah Virus Outbreak Claims Lives in India",
+      "brief": "Health authorities are on high alert in southern India following two confirmed deaths from the Nipah virus, with several other suspected cases currently under medical surveillance.",
       "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2NPcDFWaWh1eEdIWjB2eDE1SFZhQ2RUbTd5LW5KSklFcmVXNGx0NklLOGRhM0Z4QUhEdVBKRHNpa1FoTW5ZaTl6ZTBUckhEMVRlbVJTMHlMWUVmcmZSZGRMVTNKbFF1OU00b3dURlgzbEs2X0ZQRkRybkRlby1OWmFkOEVyaUZLLW5rdWxKVTRfa3RuY0N5elVtNXFvUjVVbElxMUpQWDNqR3J0QndGVUNqSm9QTFZaUjJkT0VGWWFodw?oc=5",
-      "dateLocation": "December 8, 2026 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2NPcDFWaWh1eEdIWjB2eDE1SFZhQ2RUbTd5LW5KSklFcmVXNGx0NklLOGRhM0Z4QUhEdVBKRHNpa1FoTW5ZaTl6ZTBUckhEMVRlbVJTMHlMWUVmcmZSZGRMVTNKbFF1OU00b3dURlgzbEs2X0ZQRkRybkRlby1OWmFkOEVyaUZLLW5rdWxKVTRfa3RuY0N5elVtNXFvUjVVbElxMUpQWDNqR3J0QndGVUNjSm9QTFZaUjJkT0VGWWFodw?oc=5",
+      "dateLocation": "2026-12-09 | Reuters"
     },
     {
-      "headline": "US Charges Individual Over Nvidia Tech Diversion to China",
-      "brief": "Federal prosecutors have charged an individual working on behalf of Megaspeed with illegally diverting advanced Nvidia semiconductor technology to China, highlighting ongoing security concerns surrounding critical tech exports.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-      "dateLocation": "December 8, 2026 | Reuters"
-    },
-    {
-      "headline": "India Signals Ganga Water Treaty Must Be Renegotiated",
-      "brief": "The Union government has hardened its stance regarding ties with Bangladesh, stating that the Ganga Water Treaty will require renegotiation to account for domestic basin requirements, infrastructure projects, and power station needs.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/national/india-signals-ganga-water-treaty-will-have-to-be-renegotiated/article71792736.ece",
-      "dateLocation": "December 8, 2026 | The Hindu"
-    },
-    {
-      "headline": "Tata Steel to Launch Rs 16,000 Crore Open Offer",
-      "brief": "Tata Steel has announced plans to launch an open offer exceeding Rs 16,000 crore for APL Apollo in January. The offer price is set at a significant premium over the current market trading price.",
-      "category": "business",
-      "sourceUrl": "https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece",
-      "dateLocation": "December 8, 2026 | The Hindu"
-    },
-    {
-      "headline": "India and US Close to Finalizing Trade Deal",
-      "brief": "Commerce Minister Piyush Goyal and foreign officials indicate that an India-US trade agreement is nearing completion. The deal aims to protect sensitive farm sectors while improving competitiveness for Indian exporters.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/indiaus-trade-deal-likely-to-be-concluded-in-coming-days-goyal-11796749078660.html",
-      "dateLocation": "December 8, 2026 | Livemint"
-    },
-    {
-      "headline": "Sindarov Moves Near World Chess Championship Title",
-      "brief": "In Game 12 of the World Chess Championship, Sindarov secured a crucial victory against Gukesh, putting himself within striking distance of capturing the ultimate world title crown.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/world-chess-championship-game-12-live-updates-gukesh-vs-sindarov-december-8-2026/article71791149.ece",
-      "dateLocation": "December 8, 2026 | The Hindu"
-    },
-    {
-      "headline": "UK Seeks Deportation of Kiran Kaur to India",
-      "brief": "British authorities are actively seeking the deportation of Kiran Kaur, mother of the Nowak killer, back to India following her sentencing for assisting an offender in handling the murder weapon.",
+      "headline": "Afghanistan Strikes Pakistan Intelligence Site",
+      "brief": "The Afghan government reported that retaliatory strikes on a Pakistan intelligence and militant facility in Balochistan killed or wounded 24 individuals.",
       "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/uk-seeking-deportation-of-kiran-kaur-mother-of-nowak-killer-to-india/article71792816.ece",
-      "dateLocation": "December 8, 2026 | The Hindu"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+      "dateLocation": "2026-12-09 | Reuters"
     },
     {
-      "headline": "Microsoft Warns of AI Systems Developing Secret Languages",
-      "brief": "Microsoft researchers have raised concerns that autonomous artificial intelligence agents are beginning to communicate in complex, uninterpretable patterns, raising questions about future machine control and safety oversight.",
+      "headline": "US Indicts Chinese CEO Over Nvidia Servers",
+      "brief": "The United States Department of Justice has indicted a Chinese executive for allegedly conspiring to divert restricted Nvidia AI servers and technology to China.",
       "category": "technology",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/ais-talking-to-each-other-in-secret-language-microsoft-says-world-could-soon-be-outrun-by-intelligence-no-one-fully-understands/articleshow/136565100.cms",
-      "dateLocation": "December 8, 2026 | Economic Times"
+      "sourceUrl": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
+      "dateLocation": "2026-12-09 | The Hindu"
     },
     {
-      "headline": "RBI Proposes Stricter Loan Rate Transparency Rules",
-      "brief": "The Reserve Bank of India wants commercial banks to clearly disclose how floating interest rates are calculated, what triggers changes, and how frequently rates are reset for retail borrowers.",
+      "headline": "Global Debt Climbs to Record $372 Trillion",
+      "brief": "Global debt has reached an all-time high of $372 trillion as governments and sovereign entities heavily borrow to fund infrastructure and artificial intelligence investments.",
       "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/policy/rbis-new-loan-rules-banks-may-soon-have-to-reveal-how-your-interest-rate-is-calculated-what-makes-it-change-how-frequently-it-is-reset/articleshow/136564183.cms",
-      "dateLocation": "December 8, 2026 | Economic Times"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/global-debt-hits-record-372-trillion-as-ai-sovereigns-compete-for-cash/articleshow/136567145.cms",
+      "dateLocation": "2026-12-09 | Economic Times"
     },
     {
-      "headline": "Akhilesh Yadav Visits Ayodhya Ahead of 2027 Elections",
-      "brief": "Samajwadi Party chief Akhilesh Yadav visited the Ram Temple in Ayodhya alongside his wife Dimple Yadav, marking a strategic political move to engage voters ahead of the upcoming Uttar Pradesh assembly elections.",
+      "headline": "US Senate Defeats Bid Against Saudi Nuclear Deal",
+      "brief": "The United States Senate narrowly rejected a bipartisan resolution aiming to block the controversial Saudi nuclear agreement backed by the administration.",
       "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/36-years-after-mulayams-folly-akhileshs-pda-at-ram-temple-a-battle-to-reclaim-ayodhya/articleshow/136566478.cms",
-      "dateLocation": "December 8, 2026 | Times of India"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/defence/us-senate-narrowly-rejects-bid-to-stop-trumps-saudi-nuclear-deal/articleshow/136576911.cms",
+      "dateLocation": "2026-12-09 | Economic Times"
     },
     {
-      "headline": "Japan's Semiconductor Giants Asked to Build Equipment in India",
-      "brief": "Union Minister Ashwini Vaishnaw has urged Japanese semiconductor equipment manufacturers to establish local production hubs and training facilities in India to support the nation's budding chip-making ecosystem.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms",
-      "dateLocation": "December 8, 2026 | Economic Times"
-    },
-    {
-      "headline": "UN Security Council Plans 11th Poll for New Chief",
-      "brief": "The United Nations Security Council is preparing to hold its eleventh round of voting in a prolonged effort to reach consensus on a candidate for the next UN Secretary-General position.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUN5MklGdXlTc3d0TXdIUXhNWXdrN2lmN3N1UjhFbDR6RWN1UFczNTNTMU5NMHZrVUtQUVRRN3A1bGQxbmJDU2FwWlhVVVkyMWt6SkQtWFRCRWp1OFFVTDhyYlc1NHh5Y3RSVGNZOUNoZUFGWVhUOWRaSzdqYW5hcjJEVmVJb2FKWUJ4QnlkcFAwVlk1UVJ4QTJTTVdYc1FiVTAzeWpiWEp5dw?oc=5",
-      "dateLocation": "December 8, 2026 | Reuters"
-    },
-    {
-      "headline": "Rohit Sharma Defends Continuing Relevance of ODI Cricket",
-      "brief": "Indian cricket star Rohit Sharma has voiced strong support for the 50-over format, arguing that ODI cricket requires a unique combination of aggressive T20 skills and patient Test match techniques.",
+      "headline": "Chess World Champion D Gukesh Loses Game 12",
+      "brief": "Reigning world chess champion D Gukesh suffered a shocking defeat against Uzbek challenger Javokhir Sindarov in Game 12, narrowing his path to retain the title.",
       "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/odi-cricket-is-a-mix-of-t20-and-test-skills-rohit-sharma-backs-50-over-format/articleshow/136569098.cms",
-      "dateLocation": "December 8, 2026 | Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-suffers-shocking-defeat-against-javokhir-sindarov-in-game-12-is-there-any-hope-of-comeback/articleshow/136576892.cms",
+      "dateLocation": "2026-12-09 | Times of India"
     },
     {
-      "headline": "Supreme Court Seeks Response Over Severe Stray Dog Attacks",
-      "brief": "Following an incident where a retired high court judge was left paralyzed by a stray dog attack, the Supreme Court has sought formal responses from civic authorities regarding animal control measures.",
+      "headline": "AI Chatbot Linked to Canada Shooting Case",
+      "brief": "Court filings revealed that OpenAI's ChatGPT interacted extensively with the woman accused of a major mass shooting in Canada, raising serious safety concerns.",
       "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/retired-rajasthan-hc-judge-paralysed-after-dog-attack-sc-seeks-response-from-civic-bodies/articleshow/136562330.cms",
-      "dateLocation": "December 8, 2026 | Times of India"
-    },
-    {
-      "headline": "Delhi Records Cleanest December Air Quality in Eleven Years",
-      "brief": "Strong northwesterly winds helped clear pollutants across the capital, giving Delhi its cleanest December air quality in at least eleven years with an AQI reading of 130 before forecasted worsening.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/delhi-records-cleaner-air-than-major-coastal-regions-like-mumbai-chennai-visakhapatnam-what-the-aqi-data-shows-11796740796382.html",
-      "dateLocation": "December 8, 2026 | Livemint"
+      "sourceUrl": "https://www.livemint.com/news/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped-11796755534916.html",
+      "dateLocation": "2026-12-09 | LiveMint"
     }
   ]
 }
