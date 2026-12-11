@@ -1,110 +1,117 @@
 {
-  "lastUpdated": "2026-12-10T12:52:46.193Z",
+  "lastUpdated": "2026-12-11T08:51:13.421Z",
   "ticker": [
-    "Nipah virus death toll rises to 5 in southern India",
-    "Global EV sales hit 2026 high in November",
-    "India's BSE suspends trading in SpiceJet shares",
-    "US unemployment systems hit by major cyberattack",
-    "Putin addresses Ukraine war at annual press conference"
+    "India deploys drones and special forces to track escaped tiger",
+    "US Cyber Command networks breached by foreign adversary",
+    "Reliance and Centre settle long-running KG basin dispute",
+    "Ganga Water Treaty expires amid regional uncertainty",
+    "China expands scope of space weapons targeting US satellites"
   ],
   "articles": [
     {
-      "headline": "Nipah Virus Death Toll Rises to 5 in India",
-      "brief": "Authorities in southern India are ramping up surveillance and containment measures as the death toll from the Nipah virus reaches five, raising public health concerns across the region.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWVQVDJ1dFBQYUhlRXQxT3FZQVgwSEc0Y0gwdHc2TWRLTWtHNFdhQ2NwT0FYT3hpdU1OV3YxanNNdjdIYnZuLVVfWlJFcHZLMHBVWnFKU0EzdVBrdHFmVHQ0bHR0ZHFzTk40ZGFxdHhBQkxFWDIxazE0NFNETWEzaE9kck1ueGZhQU54bH-fc3pfV2xnNlN2dzdXX0ZhVnQzVktRZWtzU016VmFjbkRELS1UaFh0RUxrb1ctNUZVT3pFSG81RERPT1p6TE1jQkRjR3ZsZm5SV1ZSYXctTnc?oc=5",
-      "dateLocation": "December 2026 | Reuters"
-    },
-    {
-      "headline": "Global EV Sales Reach 2026 High in November",
-      "brief": "Worldwide electric vehicle sales hit a yearly peak in November, driven largely by European market growth offsetting a slowdown in China.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZWY1RVd6UmgwOEI0S1lFdDkyTzRuS2hEcHhRcjZfNGJIMVRNcWstZHZldzRCbld0S2R4enVrMkVDUkJtWnkwOGIxQVRyeVctZ29zUkk5c1JUUGh5SDJsTzlKZGNmT182YkVPNjNabVA3MnUyUEF4RzlYczl2T20xcGsyZTZINXFrdm1qajExblI1bGF5OE5TZzl3cmotemg0OG1fVEJlTEd6aW5oLU9QQ1JOVWhHdW9KUFNKRUZubG9YcXJpZElnMHNIMWUzZEk?oc=5",
-      "dateLocation": "December 2026 | Reuters"
-    },
-    {
-      "headline": "BSE Suspends Trading in SpiceJet Shares",
-      "brief": "The Bombay Stock Exchange has suspended trading in shares of the cash-strapped carrier SpiceJet following regulatory and financial compliance pressures.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUJxZ0FDemI2emF6Q1pCRVRyMGFnbUFvODdTcDZOQVZWZkZ6Zks3aVJzeTVTUjAxNTJKeFhvQ1VHNTBjR3Myb1lOczlsaW9oVUpYRlZOdnZTZmM0Z20tR2VFVmVPeWYtanZGc216cDNZVmN4ZFZEd3VLWW5DUGJnYjdycEJ4alctQnFqUzRFeGpod1l0aFpIaGw1MUo5U2habmpiU1FINVU?oc=5",
-      "dateLocation": "December 2026 | Reuters"
-    },
-    {
-      "headline": "US State Unemployment Systems Hit by Cyberattack",
-      "brief": "Unemployment benefit systems across 17 US states have been targeted and disrupted by a major cyberattack, prompting state and federal investigations.",
-      "category": "technology",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/us-unemployment-systems-hit-by-major-cyberattack-in-17-states/articleshow/136622715.cms",
-      "dateLocation": "December 2026 | Economic Times"
-    },
-    {
-      "headline": "Putin Addresses Ukraine War in Annual Conference",
-      "brief": "Russian President Vladimir Putin fielded questions regarding the ongoing conflict in Ukraine during his widely broadcast annual press conference and phone-in session.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS1CTXFIYmw5RkcyWGlqWjF4c3pRZHVVOW1Bd3JyZEJtNHdFdEVsVXcxUFdaM1dESWVYdjJxeHVvdldPdFcxaFdSbDMyQlNQaUxSeGZjcDhWMU90dnJILUxjdXRyZDQ4T2QxbFR4M20xb1VpXzdQc1g5cG1QSV9LdGJ1OEtNX1Jqem9mMGlEdzF2VlQ3LVhReWVVSEkzZW5KOXVUVGhWZk84aGw4Smk2MG5LU0pwN212TC1mVEFQU3JaTkI4SnI5OA?oc=5",
-      "dateLocation": "December 2026 | Reuters"
-    },
-    {
-      "headline": "Tata Sons to Seek RBI Approval for Listing",
-      "brief": "Tata Sons is reportedly planning to inform the Reserve Bank of India of its intention to complete a public listing within six months of receiving shareholder approval.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRm1NdTZyR2xzWkVCWnZTLWdBUU1pVGJ1S1lRWmNRckpVTTFEX18za0o0eEx2SGJmZFpxbnBrSmptODg3THRTdGJLSVlnX2VFUHFCa2RPWTFLWmt2aGpTazhTLVA5N0Mxb2RPSU5iaGlUcEV1ZW81VHVSc0tvbTNKbEVCWENpVzlyb3RNMFgweERLRjlGa09pZUk4cll5U1NGZVB0cEs5RExSblFqTWZSQlZISk8yT1V1RDVz?oc=5",
-      "dateLocation": "December 2026 | Reuters"
-    },
-    {
-      "headline": "Allahabad HC Overturns Noida DM Detention Order",
-      "brief": "The Allahabad High Court heavily criticized Noida District Magistrate Medha Roopam for biased oversight, overturning a journalist's detention under the National Security Act and ordering compensation.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/highest-degree-of-derision-allahabad-hc-orders-curbing-noida-dms-power-pulls-her-up-over-journos-detention/articleshow/136622705.cms",
-      "dateLocation": "December 2026 | Times of India"
-    },
-    {
-      "headline": "Supreme Court Bars Flag Hoisting at Madurai Dargah",
-      "brief": "The Supreme Court has ruled against traditional flag-hoisting activities on a disputed tree at the Sikkandar Dargah in Madurai, drawing mixed political reactions in Tamil Nadu.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/govt-with-trembling-thighs-stalin-jabs-cm-vijay-as-sc-bars-flag-hoisting-outside-madurai-hill-dargah/articleshow/136617456.cms",
-      "dateLocation": "December 2026 | Times of India"
-    },
-    {
-      "headline": "India Releases Confiscated UK Whisky Shipments",
-      "brief": "Following high-level trade and financial cooperation talks between India and the UK, Finance Minister Nirmala Sitharaman announced the return of all confiscated Scotch whisky shipments.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/cons-products/liquor/nirmala-sitharaman-announces-return-of-all-confiscated-uk-scotch-whisky-shipments-after-high-level-india-uk-talks-on-trade-financial-cooperation/articleshow/136621450.cms",
-      "dateLocation": "December 2026 | Economic Times"
-    },
-    {
-      "headline": "Global Dengue Cases Increased 34-Fold Since 1990",
-      "brief": "A new global study estimates that yearly dengue cases have multiplied thirty-four-fold since 1990, highlighting the growing impact of climate change and urbanization on vector-borne diseases.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/health/yearly-dengue-cases-increased-34-fold-since-1990-globally-study-estimates/article71799084.ece",
-      "dateLocation": "December 2026 | The Hindu"
-    },
-    {
-      "headline": "AI-Native Freshers Will Outpace Tool Users: DSCI",
-      "brief": "Industry experts note that fresh professionals trained to be native in artificial intelligence applications will easily outperform traditional workers who only know how to manage basic tools.",
-      "category": "technology",
-      "sourceUrl": "https://economictimes.indiatimes.com/ai/ai-insights/ai-native-freshers-will-beat-those-who-only-manage-tools-dscis-vinayak-godse/articleshow/136617718.cms",
-      "dateLocation": "December 2026 | Economic Times"
-    },
-    {
-      "headline": "Pavan Kapoor Appointed India's Next Foreign Secretary",
-      "brief": "The Indian government has appointed senior diplomat and former envoy to Russia, Israel, and the UAE, Pavan Kapoor, as the country's next foreign secretary starting late December.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/india/who-is-pavan-kapoor-meet-indias-next-foreign-secretary-with-experience-in-russia-israel-and-uae-11796887523013.html",
-      "dateLocation": "December 2026 | Livemint"
-    },
-    {
-      "headline": "ED Attaches Rs 1,414 Crore Assets in Yes Bank Case",
-      "brief": "The Enforcement Directorate has attached assets worth over Rs 1,414 crore linked to businessman Valia in an ongoing money laundering investigation connected to Yes Bank.",
+      "headline": "India Deploys Special Forces and Drones for Escaped Tiger",
+      "brief": "Authorities in India have deployed drones, trained elephants, and special forces in a massive multi-day operation to locate and capture a tiger that escaped into the wild, sparking intense search efforts across the region.",
       "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/national/ed-attaches-1414-cr-assets-linked-to-businessman-valia-in-yes-bank-money-laundering-case/article71799312.ece",
-      "dateLocation": "December 2026 | The Hindu"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
+      "dateLocation": "2026-12-11 | India / Reuters"
     },
     {
-      "headline": "Equestrian Competitors Kavya and Time And Tide Excel",
-      "brief": "Local racing and equestrian events featured standout performances from top contenders Kavya and Time And Tide, drawing strong appreciation from sport enthusiasts.",
+      "headline": "India Drops SIM-Binding Rule After Massive Industry Backlash",
+      "brief": "The Indian government has officially backed down from enforcing a contentious SIM-binding mandate for communication platforms like WhatsApp following fierce pushback from major tech and telecom industry stakeholders.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVjNGbVl3dGVSV2R6MGU4ZmJOOHdNTThlVGpnaDQ4VklBd25VQlp3Mi1SLWNDV3hfZ2o1b3FXQXBXdno4aU9CZkp3Q2JoM2ZZNkJRelltOUszZXZBVFkxYV9xZ0xpT01mYVRBRklCUk1xaHpGaklqSEV4X3BPZFRsVlVoYlpUUThiczVxcVBERGM4Vi1Dam1mTGxBUWVxTnpnblNRWUZKVm1ZbnFpa3E1RDJjWkp1OWF2Yy10TmNGNlFzUGs?oc=5",
+      "dateLocation": "2026-12-11 | New Delhi / Reuters"
+    },
+    {
+      "headline": "Microsoft Issues Emergency Patch for Critical Zero-Day Vulnerability",
+      "brief": "Tech giant Microsoft has released an urgent emergency software update to address a critical security flaw that security researchers confirmed is currently being actively exploited by malicious attackers in the wild.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+      "dateLocation": "2026-12-11 | Redmond / Reuters"
+    },
+    {
+      "headline": "Gold Prices Head for Weekly Decline Amid US Rate Hopes",
+      "brief": "Bullion prices are tracking toward a steep weekly loss as a stronger US dollar and persistent expectations that the Federal Reserve will maintain tighter monetary policy weigh heavily on precious metal markets.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXRhOmlnYVlCci?oc=5",
+      "dateLocation": "2026-12-11 | Global / Reuters"
+    },
+    {
+      "headline": "US Dollar Strengthens on Rising Global Interest Rate Expectations",
+      "brief": "The US dollar advanced against major international currencies driven by growing market expectations that central banks will preserve elevated interest rates to combat persistent inflationary pressures.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
+      "dateLocation": "2026-12-11 | New York / Reuters"
+    },
+    {
+      "headline": "US Defence Policy Bill Blocks Department of War Rebranding",
+      "brief": "A newly advanced US defense policy bill seeks to block controversial administrative proposals while mandating increased transparency and detailed reports regarding ongoing military strategies and policy parameters in the Middle East.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/international/us-defence-policy-bill-would-block-trumps-department-of-war-rebranding-push-for-iran-war-details/article71803319.ece",
+      "dateLocation": "2026-12-11 | Washington / The Hindu"
+    },
+    {
+      "headline": "US House Approves Resolution Seeking Termination of Iran Conflict",
+      "brief": "Lawmakers in the United States House of Representatives have passed a bipartisan resolution aiming to curtail military engagements and push for a diplomatic conclusion to hostilities involving Iran.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/international/us-house-backs-resolution-seeking-to-end-iran-war/article71803194.ece",
+      "dateLocation": "2026-12-11 | Washington / The Hindu"
+    },
+    {
+      "headline": "Reliance and Indian Government Settle KG Basin Dispute",
+      "brief": "Reliance Industries and the central government have officially resolved a long-running dispute concerning the Krishna-Godavari basin through formal mediation, bringing closure to a multi-year legal battle.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-centre-settle-long-running-kg-basin-gas-dispute-through-mediation-sc-informed/articleshow/136644531.cms",
+      "dateLocation": "2026-12-11 | New Delhi / Economic Times"
+    },
+    {
+      "headline": "India and Bangladesh Face Uncertainty as Ganga Treaty Expires",
+      "brief": "Diplomatic uncertainty looms over South Asia as the landmark 30-year Ganga water-sharing treaty between India and Bangladesh officially expires, prompting calls for renewed bilateral negotiations.",
+      "category": "world",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/india/uncertainty-looms-over-india-and-bangladesh-as-30-year-ganga-water-treaty-expires-dec-11/articleshow/136646672.cms",
+      "dateLocation": "2026-12-11 | New Delhi / Economic Times"
+    },
+    {
+      "headline": "China Expands Space Weapon Capabilities Against US Satellites",
+      "brief": "The nominee to lead the United States space warfighting command has warned lawmakers that Beijing is significantly widening its arsenal of ground and space-based weapons designed to target and disable American orbital systems.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/us-news/china-widens-scope-of-weapons-to-hit-us-satellites-nominee-says-11796937932316.html",
+      "dateLocation": "2026-12-11 | Washington / LiveMint"
+    },
+    {
+      "headline": "Telangana Implements Strict Health Measures Amid Nipah Outbreak",
+      "brief": "Health authorities have deployed central multidisciplinary teams and mobile testing units to Telangana following detected Nipah infections, prompting neighboring states to tighten border screenings and hospital surveillance.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/centre-asks-states-to-up-surveillance-for-nipah-virus-deploys-central-teams-to-telangana-to-tackle-outbreak-11796909545396.html",
+      "dateLocation": "2026-12-11 | Hyderabad / LiveMint"
+    },
+    {
+      "headline": "Foreign Adversary Breaches Internal US Cyber Command Networks",
+      "brief": "A sophisticated foreign cyber adversary has successfully breached two internal networks utilized by the US Cyber Command, prompting defense officials to temporarily take development systems offline to assess potential damage.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/a-foreign-adversary-hacked-two-internal-networks-used-by-us-cyber-command-nbc-reports-the-extent-of-disruption-remains-unclear-as-the-military-faces-a-growing-wave-of-cyber-threats/articleshow/136646052.cms",
+      "dateLocation": "2026-12-11 | Washington / Times of India"
+    },
+    {
+      "headline": "Harmanpreet Kaur Scores Historic Maiden Test Century",
+      "brief": "Indian cricket captain Harmanpreet Kaur achieved a historic milestone by scoring her maiden Test century against South Africa at age 37, becoming the oldest Indian woman to record an international test ton.",
       "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/races/kavya-and-time-and-tide-excel/article71799686.ece",
-      "dateLocation": "December 2026 | The Hindu"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/oldest-ever-harmanpreet-kaur-achieves-historic-milestone-with-maiden-test-centuryshow/136647886.cms",
+      "dateLocation": "2026-12-11 | New Delhi / Times of India"
+    },
+    {
+      "headline": "US Bars Major Retailer From Green Card Program Amid Probe",
+      "brief": "The United States Department of Labor has suspended processing permanent labor certification applications for one of the nation's oldest retail chains over ongoing investigations into foreign labor program misrepresentations.",
+      "category": "business",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/us-government-bans-one-of-americas-oldest-retail-chains-from-green-card-programme-read-department-of-labours-notice/articleshow/136645894.cms",
+      "dateLocation": "2026-12-11 | Washington / Times of India"
+    },
+    {
+      "headline": "French Prime Minister Expected to Survive Confidence Votes",
+      "brief": "France's Prime Minister is widely anticipated to survive upcoming parliamentary confidence votes, clearing the path to forcibly push contentious national budgetary legislation through parliament.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5",
+      "dateLocation": "2026-12-11 | Paris / Reuters"
     }
   ]
 }
