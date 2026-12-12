@@ -1,117 +1,103 @@
 {
-  "lastUpdated": "2026-12-11T08:51:13.421Z",
+  "lastUpdated": "2026-12-12T05:02:12.162Z",
   "ticker": [
-    "India deploys drones and special forces to track escaped tiger",
-    "US Cyber Command networks breached by foreign adversary",
-    "Reliance and Centre settle long-running KG basin dispute",
-    "Ganga Water Treaty expires amid regional uncertainty",
-    "China expands scope of space weapons targeting US satellites"
+    "US Senate passes stopgap spending bill",
+    "Putin and Zelenskyy back holiday ceasefire",
+    "Microsoft issues emergency patch for zero-day",
+    "India and UK locked in whisky tariff dispute",
+    "US to open Texas port for Mexican cattle"
   ],
   "articles": [
     {
-      "headline": "India Deploys Special Forces and Drones for Escaped Tiger",
-      "brief": "Authorities in India have deployed drones, trained elephants, and special forces in a massive multi-day operation to locate and capture a tiger that escaped into the wild, sparking intense search efforts across the region.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
-      "dateLocation": "2026-12-11 | India / Reuters"
+      "headline": "US Senate Passes Bill to Avert Government Shutdown",
+      "brief": "The US Senate successfully passed a stopgap spending bill just hours before the midnight deadline, extending federal funding through March 19 and averting a weekend government shutdown.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/us-news/us-senate-passes-bill-to-avert-government-shutdown-hours-before-deadline-sending-it-to-trump-11797044681519.html",
+      "dateLocation": "December 12, 2026 | Washington"
     },
     {
-      "headline": "India Drops SIM-Binding Rule After Massive Industry Backlash",
-      "brief": "The Indian government has officially backed down from enforcing a contentious SIM-binding mandate for communication platforms like WhatsApp following fierce pushback from major tech and telecom industry stakeholders.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVjNGbVl3dGVSV2R6MGU4ZmJOOHdNTThlVGpnaDQ4VklBd25VQlp3Mi1SLWNDV3hfZ2o1b3FXQXBXdno4aU9CZkp3Q2JoM2ZZNkJRelltOUszZXZBVFkxYV9xZ0xpT01mYVRBRklCUk1xaHpGaklqSEV4X3BPZFRsVlVoYlpUUThiczVxcVBERGM4Vi1Dam1mTGxBUWVxTnpnblNRWUZKVm1ZbnFpa3E1RDJjWkp1OWF2Yy10TmNGNlFzUGs?oc=5",
-      "dateLocation": "2026-12-11 | New Delhi / Reuters"
+      "headline": "Putin and Zelenskyy Back Trump Holiday Ceasefire Plan",
+      "brief": "Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy have both offered support for a short-term holiday ceasefire proposal and agreed to a major prisoner exchange following diplomatic calls with Donald Trump.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/world/putin-zelenskyy-back-trump-holiday-ceasefire-plan-after-calls-11797025169203.html",
+      "dateLocation": "December 12, 2026 | Washington/Moscow/Kyiv"
     },
     {
-      "headline": "Microsoft Issues Emergency Patch for Critical Zero-Day Vulnerability",
-      "brief": "Tech giant Microsoft has released an urgent emergency software update to address a critical security flaw that security researchers confirmed is currently being actively exploited by malicious attackers in the wild.",
+      "headline": "Microsoft Issues Emergency Fix for Critical Security Flaw",
+      "brief": "Microsoft has released an emergency software update to patch a critical zero-day vulnerability that is currently being actively exploited by malicious threat actors in the wild.",
       "category": "technology",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
-      "dateLocation": "2026-12-11 | Redmond / Reuters"
+      "dateLocation": "December 12, 2026 | Reuters"
     },
     {
-      "headline": "Gold Prices Head for Weekly Decline Amid US Rate Hopes",
-      "brief": "Bullion prices are tracking toward a steep weekly loss as a stronger US dollar and persistent expectations that the Federal Reserve will maintain tighter monetary policy weigh heavily on precious metal markets.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXRhOmlnYVlCci?oc=5",
-      "dateLocation": "2026-12-11 | Global / Reuters"
-    },
-    {
-      "headline": "US Dollar Strengthens on Rising Global Interest Rate Expectations",
-      "brief": "The US dollar advanced against major international currencies driven by growing market expectations that central banks will preserve elevated interest rates to combat persistent inflationary pressures.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
-      "dateLocation": "2026-12-11 | New York / Reuters"
-    },
-    {
-      "headline": "US Defence Policy Bill Blocks Department of War Rebranding",
-      "brief": "A newly advanced US defense policy bill seeks to block controversial administrative proposals while mandating increased transparency and detailed reports regarding ongoing military strategies and policy parameters in the Middle East.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/us-defence-policy-bill-would-block-trumps-department-of-war-rebranding-push-for-iran-war-details/article71803319.ece",
-      "dateLocation": "2026-12-11 | Washington / The Hindu"
-    },
-    {
-      "headline": "US House Approves Resolution Seeking Termination of Iran Conflict",
-      "brief": "Lawmakers in the United States House of Representatives have passed a bipartisan resolution aiming to curtail military engagements and push for a diplomatic conclusion to hostilities involving Iran.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/us-house-backs-resolution-seeking-to-end-iran-war/article71803194.ece",
-      "dateLocation": "2026-12-11 | Washington / The Hindu"
-    },
-    {
-      "headline": "Reliance and Indian Government Settle KG Basin Dispute",
-      "brief": "Reliance Industries and the central government have officially resolved a long-running dispute concerning the Krishna-Godavari basin through formal mediation, bringing closure to a multi-year legal battle.",
+      "headline": "Indian Whisky Caught in US-UK Tariff Dispute",
+      "brief": "A top-selling budget Indian whisky that routinely outsells traditional Scotch brands globally has found itself directly entangled in ongoing tariff disputes between Indian and British trade officials.",
       "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-centre-settle-long-running-kg-basin-gas-dispute-through-mediation-sc-informed/articleshow/136644531.cms",
-      "dateLocation": "2026-12-11 | New Delhi / Economic Times"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
+      "dateLocation": "December 12, 2026 | Reuters"
     },
     {
-      "headline": "India and Bangladesh Face Uncertainty as Ganga Treaty Expires",
-      "brief": "Diplomatic uncertainty looms over South Asia as the landmark 30-year Ganga water-sharing treaty between India and Bangladesh officially expires, prompting calls for renewed bilateral negotiations.",
+      "headline": "Gold Rebounds as Dollar and Treasury Yields Retreat",
+      "brief": "Gold prices staged a rebound as the US dollar and Treasury yields softened, though the precious metal remained on track to register a net weekly loss amid shifting macroeconomic data.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+      "dateLocation": "December 12, 2026 | Reuters"
+    },
+    {
+      "headline": "US to Open Texas Port for Mexican Cattle Despite Screwworm",
+      "brief": "The US administration is moving to reopen a Texas border port to live Mexican cattle shipments to alleviate domestic beef shortages, despite an ongoing surge in cases of the parasitic New World screwworm.",
       "category": "world",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/india/uncertainty-looms-over-india-and-bangladesh-as-30-year-ganga-water-treaty-expires-dec-11/articleshow/136646672.cms",
-      "dateLocation": "2026-12-11 | New Delhi / Economic Times"
+      "sourceUrl": "https://www.livemint.com/news/us-news/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases-11797048658941.html",
+      "dateLocation": "December 12, 2026 | Washington"
     },
     {
-      "headline": "China Expands Space Weapon Capabilities Against US Satellites",
-      "brief": "The nominee to lead the United States space warfighting command has warned lawmakers that Beijing is significantly widening its arsenal of ground and space-based weapons designed to target and disable American orbital systems.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/us-news/china-widens-scope-of-weapons-to-hit-us-satellites-nominee-says-11796937932316.html",
-      "dateLocation": "2026-12-11 | Washington / LiveMint"
-    },
-    {
-      "headline": "Telangana Implements Strict Health Measures Amid Nipah Outbreak",
-      "brief": "Health authorities have deployed central multidisciplinary teams and mobile testing units to Telangana following detected Nipah infections, prompting neighboring states to tighten border screenings and hospital surveillance.",
+      "headline": "Nipah Virus Alert Issued Across Haryana and Telangana",
+      "brief": "Health authorities have sounded a statewide alert in Haryana and intensified surveillance in Telangana following suspicious deaths and potential exposure cases linked to the dangerous Nipah virus.",
       "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/centre-asks-states-to-up-surveillance-for-nipah-virus-deploys-central-teams-to-telangana-to-tackle-outbreak-11796909545396.html",
-      "dateLocation": "2026-12-11 | Hyderabad / LiveMint"
+      "sourceUrl": "https://www.livemint.com/news/india/nipah-virus-alert-haryana-issues-advisory-death-of-three-sirsa-residents-under-scrutiny-as-cases-emerge-in-telangana-11797040497576.html",
+      "dateLocation": "December 12, 2026 | New Delhi"
     },
     {
-      "headline": "Foreign Adversary Breaches Internal US Cyber Command Networks",
-      "brief": "A sophisticated foreign cyber adversary has successfully breached two internal networks utilized by the US Cyber Command, prompting defense officials to temporarily take development systems offline to assess potential damage.",
-      "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/a-foreign-adversary-hacked-two-internal-networks-used-by-us-cyber-command-nbc-reports-the-extent-of-disruption-remains-unclear-as-the-military-faces-a-growing-wave-of-cyber-threats/articleshow/136646052.cms",
-      "dateLocation": "2026-12-11 | Washington / Times of India"
+      "headline": "European Airlines Hit by Major Customer Data Breach",
+      "brief": "Major European carriers including Ryanair, Wizz Air, and Jet2 confirmed separate cyberattacks and data breaches that have collectively exposed personal names and contact information of over 575,000 customers.",
+      "category": "technology",
+      "sourceUrl": "https://www.livemint.com/news/world/european-airlines-including-ryanair-wizz-air-jet2-hit-by-data-breach-over-575-000-customers-affected-what-we-know-11797042932117.html",
+      "dateLocation": "December 12, 2026 | London"
     },
     {
-      "headline": "Harmanpreet Kaur Scores Historic Maiden Test Century",
-      "brief": "Indian cricket captain Harmanpreet Kaur achieved a historic milestone by scoring her maiden Test century against South Africa at age 37, becoming the oldest Indian woman to record an international test ton.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/oldest-ever-harmanpreet-kaur-achieves-historic-milestone-with-maiden-test-centuryshow/136647886.cms",
-      "dateLocation": "2026-12-11 | New Delhi / Times of India"
-    },
-    {
-      "headline": "US Bars Major Retailer From Green Card Program Amid Probe",
-      "brief": "The United States Department of Labor has suspended processing permanent labor certification applications for one of the nation's oldest retail chains over ongoing investigations into foreign labor program misrepresentations.",
+      "headline": "US Labor Department Finalizes Higher H-1B Wage Rules",
+      "brief": "A finalized Labor Department policy will significantly raise prevailing wage requirements for H-1B visa holders by up to 33%, heavily impacting international engineering professionals and US employers.",
       "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/us-government-bans-one-of-americas-oldest-retail-chains-from-green-card-programme-read-department-of-labours-notice/articleshow/136645894.cms",
-      "dateLocation": "2026-12-11 | Washington / Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/higher-wage-rule-for-h-1bs-what-it-means-for-engineers-and-others-working-or-planning-to-study-in-us/articleshow/136671669.cms",
+      "dateLocation": "December 12, 2026 | Washington"
     },
     {
-      "headline": "French Prime Minister Expected to Survive Confidence Votes",
-      "brief": "France's Prime Minister is widely anticipated to survive upcoming parliamentary confidence votes, clearing the path to forcibly push contentious national budgetary legislation through parliament.",
-      "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5",
-      "dateLocation": "2026-12-11 | Paris / Reuters"
+      "headline": "Standard Chartered Predicts Bank of England Rate Hike",
+      "brief": "Financial analysts at Standard Chartered have released a market note forecasting that the Bank of England will move to raise benchmark interest rates during its upcoming monetary policy meeting.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcngwQlFwTDB3aER4anZrMzd4cXlOYVRBSXZwdGhmT1daVEwtRFdQTVE5ZVNNR3gxWU1fNF9zOE44cl92aTlJSktyR0hDWkVPaGlpZWxTeUl1ckxBdlF3OUtjbGRLRGFwTXRoYjZRdzdNLXFtR2RjdmVqT0xhVVdTc0VmYTdmZUxqZ1JmelhBcHh5WFRUSno3NVZlUnJMcThia3ZGTkZlZGhiM1F3QTdobVp5UGdFUmRUaHc?oc=5",
+      "dateLocation": "December 12, 2026 | London"
+    },
+    {
+      "headline": "India Deploys Drones and Special Forces to Track Tiger",
+      "brief": "Wildlife authorities in Tamil Nadu have deployed advanced drones, tracker elephants, and special forestry personnel in an intensive ongoing search operation to capture an elusive escaped tiger.",
+      "category": "general",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
+      "dateLocation": "December 12, 2026 | Chennai"
+    },
+    {
+      "headline": "El Niño Pushes Rural Indian Workers Toward Employment Schemes",
+      "brief": "Persistent dry conditions driven by El Niño have severely impacted agricultural output across southern India, triggering a surge in rural wage-seekers registering for state-backed employment guarantee schemes.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/national/telangana/el-nino-drives-farm-workers-to-rural-employment-scheme-in-telangana/article71806825.ece",
+      "dateLocation": "December 12, 2026 | Hyderabad"
+    },
+    {
+      "headline": "Doctors Flag Hormonal Causes for Resistant Hypertension",
+      "brief": "Medical professionals have issued clinical advisories highlighting undiagnosed endocrine disorders as a primary underlying cause for patients suffering from difficult-to-control, treatment-resistant hypertension.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/doctors-flag-hormonal-causes-in-patients-with-difficult-to-control-hypertension/article71804059.ece",
+      "dateLocation": "December 12, 2026 | Bengaluru"
     }
   ]
 }
