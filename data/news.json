@@ -1,103 +1,124 @@
 {
-  "lastUpdated": "2026-12-12T05:02:12.162Z",
+  "lastUpdated": "2026-12-12T21:30:59.792Z",
   "ticker": [
-    "US Senate passes stopgap spending bill",
-    "Putin and Zelenskyy back holiday ceasefire",
-    "Microsoft issues emergency patch for zero-day",
-    "India and UK locked in whisky tariff dispute",
-    "US to open Texas port for Mexican cattle"
+    "India and US eye major trade deal breakthrough at G20",
+    "IMF clears $1.2 billion financial package for Pakistan",
+    "Telangana reports seventh Nipah virus case as authorities stay alert",
+    "Trump pressures Zelenskyy for direct peace negotiations with Putin",
+    "Citigroup injects $2.4 billion to significantly expand India operations"
   ],
   "articles": [
     {
-      "headline": "US Senate Passes Bill to Avert Government Shutdown",
-      "brief": "The US Senate successfully passed a stopgap spending bill just hours before the midnight deadline, extending federal funding through March 19 and averting a weekend government shutdown.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/us-news/us-senate-passes-bill-to-avert-government-shutdown-hours-before-deadline-sending-it-to-trump-11797044681519.html",
-      "dateLocation": "December 12, 2026 | Washington"
-    },
-    {
-      "headline": "Putin and Zelenskyy Back Trump Holiday Ceasefire Plan",
-      "brief": "Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy have both offered support for a short-term holiday ceasefire proposal and agreed to a major prisoner exchange following diplomatic calls with Donald Trump.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/world/putin-zelenskyy-back-trump-holiday-ceasefire-plan-after-calls-11797025169203.html",
-      "dateLocation": "December 12, 2026 | Washington/Moscow/Kyiv"
-    },
-    {
-      "headline": "Microsoft Issues Emergency Fix for Critical Security Flaw",
-      "brief": "Microsoft has released an emergency software update to patch a critical zero-day vulnerability that is currently being actively exploited by malicious threat actors in the wild.",
+      "headline": "India Backs Down From Controversial SIM-Binding Rules",
+      "brief": "Following strong pushback from tech and industry players, India has decided to back down from implementing strict SIM-binding regulations for popular messaging apps like WhatsApp.",
       "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
-      "dateLocation": "December 12, 2026 | Reuters"
-    },
-    {
-      "headline": "Indian Whisky Caught in US-UK Tariff Dispute",
-      "brief": "A top-selling budget Indian whisky that routinely outsells traditional Scotch brands globally has found itself directly entangled in ongoing tariff disputes between Indian and British trade officials.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
-      "dateLocation": "December 12, 2026 | Reuters"
-    },
-    {
-      "headline": "Gold Rebounds as Dollar and Treasury Yields Retreat",
-      "brief": "Gold prices staged a rebound as the US dollar and Treasury yields softened, though the precious metal remained on track to register a net weekly loss amid shifting macroeconomic data.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
-      "dateLocation": "December 12, 2026 | Reuters"
-    },
-    {
-      "headline": "US to Open Texas Port for Mexican Cattle Despite Screwworm",
-      "brief": "The US administration is moving to reopen a Texas border port to live Mexican cattle shipments to alleviate domestic beef shortages, despite an ongoing surge in cases of the parasitic New World screwworm.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/us-news/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases-11797048658941.html",
-      "dateLocation": "December 12, 2026 | Washington"
-    },
-    {
-      "headline": "Nipah Virus Alert Issued Across Haryana and Telangana",
-      "brief": "Health authorities have sounded a statewide alert in Haryana and intensified surveillance in Telangana following suspicious deaths and potential exposure cases linked to the dangerous Nipah virus.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/india/nipah-virus-alert-haryana-issues-advisory-death-of-three-sirsa-residents-under-scrutiny-as-cases-emerge-in-telangana-11797040497576.html",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVjNGbVl3dGVSV2R6MGU4ZmJOOHdNTThlVGpnaDQ4VklBd25VQlp3Mi1SLWNDV3hfZ2o1b3FXQXBXdno4aU9CZkp3Q2JoM2ZZNkJRelltOUszZXZBVFkxYV9xZ0xpT01mYVRBRklCUk1xaHpGaklqSEV4X3BPZFRsVlVoYlpUUThiczVxcVBERGM4Vi1Dam1mTGxBUWVxTnpnblNRWUZKVm1ZbnFpa3E1RDJjWkp1OWF2Yy10TmNGNlFzUGs?oc=5",
       "dateLocation": "December 12, 2026 | New Delhi"
     },
     {
-      "headline": "European Airlines Hit by Major Customer Data Breach",
-      "brief": "Major European carriers including Ryanair, Wizz Air, and Jet2 confirmed separate cyberattacks and data breaches that have collectively exposed personal names and contact information of over 575,000 customers.",
+      "headline": "AI Upends Mathematics as Machines Solve Complex Problems",
+      "brief": "Advanced artificial intelligence systems are fundamentally transforming mathematics by successfully tackling intricate problems previously considered exclusive to human intellect.",
       "category": "technology",
-      "sourceUrl": "https://www.livemint.com/news/world/european-airlines-including-ryanair-wizz-air-jet2-hit-by-data-breach-over-575-000-customers-affected-what-we-know-11797042932117.html",
-      "dateLocation": "December 12, 2026 | London"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
+      "dateLocation": "December 12, 2026 | Global"
     },
     {
-      "headline": "US Labor Department Finalizes Higher H-1B Wage Rules",
-      "brief": "A finalized Labor Department policy will significantly raise prevailing wage requirements for H-1B visa holders by up to 33%, heavily impacting international engineering professionals and US employers.",
-      "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/higher-wage-rule-for-h-1bs-what-it-means-for-engineers-and-others-working-or-planning-to-study-in-us/articleshow/136671669.cms",
+      "headline": "Citigroup Invests $2.4 Billion to Expand Indian Operations",
+      "brief": "Citigroup has injected $2.4 billion into its Indian division to scale up operations, signaling strong international banking confidence in the region's expanding economy.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkhBalh6N3hDVVhqUHZtcEc5QlFDVkNvUEtNVjVhVmZ4RVNQTzJ4ZFV4UDFneVJWcUx5elJZM3NEa25nLXVjVFVZNTJNU0xOb0tNSlJsNHRuLUpGNnJabHFNNzRkUGMybWs3QXBKanB6UVBIZmFYLUxPV1JHVnV4ZFhubUhrTi1MblFGQWJ2NmZ2ZE1hamdVSS1QWTVCNzhJV3VjOXJhQU51TFFrR19lN3Fzc2xabW8?oc=5",
+      "dateLocation": "December 12, 2026 | Mumbai"
+    },
+    {
+      "headline": "IMF Clears $1.2 Billion Financial Support for Pakistan",
+      "brief": "The International Monetary Fund has formally approved a crucial $1.2 billion disbursement for Pakistan, aimed at bolstering the country's macroeconomic stability.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0NCVHA0U3RtUElSaHBhdW5WV2kwMG1tOUNRanB3N21kQkpCU0VhenhDR0NMR001ZTV1d09rbzFxTHYyWUhoYkNWTHBITFNGbzNYd2xPWVpBYVJRMi1aaElQYzdrUnluZ0t5cU1iMUk2SGpBNzZsMzF3MFNGbWJfWnBxeE1HMG5QQnc3N0tB?oc=5",
       "dateLocation": "December 12, 2026 | Washington"
     },
     {
-      "headline": "Standard Chartered Predicts Bank of England Rate Hike",
-      "brief": "Financial analysts at Standard Chartered have released a market note forecasting that the Bank of England will move to raise benchmark interest rates during its upcoming monetary policy meeting.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcngwQlFwTDB3aER4anZrMzd4cXlOYVRBSXZwdGhmT1daVEwtRFdQTVE5ZVNNR3gxWU1fNF9zOE44cl92aTlJSktyR0hDWkVPaGlpZWxTeUl1ckxBdlF3OUtjbGRLRGFwTXRoYjZRdzdNLXFtR2RjdmVqT0xhVVdTc0VmYTdmZUxqZ1JmelhBcHh5WFRUSno3NVZlUnJMcThia3ZGTkZlZGhiM1F3QTdobVp5UGdFUmRUaHc?oc=5",
+      "headline": "Modi Launches Canada Tour to Boost Bilateral Trade Ties",
+      "brief": "Prime Minister Narendra Modi kicked off his major diplomatic tour in Canada with a massive rally in Toronto, focusing on strengthening trade ties and economic investment.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1o0ZVRCUTF2eEZHZ0VwRzJnWmpEbWFOWExDZUVzbVNOdzNFbWd2ZU9rUjY3NzYwSkFQSWl0Nk9NcjV6amlnYUdwLWhtWXlKQ2dmT3dwZ0U3N1BzcWJ0T3dBNU5feGU4azk2RkhKNFNIVkFaTENxb1hpMnN1aE1kTnM4M3l2SnNCbHBTb0w2RFppN0VDaG84TGRkWlpVS0w3cXZDRVg2cmN4V09QU0txUWdKdjFJN3JJ?oc=5",
+      "dateLocation": "December 12, 2026 | Toronto"
+    },
+    {
+      "headline": "President Murmu Clears Laws for Expanded Parliament Seats",
+      "brief": "President Droupadi Murmu has officially approved legislation allowing a 50 percent increase in Lok Sabha seats alongside a 33 percent reservation quota for women.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/india/president-murmu-clears-3-laws-for-50-more-lok-sabha-seats-and-33-women-s-quota-what-changes-before-2029-polls-11797090356183.html",
+      "dateLocation": "December 12, 2026 | New Delhi"
+    },
+    {
+      "headline": "India-UK Trade Dispute Entangles Popular Indian Whisky Brand",
+      "brief": "A top-selling Indian whisky priced at $6 has found itself at the center of ongoing trade tariff tensions between India and the United Kingdom.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
+      "dateLocation": "December 12, 2026 | New Delhi"
+    },
+    {
+      "headline": "India and Israel Conclude Third Round of FTA Talks",
+      "brief": "India and Israel have successfully finished their third round of free trade agreement discussions, targeting expanded bilateral cooperation in technology and investment.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/world/india-and-israel-conclude-third-round-of-fta-talks-what-are-key-negotiation-hurdles-and-what-could-a-trade-deal-unlock-11797096699283.html",
+      "dateLocation": "December 12, 2026 | New Delhi"
+    },
+    {
+      "headline": "Manchester City Rescues Late Draw Against Chelsea",
+      "brief": "Manchester City secured a dramatic late draw against Chelsea following a crucial own goal by Levi Colwill in the closing minutes of the high-stakes match.",
+      "category": "sports",
+      "sourceUrl": "https://www.thehindu.com/sport/football/manchester-city-rescue-dramatic-draw-with-chelsea-thanks-to-colwill-own-goal/article71808911.ece",
       "dateLocation": "December 12, 2026 | London"
     },
     {
-      "headline": "India Deploys Drones and Special Forces to Track Tiger",
-      "brief": "Wildlife authorities in Tamil Nadu have deployed advanced drones, tracker elephants, and special forestry personnel in an intensive ongoing search operation to capture an elusive escaped tiger.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
-      "dateLocation": "December 12, 2026 | Chennai"
+      "headline": "Barcelona Dominates Malaga With Six-Goal Victory",
+      "brief": "La Liga leaders Barcelona delivered a dominant performance against Malaga, securing a decisive victory to further extend their lead over rival Real Madrid.",
+      "category": "sports",
+      "sourceUrl": "https://www.thehindu.com/sport/football/la-liga-leaders-barcelona-hit-malaga-for-six/article71808904.ece",
+      "dateLocation": "December 12, 2026 | Barcelona"
     },
     {
-      "headline": "El Niño Pushes Rural Indian Workers Toward Employment Schemes",
-      "brief": "Persistent dry conditions driven by El Niño have severely impacted agricultural output across southern India, triggering a surge in rural wage-seekers registering for state-backed employment guarantee schemes.",
-      "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/national/telangana/el-nino-drives-farm-workers-to-rural-employment-scheme-in-telangana/article71806825.ece",
+      "headline": "Telangana Reports New Nipah Case as Quarantine Tally Rises",
+      "brief": "Telangana has confirmed a new positive case of the Nipah virus, bringing the state's total infections to seven while nearly 300 individuals remain under strict quarantine.",
+      "category": "health",
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/hyderabad/nipah-cases-rise-to-7-in-telangana-299-under-home-quarantine-and-280-in-hospital-isolation-haryana-issues-advisory-on-symptoms-food-precautions-surveillance-and-hospital-preparedness/articleshow/136684680.cms",
       "dateLocation": "December 12, 2026 | Hyderabad"
     },
     {
-      "headline": "Doctors Flag Hormonal Causes for Resistant Hypertension",
-      "brief": "Medical professionals have issued clinical advisories highlighting undiagnosed endocrine disorders as a primary underlying cause for patients suffering from difficult-to-control, treatment-resistant hypertension.",
+      "headline": "Mira Kapoor Launches Preventative Wellness Clinic in Delhi",
+      "brief": "Dhun Wellness has debuted in Delhi, shifting away from conventional spa treatments toward advanced clinical modalities like hyperbaric oxygen therapy and personalized IV drips.",
       "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/doctors-flag-hormonal-causes-in-patients-with-difficult-to-control-hypertension/article71804059.ece",
-      "dateLocation": "December 12, 2026 | Bengaluru"
+      "sourceUrl": "https://www.livemint.com/news/trends/beyond-spa-days-mira-kapoor-s-dhun-wellness-debuts-in-delhi-with-hyperbaric-oxygen-therapy-iv-drips-and-more-11797092918231.html",
+      "dateLocation": "December 12, 2026 | New Delhi"
+    },
+    {
+      "headline": "Trump Pressures Zelenskyy for Direct Peace Talks With Putin",
+      "brief": "In a tense phone call, Donald Trump strongly urged Ukrainian President Volodymyr Zelenskyy to directly negotiate a ceasefire and peace agreement with Vladimir Putin.",
+      "category": "world",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/donald-trump-raises-voice-at-zelenskyy-in-tense-call-tells-him-to-negotiate-directly-with-putin-report/articleshow/136686981.cms",
+      "dateLocation": "December 12, 2026 | Washington"
+    },
+    {
+      "headline": "Militant Ambush in Balochistan Leaves Eight Soldiers Dead",
+      "brief": "At least eight military personnel were killed in Pakistan's Balochistan province after armed militants launched a sudden ambush against a security convoy.",
+      "category": "world",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/pakistan/8-soldiers-killed-as-militants-ambush-military-convoy-in-pakistans-balochistan/articleshow/136685711.cms",
+      "dateLocation": "December 12, 2026 | Quetta"
+    },
+    {
+      "headline": "Rescue Operations Underway for Stranded Travelers Near Zojila",
+      "brief": "Over 800 people traveling across more than 200 vehicles were stranded near the Zojila Pass following heavy snowfall, triggering joint rescue operations by police and disaster teams.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/srinagar/800-people-200-vehicles-stranded-on-srinagar-leh-highway-amid-heavy-snowfall-rescue-operation-underway/articleshow/136685477.cms",
+      "dateLocation": "December 12, 2026 | Srinagar"
+    },
+    {
+      "headline": "India Plans Ropeway and Funicular Networks Across 360 Sites",
+      "brief": "Union Minister Nitin Gadkari announced plans to introduce Switzerland and Germany-style cable cars and funicular systems across 360 Indian locations to enhance mobility.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/india/india-plans-switzerland-germany-style-cable-cars-and-funicular-trains-at-360-locations-nitin-gadkari-11797085486251.html",
+      "dateLocation": "December 12, 2026 | New Delhi"
     }
   ]
 }
