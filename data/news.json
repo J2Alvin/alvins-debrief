@@ -1,124 +1,117 @@
 {
-  "lastUpdated": "2026-12-12T21:30:59.792Z",
+  "lastUpdated": "2026-12-13T11:34:19.166Z",
   "ticker": [
-    "India and US eye major trade deal breakthrough at G20",
-    "IMF clears $1.2 billion financial package for Pakistan",
-    "Telangana reports seventh Nipah virus case as authorities stay alert",
-    "Trump pressures Zelenskyy for direct peace negotiations with Putin",
-    "Citigroup injects $2.4 billion to significantly expand India operations"
+    "India and Canada Clinch Major Trade Deal",
+    "IMF Clears $1.2 Billion Package for Pakistan",
+    "Virat Kohli Breaks Major Records Against Sri Lanka",
+    "Microsoft Issues Emergency Fix for Critical Flaw",
+    "Serbia Explosives Factory Blast Death Toll Rises to 13"
   ],
   "articles": [
     {
-      "headline": "India Backs Down From Controversial SIM-Binding Rules",
-      "brief": "Following strong pushback from tech and industry players, India has decided to back down from implementing strict SIM-binding regulations for popular messaging apps like WhatsApp.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVjNGbVl3dGVSV2R6MGU4ZmJOOHdNTThlVGpnaDQ4VklBd25VQlp3Mi1SLWNDV3hfZ2o1b3FXQXBXdno4aU9CZkp3Q2JoM2ZZNkJRelltOUszZXZBVFkxYV9xZ0xpT01mYVRBRklCUk1xaHpGaklqSEV4X3BPZFRsVlVoYlpUUThiczVxcVBERGM4Vi1Dam1mTGxBUWVxTnpnblNRWUZKVm1ZbnFpa3E1RDJjWkp1OWF2Yy10TmNGNlFzUGs?oc=5",
-      "dateLocation": "December 12, 2026 | New Delhi"
+      "headline": "Canada and India Clinch Landmark Trade Deal",
+      "brief": "Canada and India have finalized a major trade agreement featuring farm tariff concessions and substantial investment pledges, following high-level diplomatic meetings aimed at rebuilding bilateral ties.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+      "dateLocation": "December 13, 2026 | Reuters"
     },
     {
-      "headline": "AI Upends Mathematics as Machines Solve Complex Problems",
-      "brief": "Advanced artificial intelligence systems are fundamentally transforming mathematics by successfully tackling intricate problems previously considered exclusive to human intellect.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
-      "dateLocation": "December 12, 2026 | Global"
-    },
-    {
-      "headline": "Citigroup Invests $2.4 Billion to Expand Indian Operations",
-      "brief": "Citigroup has injected $2.4 billion into its Indian division to scale up operations, signaling strong international banking confidence in the region's expanding economy.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkhBalh6N3hDVVhqUHZtcEc5QlFDVkNvUEtNVjVhVmZ4RVNQTzJ4ZFV4UDFneVJWcUx5elJZM3NEa25nLXVjVFVZNTJNU0xOb0tNSlJsNHRuLUpGNnJabHFNNzRkUGMybWs3QXBKanB6UVBIZmFYLUxPV1JHVnV4ZFhubUhrTi1MblFGQWJ2NmZ2ZE1hamdVSS1QWTVCNzhJV3VjOXJhQU51TFFrR19lN3Fzc2xabW8?oc=5",
-      "dateLocation": "December 12, 2026 | Mumbai"
-    },
-    {
-      "headline": "IMF Clears $1.2 Billion Financial Support for Pakistan",
-      "brief": "The International Monetary Fund has formally approved a crucial $1.2 billion disbursement for Pakistan, aimed at bolstering the country's macroeconomic stability.",
+      "headline": "IMF Approves $1.2 Billion Financial Support for Pakistan",
+      "brief": "The International Monetary Fund has officially cleared a $1.2 billion financial disbursement for Pakistan, providing critical economic backing amid ongoing structural reforms.",
       "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0NCVHA0U3RtUElSaHBhdW5WV2kwMG1tOUNRanB3N21kQkpCU0VhenhDR0NMR001ZTV1d09rbzFxTHYyWUhoYkNWTHBITFNGbzNYd2xPWVpBYVJRMi1aaElQYzdrUnluZ0t5cU1iMUk2SGpBNzZsMzF3MFNGbWJfWnBxeE1HMG5QQnc3N0tB?oc=5",
-      "dateLocation": "December 12, 2026 | Washington"
+      "dateLocation": "December 13, 2026 | Reuters"
     },
     {
-      "headline": "Modi Launches Canada Tour to Boost Bilateral Trade Ties",
-      "brief": "Prime Minister Narendra Modi kicked off his major diplomatic tour in Canada with a massive rally in Toronto, focusing on strengthening trade ties and economic investment.",
+      "headline": "Microsoft Releases Emergency Fix for Active Vulnerability",
+      "brief": "Microsoft has issued an urgent emergency security patch to address a critical software flaw that is currently under active cyberattack globally.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+      "dateLocation": "December 13, 2026 | Reuters"
+    },
+    {
+      "headline": "Brazil Leads Opposition Against US Proposals at G20",
+      "brief": "Brazil has emerged as the leading voice opposing United States energy and trade proposals during preparatory meetings ahead of the main G20 leaders' summit.",
       "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1o0ZVRCUTF2eEZHZ0VwRzJnWmpEbWFOWExDZUVzbVNOdzNFbWd2ZU9rUjY3NzYwSkFQSWl0Nk9NcjV6amlnYUdwLWhtWXlKQ2dmT3dwZ0U3N1BzcWJ0T3dBNU5feGU4azk2RkhKNFNIVkFaTENxb1hpMnN1aE1kTnM4M3l2SnNCbHBTb0w2RFppN0VDaG84TGRkWlpVS0w3cXZDRVg2cmN4V09QU0txUWdKdjFJN3JJ?oc=5",
-      "dateLocation": "December 12, 2026 | Toronto"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnV0RW9JTXRuSUVGYmZxbW11ZjI3QXpXc2dUME8waGV2Q0JsbW9KYzJXYUh5RldSZU16SmJtTzdtbm9pTHdhQlBPQlT5ZDJfZlBJWkQ2cEdKRFhGYWRZWlZyY3RfSVFGQzZlc2c1ak13eTNrSGhYLUJSdW5GVnJaaHdJQWRYLTlSRjRYck5leHpiRmp1c1N5QlBiTFRpVTVET3ctSElGQlh2dw?oc=5",
+      "dateLocation": "December 13, 2026 | Reuters"
     },
     {
-      "headline": "President Murmu Clears Laws for Expanded Parliament Seats",
-      "brief": "President Droupadi Murmu has officially approved legislation allowing a 50 percent increase in Lok Sabha seats alongside a 33 percent reservation quota for women.",
+      "headline": "Virat Kohli Smashes Historic Century Against Sri Lanka",
+      "brief": "Star Indian cricketer Virat Kohli broke major international batting records by scoring a brilliant century during the ongoing ODI series against Sri Lanka.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-scripts-history-breaks-sachin-tendulkars-two-major-records-with-a-century-against-sri-lanka/articleshow/136699397.cms",
+      "dateLocation": "December 13, 2026 | Times of India"
+    },
+    {
+      "headline": "Death Toll Rises to 13 in Serbia Factory Blast",
+      "brief": "Emergency rescue teams have recovered more bodies from the ruins of the Prva Iskra explosives factory in Serbia, pushing the confirmed death toll to 13 following massive explosions.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/serbia-explosives-factory-blast-death-toll-rises/article71810491.ece",
+      "dateLocation": "December 13, 2026 | The Hindu"
+    },
+    {
+      "headline": "Maharashtra Unit Gas Leak Firm to Pay Compensation",
+      "brief": "Following a fatal chemical unit gas leak in Maharashtra that claimed five lives, the company has agreed to pay substantial financial compensation and provide permanent jobs to next of kin.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/gas-leak-at-maharashtra-chemical-unit-company-to-pay-up-to-65-lakh-to-families-of-5-deceased/article71810523.ece",
+      "dateLocation": "December 13, 2026 | The Hindu"
+    },
+    {
+      "headline": "India Tightens SIM-Binding Rules for Messaging Apps",
+      "brief": "In a fresh regulatory setback for major technology companies, Indian authorities have introduced stricter SIM-binding compliance rules for messaging services like WhatsApp.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZERHNjRqR0R3MzdmU3ctR1gtV05WVldKaDAteGN5b2RjTE84ZVM3NnVZdkpjUWRyeF81NlFmSHJWMVJodGlWVjlZRTlaTHM3RF9sNEhxWU9wM0xKZkJIMjBSTkNWREtTZWVyRU9RT2poTUlvR2k1Q0pxbDJRZFMtVW1acExmZWFWNFo3b0JJcnFGTkdZa0R3UmhZTmFRb3lHYk5hdWRVZ3k5R3JHV0lzbzgtY09vSzNnemJvb3g4M3BtV0xzY3h0SzNYZw?oc=5",
+      "dateLocation": "December 13, 2026 | Reuters"
+    },
+    {
+      "headline": "Tanker Carrying 19 Indian Sailors Targeted in Hormuz",
+      "brief": "A commercial vessel with 19 Indian crew members aboard was reportedly targeted in the Strait of Hormuz, prompting an urgent response from maritime security authorities.",
+      "category": "world",
+      "sourceUrl": "https://economictimes.indiatimes.com/nri/latest-updates/vessel-carrying-19-indian-sailors-targeted-in-strait-of-hormuz-says-ministry/articleshow/136695486.cms",
+      "dateLocation": "December 13, 2026 | Economic Times"
+    },
+    {
+      "headline": "Sanjay Jha Named New National President of JD(U)",
+      "brief": "Sanjay Jha has officially taken over as the national president of the Janata Dal (United) following a leadership transition proposed by former Bihar Chief Minister Nitish Kumar.",
       "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/india/president-murmu-clears-3-laws-for-50-more-lok-sabha-seats-and-33-women-s-quota-what-changes-before-2029-polls-11797090356183.html",
-      "dateLocation": "December 12, 2026 | New Delhi"
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/sanjay-jha-takes-over-as-jdu-chief-succeeds-ex-bihar-cm-nitish-kumar/articleshow/136698969.cms",
+      "dateLocation": "December 13, 2026 | Times of India"
     },
     {
-      "headline": "India-UK Trade Dispute Entangles Popular Indian Whisky Brand",
-      "brief": "A top-selling Indian whisky priced at $6 has found itself at the center of ongoing trade tariff tensions between India and the United Kingdom.",
+      "headline": "Volkswagen Weighs CNG Entry Ahead of India EV Push",
+      "brief": "Automotive giant Volkswagen is reportedly evaluating the introduction of CNG models in the Indian market as a strategic precursor to its upcoming comprehensive electric vehicle rollout.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
-      "dateLocation": "December 12, 2026 | New Delhi"
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/volkswagen-weighs-cng-entry-in-india-before-ev-push-plans-new-compact-suv-for-2027/articleshow/136694908.cms",
+      "dateLocation": "December 13, 2026 | Economic Times"
     },
     {
-      "headline": "India and Israel Conclude Third Round of FTA Talks",
-      "brief": "India and Israel have successfully finished their third round of free trade agreement discussions, targeting expanded bilateral cooperation in technology and investment.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/world/india-and-israel-conclude-third-round-of-fta-talks-what-are-key-negotiation-hurdles-and-what-could-a-trade-deal-unlock-11797096699283.html",
-      "dateLocation": "December 12, 2026 | New Delhi"
+      "headline": "DGCA Issues Strict Outage Preparedness Rules for Airlines",
+      "brief": "India's aviation regulator has mandated that commercial airlines strengthen infrastructure resilience and report potential IT system outages affecting passenger operations within two hours.",
+      "category": "finance",
+      "sourceUrl": "https://www.livemint.com/news/india/it-system-outage-what-dgca-told-airlines-on-dealing-with-possible-disruptions-inform-within-two-hours-11797153203251.html",
+      "dateLocation": "December 13, 2026 | LiveMint"
     },
     {
-      "headline": "Manchester City Rescues Late Draw Against Chelsea",
-      "brief": "Manchester City secured a dramatic late draw against Chelsea following a crucial own goal by Levi Colwill in the closing minutes of the high-stakes match.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/football/manchester-city-rescue-dramatic-draw-with-chelsea-thanks-to-colwill-own-goal/article71808911.ece",
-      "dateLocation": "December 12, 2026 | London"
-    },
-    {
-      "headline": "Barcelona Dominates Malaga With Six-Goal Victory",
-      "brief": "La Liga leaders Barcelona delivered a dominant performance against Malaga, securing a decisive victory to further extend their lead over rival Real Madrid.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/football/la-liga-leaders-barcelona-hit-malaga-for-six/article71808904.ece",
-      "dateLocation": "December 12, 2026 | Barcelona"
-    },
-    {
-      "headline": "Telangana Reports New Nipah Case as Quarantine Tally Rises",
-      "brief": "Telangana has confirmed a new positive case of the Nipah virus, bringing the state's total infections to seven while nearly 300 individuals remain under strict quarantine.",
-      "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/hyderabad/nipah-cases-rise-to-7-in-telangana-299-under-home-quarantine-and-280-in-hospital-isolation-haryana-issues-advisory-on-symptoms-food-precautions-surveillance-and-hospital-preparedness/articleshow/136684680.cms",
-      "dateLocation": "December 12, 2026 | Hyderabad"
-    },
-    {
-      "headline": "Mira Kapoor Launches Preventative Wellness Clinic in Delhi",
-      "brief": "Dhun Wellness has debuted in Delhi, shifting away from conventional spa treatments toward advanced clinical modalities like hyperbaric oxygen therapy and personalized IV drips.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/trends/beyond-spa-days-mira-kapoor-s-dhun-wellness-debuts-in-delhi-with-hyperbaric-oxygen-therapy-iv-drips-and-more-11797092918231.html",
-      "dateLocation": "December 12, 2026 | New Delhi"
-    },
-    {
-      "headline": "Trump Pressures Zelenskyy for Direct Peace Talks With Putin",
-      "brief": "In a tense phone call, Donald Trump strongly urged Ukrainian President Volodymyr Zelenskyy to directly negotiate a ceasefire and peace agreement with Vladimir Putin.",
-      "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/donald-trump-raises-voice-at-zelenskyy-in-tense-call-tells-him-to-negotiate-directly-with-putin-report/articleshow/136686981.cms",
-      "dateLocation": "December 12, 2026 | Washington"
-    },
-    {
-      "headline": "Militant Ambush in Balochistan Leaves Eight Soldiers Dead",
-      "brief": "At least eight military personnel were killed in Pakistan's Balochistan province after armed militants launched a sudden ambush against a security convoy.",
-      "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/pakistan/8-soldiers-killed-as-militants-ambush-military-convoy-in-pakistans-balochistan/articleshow/136685711.cms",
-      "dateLocation": "December 12, 2026 | Quetta"
-    },
-    {
-      "headline": "Rescue Operations Underway for Stranded Travelers Near Zojila",
-      "brief": "Over 800 people traveling across more than 200 vehicles were stranded near the Zojila Pass following heavy snowfall, triggering joint rescue operations by police and disaster teams.",
+      "headline": "Mumbai Police Busts Illegal Call Centre Targeting Americans",
+      "brief": "Local law enforcement authorities in Mumbai have successfully raided and shut down an illegal call centre accused of defrauding United States citizens through pharmaceutical sales scams.",
       "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/srinagar/800-people-200-vehicles-stranded-on-srinagar-leh-highway-amid-heavy-snowfall-rescue-operation-underway/articleshow/136685477.cms",
-      "dateLocation": "December 12, 2026 | Srinagar"
+      "sourceUrl": "https://www.thehindu.com/news/cities/mumbai/two-arrested-as-mumbai-police-bust-illegal-call-centre-targeting-us-citizens-in-powai/article71810383.ece",
+      "dateLocation": "December 13, 2026 | The Hindu"
     },
     {
-      "headline": "India Plans Ropeway and Funicular Networks Across 360 Sites",
-      "brief": "Union Minister Nitin Gadkari announced plans to introduce Switzerland and Germany-style cable cars and funicular systems across 360 Indian locations to enhance mobility.",
+      "headline": "Escaped Indian Zoo Tiger Recaptured Safely by Officials",
+      "brief": "Wildlife authorities and government ministers confirmed that a tiger which managed to escape from an Indian zoo has been successfully and safely recaptured without injuries.",
       "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/india-plans-switzerland-germany-style-cable-cars-and-funicular-trains-at-360-locations-nitin-gadkari-11797085486251.html",
-      "dateLocation": "December 12, 2026 | New Delhi"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5",
+      "dateLocation": "December 13, 2026 | Reuters"
+    },
+    {
+      "headline": "BCCI Issues Strict Advisory After Coach Gautam Gambhir's Presser",
+      "brief": "The Board of Control for Cricket in India has issued a firm disciplinary advisory to team management following controversial statements made during a press conference.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-acts-after-gautam-gambhirs-explosive-press-conference-issues-strong-advisory/articleshow/136699713.cms",
+      "dateLocation": "December 13, 2026 | Times of India"
     }
   ]
 }
