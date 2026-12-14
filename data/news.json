@@ -1,117 +1,117 @@
 {
-  "lastUpdated": "2026-12-13T11:34:19.166Z",
+  "lastUpdated": "2026-12-14T03:10:50.189Z",
   "ticker": [
-    "India and Canada Clinch Major Trade Deal",
-    "IMF Clears $1.2 Billion Package for Pakistan",
-    "Virat Kohli Breaks Major Records Against Sri Lanka",
-    "Microsoft Issues Emergency Fix for Critical Flaw",
-    "Serbia Explosives Factory Blast Death Toll Rises to 13"
+    "US and India close to major trade agreement at G20",
+    "China earthquake leaves dozens dead in Gansu province",
+    "Microsoft Azure outage causes widespread IndiGo flight cancellations",
+    "West Bengal coal mine explosion traps dozens of workers",
+    "UK Prime Minister vows to confront Putin at G20 summit"
   ],
   "articles": [
     {
-      "headline": "Canada and India Clinch Landmark Trade Deal",
-      "brief": "Canada and India have finalized a major trade agreement featuring farm tariff concessions and substantial investment pledges, following high-level diplomatic meetings aimed at rebuilding bilateral ties.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-      "dateLocation": "December 13, 2026 | Reuters"
-    },
-    {
-      "headline": "IMF Approves $1.2 Billion Financial Support for Pakistan",
-      "brief": "The International Monetary Fund has officially cleared a $1.2 billion financial disbursement for Pakistan, providing critical economic backing amid ongoing structural reforms.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0NCVHA0U3RtUElSaHBhdW5WV2kwMG1tOUNRanB3N21kQkpCU0VhenhDR0NMR001ZTV1d09rbzFxTHYyWUhoYkNWTHBITFNGbzNYd2xPWVpBYVJRMi1aaElQYzdrUnluZ0t5cU1iMUk2SGpBNzZsMzF3MFNGbWJfWnBxeE1HMG5QQnc3N0tB?oc=5",
-      "dateLocation": "December 13, 2026 | Reuters"
-    },
-    {
-      "headline": "Microsoft Releases Emergency Fix for Active Vulnerability",
-      "brief": "Microsoft has issued an urgent emergency security patch to address a critical software flaw that is currently under active cyberattack globally.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
-      "dateLocation": "December 13, 2026 | Reuters"
-    },
-    {
-      "headline": "Brazil Leads Opposition Against US Proposals at G20",
-      "brief": "Brazil has emerged as the leading voice opposing United States energy and trade proposals during preparatory meetings ahead of the main G20 leaders' summit.",
+      "headline": "US and India Near Major Trade Agreement",
+      "brief": "President Donald Trump stated that negotiations for a major US-India trade deal are getting very close ahead of his bilateral meeting with Prime Minister Narendra Modi at the G20 summit in Miami, as both nations target expanding bilateral commerce.",
       "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnV0RW9JTXRuSUVGYmZxbW11ZjI3QXpXc2dUME8waGV2Q0JsbW9KYzJXYUh5RldSZU16SmJtTzdtbm9pTHdhQlBPQlT5ZDJfZlBJWkQ2cEdKRFhGYWRZWlZyY3RfSVFGQzZlc2c1ak13eTNrSGhYLUJSdW5GVnJaaHdJQWRYLTlSRjRYck5leHpiRmp1c1N5QlBiTFRpVTVET3ctSElGQlh2dw?oc=5",
-      "dateLocation": "December 13, 2026 | Reuters"
+      "sourceUrl": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
+      "dateLocation": "December 14, 2026 | Miami/The Hindu"
     },
     {
-      "headline": "Virat Kohli Smashes Historic Century Against Sri Lanka",
-      "brief": "Star Indian cricketer Virat Kohli broke major international batting records by scoring a brilliant century during the ongoing ODI series against Sri Lanka.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-scripts-history-breaks-sachin-tendulkars-two-major-records-with-a-century-against-sri-lanka/articleshow/136699397.cms",
-      "dateLocation": "December 13, 2026 | Times of India"
-    },
-    {
-      "headline": "Death Toll Rises to 13 in Serbia Factory Blast",
-      "brief": "Emergency rescue teams have recovered more bodies from the ruins of the Prva Iskra explosives factory in Serbia, pushing the confirmed death toll to 13 following massive explosions.",
+      "headline": "Deadly Earthquake Strikes China's Gansu Province",
+      "brief": "A magnitude 5.8 earthquake struck China's Gansu province early Monday, causing buildings to collapse and leaving at least 39 people dead and dozens injured. Rescue teams, vehicles, and search dogs have been mobilized to search for survivors trapped in the rubble.",
       "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/serbia-explosives-factory-blast-death-toll-rises/article71810491.ece",
-      "dateLocation": "December 13, 2026 | The Hindu"
+      "sourceUrl": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
+      "dateLocation": "December 14, 2026 | Beijing/The Hindu"
     },
     {
-      "headline": "Maharashtra Unit Gas Leak Firm to Pay Compensation",
-      "brief": "Following a fatal chemical unit gas leak in Maharashtra that claimed five lives, the company has agreed to pay substantial financial compensation and provide permanent jobs to next of kin.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/gas-leak-at-maharashtra-chemical-unit-company-to-pay-up-to-65-lakh-to-families-of-5-deceased/article71810523.ece",
-      "dateLocation": "December 13, 2026 | The Hindu"
+      "headline": "Microsoft Azure Outage Disrupts IndiGo Flights",
+      "brief": "A global Microsoft Azure disruption caused intermittent issues with IndiGo reservation and operational systems, forcing the airline to cancel nearly 281 flights. The Ministry of Civil Aviation is monitoring the situation as operations begin to progressively stabilize.",
+      "category": "technology",
+      "sourceUrl": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+      "dateLocation": "December 14, 2026 | New Delhi/The Hindu"
+    },
+    {
+      "headline": "Coal Mine Explosion Traps Workers in Bengal",
+      "brief": "An explosion at an Eastern Coalfields Limited mine in West Bengal left at least two people dead and 48 workers feared trapped underground. Rescue operations are continuing at the site as families anxiously await updates from authorities.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/india/bengal-coal-mine-explosion-death-toll-killed-in-powerful-workers-trapped-rescue-operation-gathers-pace-11797212580988.html",
+      "dateLocation": "December 14, 2026 | West Bengal/Livemint"
+    },
+    {
+      "headline": "Rapido Starts Talks With Bankers for FY28 IPO",
+      "brief": "Ride-hailing firm Rapido has initiated discussions with investment bankers regarding a potential $300 to $350 million initial public offering planned for the 2028 financial year, signaling steady growth ambitions amidst flat startup funding trends.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/tech/startups/rapido-searches-ride-to-d-street-initiates-talks-with-i-bankers-for-300-350-million-ipo-in-fy28/articleshow/136708689.cms",
+      "dateLocation": "December 14, 2026 | Bengaluru/Economic Times"
+    },
+    {
+      "headline": "Sri Lanka Pulls Off Historic ODI Run-Chase",
+      "brief": "Powered by exceptional centuries from Kusal Mendis and Pavan Rathnayake, Sri Lanka chased down a massive target with 47 balls to spare against India, securing a six-wicket victory and a 1-0 lead in the three-match ODI series.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/47-balls-to-spare-sri-lanka-pull-off-one-of-odi-crickets-biggest-chases/articleshow/136713646.cms",
+      "dateLocation": "December 14, 2026 | Colombo/Times of India"
+    },
+    {
+      "headline": "Gold Rebounds as Dollar and Treasury Yields Retreat",
+      "brief": "Gold prices rebounded during European trading as the US dollar and Treasury yields retreated from recent highs, though the precious metal remained on track for a weekly loss amid shifting macroeconomic investor sentiment.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+      "dateLocation": "December 14, 2026 | London/Reuters"
+    },
+    {
+      "headline": "AI Upends Mathematics with Complex Problem Solving",
+      "brief": "Advanced artificial intelligence systems are increasingly tackling complex mathematical problems once reserved exclusively for human experts, signaling a major paradigm shift in computational logic and automated scientific discovery.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
+      "dateLocation": "December 14, 2026 | New York/Reuters"
+    },
+    {
+      "headline": "Former Canadian Prime Minister Paul Martin Dies at 88",
+      "brief": "Paul Martin, the former Canadian Prime Minister who helped create the G20 and served as finance minister during a period of major fiscal reform, has passed away at the age of 88, drawing tributes from global leaders.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece",
+      "dateLocation": "December 14, 2026 | Ottawa/The Hindu"
+    },
+    {
+      "headline": "SpiceJet Appoints SRGA & Co as New Auditor",
+      "brief": "Struggling airline SpiceJet has appointed SRGA & Co as its new statutory auditor as part of urgent corporate efforts to clear financial results, stabilize operations, and secure necessary capital injections.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGdzOVhQbDNTTkpQcklCMTlHS2FSRzFkUFl2TklhekIyXzRralZSNUVQWFkyNjRZUkttU2MzZGNHZHctaEpZRkh6Mk9LbDJGbGRfVlJ1RjBFenpCN3FKbnlvdE9TRzlMT0RSalhEckpGdFY0TkpWTy1iYVZNMkZfbkZHcmlBSzVpS0Y5aXJvWTlMeVFWb1hLMVJtekNscUc2bUQxc0ZJRHZoUjlrUERNVTdxd3A2UW9pUEE?oc=5",
+      "dateLocation": "December 14, 2026 | New Delhi/Reuters"
+    },
+    {
+      "headline": "PepsiCo Board Considers Successors for CEO Laguarta",
+      "brief": "The PepsiCo board of directors is reportedly reviewing potential internal and external executive candidates to succeed Chief Executive Officer Ramon Laguarta as part of long-term corporate succession planning.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUU01UWF6MDdDQWNHMnlJQkxWRWVlM0xORGNJdzV5RTdSbV96WmJpMXJBZU56R21TTk9GZ1FjblZ5NUJaZ0QxaWhjVTQyQk9aYXdaRmZ5SE51N3B5YXJmNWxqUGhQYnNQZWMwWHNRMlNFSm1JUXI1aVFxVDBrMTkxTUhtVzhNNFVidENJX05NMngtZGxkTHZPeTJTYmM2RGxoR1pRWlBoNVBuUQ?oc=5",
+      "dateLocation": "December 14, 2026 | New York/Reuters"
+    },
+    {
+      "headline": "UK Releases One Million Litres of Scotch Whisky",
+      "brief": "The UK government announced that around one million litres of Scotch whisky have been released following the resolution of a protracted tariff dispute with India, providing a significant boost to beverage exporters.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
+      "dateLocation": "December 14, 2026 | London/Reuters"
+    },
+    {
+      "headline": "Karnataka Road Collision Claims Eight Lives",
+      "brief": "A tragic collision between a mini goods vehicle and a tempo traveller near Chandaragi village in Karnataka's Ramdurg taluk left eight people dead and 18 others injured, prompting condolences and local investigations.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/bengaluru/8-killed-18-injured-as-mini-goods-vehicle-carrying-30-people-collides-with-tempo-traveller-in-karnataka/articleshow/136713903.cms",
+      "dateLocation": "December 14, 2026 | Bengaluru/Times of India"
     },
     {
       "headline": "India Tightens SIM-Binding Rules for Messaging Apps",
-      "brief": "In a fresh regulatory setback for major technology companies, Indian authorities have introduced stricter SIM-binding compliance rules for messaging services like WhatsApp.",
-      "category": "technology",
+      "brief": "India has introduced strict new SIM-binding regulations for popular messaging applications like WhatsApp, requiring tighter cryptographic linkages to enhance national cybersecurity and combat digital fraud.",
+      "category": "health",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZERHNjRqR0R3MzdmU3ctR1gtV05WVldKaDAteGN5b2RjTE84ZVM3NnVZdkpjUWRyeF81NlFmSHJWMVJodGlWVjlZRTlaTHM3RF9sNEhxWU9wM0xKZkJIMjBSTkNWREtTZWVyRU9RT2poTUlvR2k1Q0pxbDJRZFMtVW1acExmZWFWNFo3b0JJcnFGTkdZa0R3UmhZTmFRb3lHYk5hdWRVZ3k5R3JHV0lzbzgtY09vSzNnemJvb3g4M3BtV0xzY3h0SzNYZw?oc=5",
-      "dateLocation": "December 13, 2026 | Reuters"
+      "dateLocation": "December 14, 2026 | New Delhi/Reuters"
     },
     {
-      "headline": "Tanker Carrying 19 Indian Sailors Targeted in Hormuz",
-      "brief": "A commercial vessel with 19 Indian crew members aboard was reportedly targeted in the Strait of Hormuz, prompting an urgent response from maritime security authorities.",
-      "category": "world",
-      "sourceUrl": "https://economictimes.indiatimes.com/nri/latest-updates/vessel-carrying-19-indian-sailors-targeted-in-strait-of-hormuz-says-ministry/articleshow/136695486.cms",
-      "dateLocation": "December 13, 2026 | Economic Times"
-    },
-    {
-      "headline": "Sanjay Jha Named New National President of JD(U)",
-      "brief": "Sanjay Jha has officially taken over as the national president of the Janata Dal (United) following a leadership transition proposed by former Bihar Chief Minister Nitish Kumar.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/sanjay-jha-takes-over-as-jdu-chief-succeeds-ex-bihar-cm-nitish-kumar/articleshow/136698969.cms",
-      "dateLocation": "December 13, 2026 | Times of India"
-    },
-    {
-      "headline": "Volkswagen Weighs CNG Entry Ahead of India EV Push",
-      "brief": "Automotive giant Volkswagen is reportedly evaluating the introduction of CNG models in the Indian market as a strategic precursor to its upcoming comprehensive electric vehicle rollout.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/volkswagen-weighs-cng-entry-in-india-before-ev-push-plans-new-compact-suv-for-2027/articleshow/136694908.cms",
-      "dateLocation": "December 13, 2026 | Economic Times"
-    },
-    {
-      "headline": "DGCA Issues Strict Outage Preparedness Rules for Airlines",
-      "brief": "India's aviation regulator has mandated that commercial airlines strengthen infrastructure resilience and report potential IT system outages affecting passenger operations within two hours.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/india/it-system-outage-what-dgca-told-airlines-on-dealing-with-possible-disruptions-inform-within-two-hours-11797153203251.html",
-      "dateLocation": "December 13, 2026 | LiveMint"
-    },
-    {
-      "headline": "Mumbai Police Busts Illegal Call Centre Targeting Americans",
-      "brief": "Local law enforcement authorities in Mumbai have successfully raided and shut down an illegal call centre accused of defrauding United States citizens through pharmaceutical sales scams.",
-      "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/cities/mumbai/two-arrested-as-mumbai-police-bust-illegal-call-centre-targeting-us-citizens-in-powai/article71810383.ece",
-      "dateLocation": "December 13, 2026 | The Hindu"
-    },
-    {
-      "headline": "Escaped Indian Zoo Tiger Recaptured Safely by Officials",
-      "brief": "Wildlife authorities and government ministers confirmed that a tiger which managed to escape from an Indian zoo has been successfully and safely recaptured without injuries.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5",
-      "dateLocation": "December 13, 2026 | Reuters"
-    },
-    {
-      "headline": "BCCI Issues Strict Advisory After Coach Gautam Gambhir's Presser",
-      "brief": "The Board of Control for Cricket in India has issued a firm disciplinary advisory to team management following controversial statements made during a press conference.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-acts-after-gautam-gambhirs-explosive-press-conference-issues-strong-advisory/articleshow/136699713.cms",
-      "dateLocation": "December 13, 2026 | Times of India"
+      "headline": "FDA Priority Review Pathways Target Domestic Generics",
+      "brief": "The US Food and Drug Administration has launched a priority review pathway for generic drugs manufactured domestically using local active ingredients, prompting Indian pharmaceutical firms to evaluate global supply chain costs.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/fda-anda-priority-review-indian-pharma-us-manufacturing-generics-tariffs-drugs-11797145283323.html",
+      "dateLocation": "December 14, 2026 | Washington/Livemint"
     }
   ]
 }
