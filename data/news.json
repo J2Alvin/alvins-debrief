@@ -1,117 +1,117 @@
 {
-  "lastUpdated": "2026-12-14T03:10:50.189Z",
+  "lastUpdated": "2026-12-14T14:39:10.689Z",
   "ticker": [
-    "US and India close to major trade agreement at G20",
-    "China earthquake leaves dozens dead in Gansu province",
-    "Microsoft Azure outage causes widespread IndiGo flight cancellations",
-    "West Bengal coal mine explosion traps dozens of workers",
-    "UK Prime Minister vows to confront Putin at G20 summit"
+    "India warns Walmart unit and Tiger Global",
+    "Microsoft outage disrupts IndiGo flights",
+    "Meta services recover after global outage",
+    "India and US close to trade pact",
+    "Russia puts Sarmat missile on combat duty"
   ],
   "articles": [
     {
-      "headline": "US and India Near Major Trade Agreement",
-      "brief": "President Donald Trump stated that negotiations for a major US-India trade deal are getting very close ahead of his bilateral meeting with Prime Minister Narendra Modi at the G20 summit in Miami, as both nations target expanding bilateral commerce.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
-      "dateLocation": "December 14, 2026 | Miami/The Hindu"
-    },
-    {
-      "headline": "Deadly Earthquake Strikes China's Gansu Province",
-      "brief": "A magnitude 5.8 earthquake struck China's Gansu province early Monday, causing buildings to collapse and leaving at least 39 people dead and dozens injured. Rescue teams, vehicles, and search dogs have been mobilized to search for survivors trapped in the rubble.",
-      "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
-      "dateLocation": "December 14, 2026 | Beijing/The Hindu"
-    },
-    {
-      "headline": "Microsoft Azure Outage Disrupts IndiGo Flights",
-      "brief": "A global Microsoft Azure disruption caused intermittent issues with IndiGo reservation and operational systems, forcing the airline to cancel nearly 281 flights. The Ministry of Civil Aviation is monitoring the situation as operations begin to progressively stabilize.",
-      "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
-      "dateLocation": "December 14, 2026 | New Delhi/The Hindu"
-    },
-    {
-      "headline": "Coal Mine Explosion Traps Workers in Bengal",
-      "brief": "An explosion at an Eastern Coalfields Limited mine in West Bengal left at least two people dead and 48 workers feared trapped underground. Rescue operations are continuing at the site as families anxiously await updates from authorities.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/bengal-coal-mine-explosion-death-toll-killed-in-powerful-workers-trapped-rescue-operation-gathers-pace-11797212580988.html",
-      "dateLocation": "December 14, 2026 | West Bengal/Livemint"
-    },
-    {
-      "headline": "Rapido Starts Talks With Bankers for FY28 IPO",
-      "brief": "Ride-hailing firm Rapido has initiated discussions with investment bankers regarding a potential $300 to $350 million initial public offering planned for the 2028 financial year, signaling steady growth ambitions amidst flat startup funding trends.",
+      "headline": "India warns Walmart's Myntra and Tiger Global over probe",
+      "brief": "India has warned Walmart's unit Myntra and investor Tiger Global of potential penalties following an ongoing e-commerce investigation into alleged regulatory violations.",
       "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/tech/startups/rapido-searches-ride-to-d-street-initiates-talks-with-i-bankers-for-300-350-million-ipo-in-fy28/articleshow/136708689.cms",
-      "dateLocation": "December 14, 2026 | Bengaluru/Economic Times"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUVfbHlzanRMUDY3ajBvYkEycmdGRmJzMURFcmdXOUJMcExHSS1SR0F4Sk1rOXpJdUJrYW9OYS1UNjIxaXBWYXF0ZG16ZjBSbm85dk1Hck5WTUFXME1ESkVfRUNiTmRwbVBaTjUyRVBXcTV5UTUwT0pkNlRzbjh4UjdzMHF2dnZrYlhZbWw4eFRIYkNrU3hPZTVKYWNHZUN4eFJ0SVZ0Y0NTSVBJaUU4U3Y3OA?oc=5",
+      "dateLocation": "December 14, 2026 | Reuters"
     },
     {
-      "headline": "Sri Lanka Pulls Off Historic ODI Run-Chase",
-      "brief": "Powered by exceptional centuries from Kusal Mendis and Pavan Rathnayake, Sri Lanka chased down a massive target with 47 balls to spare against India, securing a six-wicket victory and a 1-0 lead in the three-match ODI series.",
+      "headline": "India's inflation stays above tolerance band, supporting rate hike",
+      "brief": "India's retail inflation remains elevated above the central bank's tolerance threshold, strongly reinforcing expectations for further aggressive interest rate hikes by the RBI.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
+      "dateLocation": "December 14, 2026 | Reuters"
+    },
+    {
+      "headline": "Microsoft tech outage grounds multiple IndiGo flights across India",
+      "brief": "A major global Microsoft technical outage severely impacted Indian carrier IndiGo, leading to widespread system disruptions and the cancellation of numerous domestic flights.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+      "dateLocation": "December 14, 2026 | Reuters"
+    },
+    {
+      "headline": "Rescue teams battle to reach miners trapped after explosion",
+      "brief": "Emergency rescue teams are racing against time to reach over 50 coal miners feared trapped underground following a severe explosion at an eastern Indian colliery.",
+      "category": "general",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ?oc=5",
+      "dateLocation": "December 14, 2026 | Reuters"
+    },
+    {
+      "headline": "Volkswagen suffers major blow in Indian court tax dispute",
+      "brief": "German automaker Volkswagen lost a high-stakes legal challenge in an Indian court concerning a massive $1.2 billion disputed tax bill, marking a critical setback.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMl9HNlJ1ZFF5MWk2SnNXSWFNbS1RNGRacmY3TmMyV0dmTkR1WHBBWjlYZ3dzbUF4bHFlVG5XclBVUWp6a3JDN1NmOXd3YTVLLTFURElLV3dFNkhNQ2E5SWhoVTdvNUhkc3ZXLWhwRUNjeDRwTDRuT09xc3FaU3pBS3RWNVFTaUtybFlrZnBCUWo3cWlZaXBRY0ZlR0MyekNEQUkyRVhSdGFzLXNGUHN0eFpjN3Z1UmI2?oc=5",
+      "dateLocation": "December 14, 2026 | Reuters"
+    },
+    {
+      "headline": "Taliban authorities ban women health workers from polio campaign",
+      "brief": "Afghanistan's Taliban administration has barred female health workers from participating in a newly launched nationwide polio vaccination campaign across several provinces.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece",
+      "dateLocation": "December 14, 2026 | The Hindu"
+    },
+    {
+      "headline": "Meta services recover worldwide after brief technological blackout",
+      "brief": "Meta platforms including Instagram, Facebook, and WhatsApp fully recovered following a brief technical outage that disrupted connectivity for thousands of users globally.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+      "dateLocation": "December 14, 2026 | Reuters"
+    },
+    {
+      "headline": "Russia puts nuclear-capable Sarmat missile system on combat duty",
+      "brief": "President Vladimir Putin announced that Russia's advanced nuclear-capable Sarmat intercontinental ballistic missile system has officially commenced active combat duty.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/world/russia-has-sarmat-missile-system-on-combat-duty-putin-says-11797241172987.html",
+      "dateLocation": "December 14, 2026 | Livemint"
+    },
+    {
+      "headline": "India and US advancing swiftly toward initial trade pact",
+      "brief": "Top trade officials indicate that India and the United States are entering the final stretches of negotiations for an initial phase bilateral trade agreement.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/india-us-likely-to-sign-trade-deal-tonight-during-pm-modi-trump-bilateral-report/articleshow/136731160.cms",
+      "dateLocation": "December 14, 2026 | Times of India"
+    },
+    {
+      "headline": "Delimitation process shapes upcoming political narratives in UP",
+      "brief": "The planned parliamentary delimitation framework is already steering political debates and alliances ahead of the upcoming legislative elections across Uttar Pradesh.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/bjp-harps-on-gains-oppn-counts-its-pains-5-ways-delimitation-could-impact-2027-up-polls/articleshow/136729181.cms",
+      "dateLocation": "December 14, 2026 | Times of India"
+    },
+    {
+      "headline": "Tamil Nadu edges Bihar in thrilling cricket match finish",
+      "brief": "Tamil Nadu secured a narrow four-run victory over Bihar in an action-packed domestic limited-overs encounter despite a historic century by young captain Vaibhav Sooryavanshi.",
       "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/47-balls-to-spare-sri-lanka-pull-off-one-of-odi-crickets-biggest-chases/articleshow/136713646.cms",
-      "dateLocation": "December 14, 2026 | Colombo/Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-sooryavanshis-record-breaking-captaincy-debut-goes-in-vain-as-sai-sudharsans-double-ton-sinks-bihar-in-vht-thriller/articleshow/136731052.cms",
+      "dateLocation": "December 14, 2026 | Times of India"
     },
     {
-      "headline": "Gold Rebounds as Dollar and Treasury Yields Retreat",
-      "brief": "Gold prices rebounded during European trading as the US dollar and Treasury yields retreated from recent highs, though the precious metal remained on track for a weekly loss amid shifting macroeconomic investor sentiment.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
-      "dateLocation": "December 14, 2026 | London/Reuters"
+      "headline": "Rare Bali myna bird rebounds through successful conservation",
+      "brief": "Conservation initiatives have successfully increased the wild population of the endangered Bali myna songbird to around 600, marked by a rare zoo hatching milestone.",
+      "category": "health",
+      "sourceUrl": "https://timesofindia.indiatimes.com/science/wildlife/a-rare-songbird-once-had-fewer-than-50-individuals-left-in-the-wild-conservation-efforts-have-helped-lift-numbers-to-around-600-and-a-chick-has-now-fledged-at-a-british-zoo-for-the-first-time-in-a-decade/articleshow/136700768.cms",
+      "dateLocation": "December 14, 2026 | Times of India"
     },
     {
-      "headline": "AI Upends Mathematics with Complex Problem Solving",
-      "brief": "Advanced artificial intelligence systems are increasingly tackling complex mathematical problems once reserved exclusively for human experts, signaling a major paradigm shift in computational logic and automated scientific discovery.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
-      "dateLocation": "December 14, 2026 | New York/Reuters"
-    },
-    {
-      "headline": "Former Canadian Prime Minister Paul Martin Dies at 88",
-      "brief": "Paul Martin, the former Canadian Prime Minister who helped create the G20 and served as finance minister during a period of major fiscal reform, has passed away at the age of 88, drawing tributes from global leaders.",
-      "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece",
-      "dateLocation": "December 14, 2026 | Ottawa/The Hindu"
-    },
-    {
-      "headline": "SpiceJet Appoints SRGA & Co as New Auditor",
-      "brief": "Struggling airline SpiceJet has appointed SRGA & Co as its new statutory auditor as part of urgent corporate efforts to clear financial results, stabilize operations, and secure necessary capital injections.",
+      "headline": "TCS secures massive corporate office rental space in Pune",
+      "brief": "Tata Consultancy Services has leased a sprawling 400,000-square-foot commercial office space in Pune through a long-term rental agreement valued at Rs 586 crore.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGdzOVhQbDNTTkpQcklCMTlHS2FSRzFkUFl2TklhekIyXzRralZSNUVQWFkyNjRZUkttU2MzZGNHZHctaEpZRkh6Mk9LbDJGbGRfVlJ1RjBFenpCN3FKbnlvdE9TRzlMT0RSalhEckpGdFY0TkpWTy1iYVZNMkZfbkZHcmlBSzVpS0Y5aXJvWTlMeVFWb1hLMVJtekNscUc2bUQxc0ZJRHZoUjlrUERNVTdxd3A2UW9pUEE?oc=5",
-      "dateLocation": "December 14, 2026 | New Delhi/Reuters"
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/tcs-picks-up-4-lakh-sq-ft-office-in-pune-in-15-year-rs-586-cr-rental-deal/articleshow/136730383.cms",
+      "dateLocation": "December 14, 2026 | Economic Times"
     },
     {
-      "headline": "PepsiCo Board Considers Successors for CEO Laguarta",
-      "brief": "The PepsiCo board of directors is reportedly reviewing potential internal and external executive candidates to succeed Chief Executive Officer Ramon Laguarta as part of long-term corporate succession planning.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUU01UWF6MDdDQWNHMnlJQkxWRWVlM0xORGNJdzV5RTdSbV96WmJpMXJBZU56R21TTk9GZ1FjblZ5NUJaZ0QxaWhjVTQyQk9aYXdaRmZ5SE51N3B5YXJmNWxqUGhQYnNQZWMwWHNRMlNFSm1JUXI1aVFxVDBrMTkxTUhtVzhNNFVidENJX05NMngtZGxkTHZPeTJTYmM2RGxoR1pRWlBoNVBuUQ?oc=5",
-      "dateLocation": "December 14, 2026 | New York/Reuters"
+      "headline": "High-profile international leaders absent from G20 guest list",
+      "brief": "Several high-profile world figures, including key leaders, are notably missing from the confirmed attendee roster for the upcoming international G20 summit meetings.",
+      "category": "world",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/putin-virtual-zelenskyy-absent-a-look-at-high-profile-no-shows-at-donald-trumps-g20-summit/articleshow/136730922.cms",
+      "dateLocation": "December 14, 2026 | Economic Times"
     },
     {
-      "headline": "UK Releases One Million Litres of Scotch Whisky",
-      "brief": "The UK government announced that around one million litres of Scotch whisky have been released following the resolution of a protracted tariff dispute with India, providing a significant boost to beverage exporters.",
-      "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
-      "dateLocation": "December 14, 2026 | London/Reuters"
-    },
-    {
-      "headline": "Karnataka Road Collision Claims Eight Lives",
-      "brief": "A tragic collision between a mini goods vehicle and a tempo traveller near Chandaragi village in Karnataka's Ramdurg taluk left eight people dead and 18 others injured, prompting condolences and local investigations.",
-      "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/bengaluru/8-killed-18-injured-as-mini-goods-vehicle-carrying-30-people-collides-with-tempo-traveller-in-karnataka/articleshow/136713903.cms",
-      "dateLocation": "December 14, 2026 | Bengaluru/Times of India"
-    },
-    {
-      "headline": "India Tightens SIM-Binding Rules for Messaging Apps",
-      "brief": "India has introduced strict new SIM-binding regulations for popular messaging applications like WhatsApp, requiring tighter cryptographic linkages to enhance national cybersecurity and combat digital fraud.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZERHNjRqR0R3MzdmU3ctR1gtV05WVldKaDAteGN5b2RjTE84ZVM3NnVZdkpjUWRyeF81NlFmSHJWMVJodGlWVjlZRTlaTHM3RF9sNEhxWU9wM0xKZkJIMjBSTkNWREtTZWVyRU9RT2poTUlvR2k1Q0pxbDJRZFMtVW1acExmZWFWNFo3b0JJcnFGTkdZa0R3UmhZTmFRb3lHYk5hdWRVZ3k5R3JHV0lzbzgtY09vSzNnemJvb3g4M3BtV0xzY3h0SzNYZw?oc=5",
-      "dateLocation": "December 14, 2026 | New Delhi/Reuters"
-    },
-    {
-      "headline": "FDA Priority Review Pathways Target Domestic Generics",
-      "brief": "The US Food and Drug Administration has launched a priority review pathway for generic drugs manufactured domestically using local active ingredients, prompting Indian pharmaceutical firms to evaluate global supply chain costs.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/fda-anda-priority-review-indian-pharma-us-manufacturing-generics-tariffs-drugs-11797145283323.html",
-      "dateLocation": "December 14, 2026 | Washington/Livemint"
+      "headline": "Rajasthan Royals plan auction strategy for upcoming IPL season",
+      "brief": "The Rajasthan Royals franchise finalizes its player retention and auction roadmap, targeting essential middle-order finishers with remaining purse allocations.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/six-slots-rs-27-05-crore-and-a-missing-finisher-rr-ipl-2027-auction-blueprint/articleshow/136440019.cms",
+      "dateLocation": "December 14, 2026 | Times of India"
     }
   ]
 }
