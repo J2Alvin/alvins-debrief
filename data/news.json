@@ -1,82 +1,96 @@
 {
-  "lastUpdated": "2026-12-15T00:26:49.286Z",
+  "lastUpdated": "2026-12-16T01:52:52.188Z",
   "ticker": [
-    "US and India sign interim trade deal at G20",
-    "Microsoft outage disrupts IndiGo flights across India",
-    "Trump announces three-day Christmas truce for Ukraine",
-    "Nvidia invests $24M in L&T AI infrastructure unit",
-    "Global leaders clash with Putin over Ukraine at G20"
+    "India and US finalise interim trade deal",
+    "Seven bodies recovered from Bengal coal mine",
+    "Zelenskyy ready to step down if war ends",
+    "EU and India sign landmark trade agreement",
+    "Grail Galleri wins first US multi-cancer test approval"
   ],
   "articles": [
     {
-      "headline": "US and India Sign Major Interim Trade Deal",
-      "brief": "Prime Minister Narendra Modi and US President Donald Trump signed an interim bilateral trade agreement during the G20 summit in Miami. The pact aims to expand market access and target a bilateral trade volume of $500 billion by 2030, featuring a 17% tariff framework.",
+      "headline": "India and US Finalise Interim Trade Agreement",
+      "brief": "India and the United States have finalised an interim trade agreement following negotiations at the G20 summit. President Trump highlighted that New Delhi agreed to reduce industrial tariffs and significantly increase American imports, while domestic critics have raised questions regarding the concessions made during the hard-bargained talks.",
       "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/india/india-us-interim-trade-deal-details-11797284818941.html",
-      "dateLocation": "Recent | Miami / G20 Summit"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
+      "dateLocation": "2026-12-16 | Reuters"
     },
     {
-      "headline": "World Leaders Clash With Putin at G20",
-      "brief": "Western leaders sharply criticized Russian President Vladimir Putin over the ongoing war in Ukraine during a G20 plenary session chaired by Donald Trump. Meanwhile, Trump separately announced a proposed three-day Christmas truce and pushed for a major prisoner exchange.",
+      "headline": "G20 Leaders Chart Divergent Path From Trump",
+      "brief": "Leaders at the G20 summit have charted a course distinct from Donald Trump on several key international issues. The summit highlighted divergent global strategies concerning diplomatic relations, artificial intelligence frameworks, and economic cooperation, underscored by notable diplomatic engagements.",
       "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/europe/he-does-not-listen-world-leaders-slam-putin-over-ukraine-war-at-g20-plenary-chaired-by-trump/articleshow/136740043.cms",
-      "dateLocation": "Recent | Miami / Florida"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhsNFNYdE1VVG8tdTZJTFBjM09DNXJXd1RLNWZlMW15LXlDMVQwTnRsS19WMm1Rdl9TT0JvSGpncGYtQlNCVWhKX3p2UDFGblpBdU5fVUJOUTJQaTdneEhPci1IdTZnR09IVjNxaFhRaEV4ZUJseXVzNVBsRkNSX3hSX3NuQk5pNlZIUGFEYmZtUDJiWEdZTU5Ha0p0aWtV?oc=5",
+      "dateLocation": "2026-12-16 | Reuters"
     },
     {
-      "headline": "Nvidia Invests $24 Million in L&T Unit",
-      "brief": "Nvidia has invested $24 million into the AI infrastructure subsidiary of Indian engineering giant Larsen & Toubro to bolster domestic artificial intelligence capabilities and data center deployments across the region.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFlta2JKSm1wRDFGOU8yTE9SMTZpVE5EZzI4Q0FjSjNiWTBiTzJ2MUt0X3hLajRMd1Vua1JScG56M1Nxc0xvQlUwNFk4YWoxVkxBM0NDbG5ZdWRncFZFbGljNUpxQkdTTjJjR2RjMXNINjF4alJ0NWp0UHVFbW5GS3BIOVBCaGw2UWQ3aXdWcEU3Vmw5clVhcE9TZ3RTQXMxVWlkWXBwYw?oc=5",
-      "dateLocation": "Recent | Reuters"
-    },
-    {
-      "headline": "Microsoft Outage Disrupts IndiGo Flights",
-      "brief": "A widespread Microsoft infrastructure outage severely impacted Indian carrier IndiGo, causing the cancellation and disruption of hundreds of flights. Indian Railways stepped in with special train services to assist stranded travelers.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
-      "dateLocation": "Recent | Reuters"
-    },
-    {
-      "headline": "Oracle Forecasts Strong AI Cloud Demand",
-      "brief": "Oracle issued a robust third-quarter revenue forecast that exceeded Wall Street estimates, driven by accelerating corporate demand for its cloud-based artificial intelligence infrastructure services.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
-      "dateLocation": "Recent | Reuters"
-    },
-    {
-      "headline": "Ixigo to Acquire Yatra India Unit",
-      "brief": "Travel platform Ixigo has agreed to purchase a controlling stake in rival Yatra's Indian operations in a transaction valued at approximately Rs 1,000 crore, significantly expanding its corporate travel footprint.",
-      "category": "business",
-      "sourceUrl": "https://www.thehindu.com/business/travel-agency-yatra-to-sell-controlling-stake-in-india-unit-to-ixigo/article71815706.ece",
-      "dateLocation": "Recent | The Hindu"
-    },
-    {
-      "headline": "Rescuers Search for Miners After Blast",
-      "brief": "Emergency rescue teams are racing against time to reach at least 50 miners trapped underground following a severe explosion at a coal mine in eastern India.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ?oc=5",
-      "dateLocation": "Recent | Reuters"
-    },
-    {
-      "headline": "Google Launches New Gemini AI Assistant",
-      "brief": "Google has rolled out an advanced version of its Gemini AI assistant, designed to autonomously manage complex daily tasks, coordinate schedules, and handle email management for users.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
-      "dateLocation": "Recent | Reuters"
-    },
-    {
-      "headline": "Congo Ebola Patients Face Deadly Delays",
-      "brief": "Patients infected with Ebola in the Democratic Republic of Congo continue to experience severe diagnostic and medical delays, undermining international containment efforts for the fastest-spreading outbreak on record.",
+      "headline": "Grail Galleri Wins Historic US Cancer Approval",
+      "brief": "Grail's Galleri has officially become the first multi-cancer blood test to secure approval in the United States. This regulatory milestone marks a major breakthrough in early cancer detection and oncology diagnostics, paving the way for broader clinical applications across healthcare systems.",
       "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/congos-ebola-patients-face-deadly-delays-in-getting-care-despite-months-of-international-aid-11797273672117.html",
-      "dateLocation": "Recent | LiveMint"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTJYcUU4bzFfWHF4RmxLRTdpMV9JTzdpTnBPam9wRlVISVRSZ2M4LWhjcGJzZjh6SmJwZTFKVU5HcW5MS3JYMFdfNVIzV21XdnpHUkNfd3BkWk9xZUNrZTBOelBpN2pyTlpKRkRxcTd0QXpmNDdVdk55TEN6b3FXdFJEdjBFUW9Zd3draGxxbnNGWWxiSkIwWFFfRnRRSG5YVktmTURzSnJHVnlqTzB4N3ZYcw?oc=5",
+      "dateLocation": "2026-12-16 | Reuters"
     },
     {
-      "headline": "De Zerbi Frustrated After Spurs Defeat",
-      "brief": "Tottenham Hotspur manager Roberto De Zerbi expressed deep frustration following a sloppy league defeat against Hull City, pointing to costly defensive errors and poor execution.",
+      "headline": "Seven Bodies Recovered After Bengal Mine Blast",
+      "brief": "Rescue teams have recovered seven bodies from the explosion-hit Chinakuri No. 3 coal mine in West Bengal following a severe underground blast. Toxic gases, smoke, and structural damage continue to complicate rescue operations for dozens of workers still feared missing underground.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
+      "dateLocation": "2026-12-16 | The Times of India"
+    },
+    {
+      "headline": "Zelenskyy Ready to Step Aside to End War",
+      "brief": "Ukrainian President Volodymyr Zelenskyy has stated he is prepared to step down from office or skip re-election if it serves to bring an end to the ongoing conflict with Russia. The remarks came as international pressure mounts for strategic peace talks and potential ceasefires.",
+      "category": "world",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/europe/if-the-price-is-me-ukraine-president-zelenskyy-says-hes-ready-to-step-down-if-it-ends-war-with-russia/articleshow/136774559.cms",
+      "dateLocation": "2026-12-16 | The Times of India"
+    },
+    {
+      "headline": "Nvidia Shares Slide 50 Percent From Peak",
+      "brief": "Shares of chipmaking giant Nvidia experienced a continued downturn, trading down roughly 50 percent from their record highs reached earlier in October. The correction reflects broader adjustments in technology valuations amidst evolving market conditions and regulatory scrutiny.",
+      "category": "finance",
+      "sourceUrl": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+      "dateLocation": "2026-12-16 | The Hindu"
+    },
+    {
+      "headline": "Microsoft GitHub COO Emphasizes AI Verification",
+      "brief": "Microsoft GitHub COO Kyle Daigle noted that the future of software engineering will depend less on raw code generation and more on rigorous verification, system security, and reliable production management as AI agent tools transform developer workflows.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-github-coo-kyle-daigle-has-a-message-for-engineers-on-coding-future-will-not-belong-to-whoever-generates-the-most-code-it-will-to-those-who-can-make/articleshow/136769766.cms",
+      "dateLocation": "2026-12-16 | The Times of India"
+    },
+    {
+      "headline": "Engineering Placements Suffer Amid AI Shift",
+      "brief": "Engineering campuses across India are reporting a noticeable squeeze in entry-level placements as companies adapt to AI-driven productivity tools. Software developer and frontend engineering roles have faced sharp declines at premier technical institutions.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/indias-engineering-students-face-a-claude-created-problem-as-placements-suffer-11797314950347.html",
+      "dateLocation": "2026-12-16 | Mint"
+    },
+    {
+      "headline": "Varanasi to Host IPL 2027 Matches",
+      "brief": "Varanasi is set to feature on the Indian Premier League map, with its newly constructed international stadium in Ganjari scheduled to host two Lucknow Super Giants home matches during the 2027 season, expanding elite cricket infrastructure in Uttar Pradesh.",
       "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/football/roberto-de-zerbi-frustrated-by-sloppy-spurs-in-hull-defeat/article71815700.ece",
-      "dateLocation": "Recent | The Hindu"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/varanasi-to-host-two-lsg-home-matches-in-ipl-2027/articleshow/136774821.cms",
+      "dateLocation": "2026-12-16 | The Times of India"
+    },
+    {
+      "headline": "US Computer Exports Surge Before New Curbs",
+      "brief": "US export data reveals a sharp surge in computer equipment shipments—including servers housing advanced artificial intelligence chips—to Southeast Asia prior to the implementation of strict new trade restrictions aimed at preventing technology diversion.",
+      "category": "technology",
+      "sourceUrl": "https://www.livemint.com/news/us-news/us-computer-exports-to-southeast-asia-surged-before-latest-curbs-11797374975304.html",
+      "dateLocation": "2026-12-16 | Mint"
+    },
+    {
+      "headline": "India Considers Broadening Safe Harbour Tax Rules",
+      "brief": "The Indian government is evaluating expansions to its Safe Harbour tax regime to simplify compliance frameworks and provide greater certainty for cross-border transactions, aiming to strengthen its position as a global hub for technology and research firms.",
+      "category": "finance",
+      "sourceUrl": "https://www.livemint.com/news/safe-harbour-ease-compliance-tax-certainty-budget-11797326565351.html",
+      "dateLocation": "2026-12-16 | Mint"
+    },
+    {
+      "headline": "UK Supermarket Sainsbury Hit by Cyberattack",
+      "brief": "British supermarket chain Sainsbury's reported a cyberattack targeting its online ordering platform. While customer data may have been exposed, the company confirmed that payment card numbers remained unaccessed during the security incident.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/world/uks-sainsbury-s-becomes-latest-victim-of-cyberattack-says-customer-data-exposed-but-payment-card-numbers-unaccessed-11797384526917.html",
+      "dateLocation": "2026-12-16 | Mint"
     }
   ]
 }
