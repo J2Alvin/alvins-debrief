@@ -15,7 +15,7 @@ const fmt = (n: number, d = 2) =>
 
 export default function MarketTicker({ markets }: { markets?: MarketQuote[] }) {
   return (
-    <div className="bg-[#111111] text-[#F9F9F7] py-2 border-b border-[#111111] overflow-hidden">
+    <div className="sticky top-0 z-50 bg-[#111111] text-[#F9F9F7] py-2 border-b border-[#111111] overflow-hidden">
       <Marquee speed={40} gradient={false} className="font-mono text-xs uppercase tracking-widest">
         {markets && markets.length > 0 ? (
           markets.map((m) => {
