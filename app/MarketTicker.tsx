@@ -36,7 +36,7 @@ export default function MarketTicker({ markets }: { markets?: MarketQuote[] }) {
                 <span className="mr-2 normal-case" style={{ fontFamily: EMOJI_FONT }}>
                   {m.icon}
                 </span>
-                <span>{m.name}</span>
+                <span>{m.name.replace(/\s+/g, "")}</span>
                 <span className="ml-2">{m.prefix}{fmt(m.level)}</span>
                 <span className="ml-2 font-bold" style={{ color: up ? UP : DOWN }}>
                   {up ? "▲" : "▼"} {fmt(Math.abs(m.changePct))}%
