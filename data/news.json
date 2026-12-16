@@ -1,96 +1,152 @@
 {
-  "lastUpdated": "2026-12-16T01:52:52.188Z",
-  "ticker": [
-    "India and US finalise interim trade deal",
-    "Seven bodies recovered from Bengal coal mine",
-    "Zelenskyy ready to step down if war ends",
-    "EU and India sign landmark trade agreement",
-    "Grail Galleri wins first US multi-cancer test approval"
-  ],
+  "lastUpdated": "2026-12-16T09:31:26.943Z",
   "articles": [
     {
-      "headline": "India and US Finalise Interim Trade Agreement",
-      "brief": "India and the United States have finalised an interim trade agreement following negotiations at the G20 summit. President Trump highlighted that New Delhi agreed to reduce industrial tariffs and significantly increase American imports, while domestic critics have raised questions regarding the concessions made during the hard-bargained talks.",
-      "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
+      "headline": "Meta Launches Muse AI Agent in India",
+      "brief": "Meta has rolled out its Muse AI agent in India, shortly after restricting rival AI agents from operating on its WhatsApp platform. The move is expected to ramp up competition in the country's burgeoning artificial intelligence messaging landscape.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5",
       "dateLocation": "2026-12-16 | Reuters"
     },
     {
-      "headline": "G20 Leaders Chart Divergent Path From Trump",
-      "brief": "Leaders at the G20 summit have charted a course distinct from Donald Trump on several key international issues. The summit highlighted divergent global strategies concerning diplomatic relations, artificial intelligence frameworks, and economic cooperation, underscored by notable diplomatic engagements.",
+      "headline": "UIDAI Sets Deadline for Aadhaar Security Upgrades",
+      "brief": "The Unique Identification Authority of India has directed authentication agencies to upgrade cryptographic systems against future quantum computing threats by 2027, introducing new protocols across network channels.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/uidai-gives-aadhaar-authentication-service-agencies-january-15-deadline-to-upgrade-their-cryptographic-infrastructure-heres-what-it-means/articleshow/136781535.cms",
+      "dateLocation": "2026-12-16 | Times of India"
+    },
+    {
+      "headline": "India Coal Mine Blast Death Toll Rises to 18",
+      "brief": "The death toll from a coal mine blast in India has climbed to 18. Authorities report that the likelihood of finding any further survivors remains extremely low as rescue operations continue at the site.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhsNFNYdE1VVG8tdTZJTFBjM09DNXJXd1RLNWZlMW15LXlDMVQwTnRsS19WMm1Rdl9TT0JvSGpncGYtQlNCVWhKX3p2UDFGblpBdU5fVUJOUTJQaTdneEhPci1IdTZnR09IVjNxaFhRaEV4ZUJseXVzNVBsRkNSX3hSX3NuQk5pNlZIUGFEYmZtUDJiWEdZTU5Ha0p0aWtV?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
       "dateLocation": "2026-12-16 | Reuters"
     },
     {
-      "headline": "Grail Galleri Wins Historic US Cancer Approval",
-      "brief": "Grail's Galleri has officially become the first multi-cancer blood test to secure approval in the United States. This regulatory milestone marks a major breakthrough in early cancer detection and oncology diagnostics, paving the way for broader clinical applications across healthcare systems.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTJYcUU4bzFfWHF4RmxLRTdpMV9JTzdpTnBPam9wRlVISVRSZ2M4LWhjcGJzZjh6SmJwZTFKVU5HcW5MS3JYMFdfNVIzV21XdnpHUkNfd3BkWk9xZUNrZTBOelBpN2pyTlpKRkRxcTd0QXpmNDdVdk55TEN6b3FXdFJEdjBFUW9Zd3draGxxbnNGWWxiSkIwWFFfRnRRSG5YVktmTURzSnJHVnlqTzB4N3ZYcw?oc=5",
-      "dateLocation": "2026-12-16 | Reuters"
-    },
-    {
-      "headline": "Seven Bodies Recovered After Bengal Mine Blast",
-      "brief": "Rescue teams have recovered seven bodies from the explosion-hit Chinakuri No. 3 coal mine in West Bengal following a severe underground blast. Toxic gases, smoke, and structural damage continue to complicate rescue operations for dozens of workers still feared missing underground.",
-      "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
-      "dateLocation": "2026-12-16 | The Times of India"
-    },
-    {
-      "headline": "Zelenskyy Ready to Step Aside to End War",
-      "brief": "Ukrainian President Volodymyr Zelenskyy has stated he is prepared to step down from office or skip re-election if it serves to bring an end to the ongoing conflict with Russia. The remarks came as international pressure mounts for strategic peace talks and potential ceasefires.",
+      "headline": "New Zealand Advises Citizens on Emergency Supplies",
+      "brief": "Following the UK's lead, New Zealand has urged households to maintain three days' worth of food, cash, and essential supplies due to growing cyber security threats targeting banking and critical public communication networks.",
       "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/europe/if-the-price-is-me-ukraine-president-zelenskyy-says-hes-ready-to-step-down-if-it-ends-war-with-russia/articleshow/136774559.cms",
-      "dateLocation": "2026-12-16 | The Times of India"
+      "sourceUrl": "https://www.livemint.com/news/world/after-uk-new-zealand-asks-citizens-to-ensure-three-days-worth-of-food-cash-essential-supplies-heres-why-11797397222839.html",
+      "dateLocation": "2026-12-16 | Livemint"
     },
     {
-      "headline": "Nvidia Shares Slide 50 Percent From Peak",
-      "brief": "Shares of chipmaking giant Nvidia experienced a continued downturn, trading down roughly 50 percent from their record highs reached earlier in October. The correction reflects broader adjustments in technology valuations amidst evolving market conditions and regulatory scrutiny.",
+      "headline": "Gold Slips Amid Federal Reserve Rate Hike Bets",
+      "brief": "Gold prices dipped in international markets as investors scaled back expectations following strong indications of continued Federal Reserve rate hikes to combat persistent inflation pressures globally.",
       "category": "finance",
-      "sourceUrl": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+      "dateLocation": "2026-12-16 | Reuters"
+    },
+    {
+      "headline": "UK Inflation Sticks at 3.6% Ahead of Rate Hike",
+      "brief": "UK inflation remained steady at 3.6%, reinforcing expectations that the Bank of England will proceed with another interest rate hike to cool down consumer prices in the upcoming monetary policy meeting.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5",
+      "dateLocation": "2026-12-16 | Reuters"
+    },
+    {
+      "headline": "Infosys Tightens Return-to-Office Minimum Hours",
+      "brief": "Indian IT major Infosys has issued an internal memo tightening its return-to-office mandate, substantially raising the minimum required working hours from company facilities for its employees.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "dateLocation": "2026-12-16 | Reuters"
+    },
+    {
+      "headline": "India to Allow Private Stock Lending for Short Selling",
+      "brief": "In an exclusive development, India is reportedly set to allow private stock lending deals to facilitate and aid short selling operations in the domestic capital markets, according to sources.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3YtZW9hSUVGckh4VlVLSG1nTjNjaEttMDJTV0Zya281MFBBSDlBVmR4QWRQZ0d1eXlnMmJQSVhKdDJzZ3BiR0hlQV9kNHpjQXJnZkNxS0VRcnBpMmExeHJzellMN1VEdjBFMHRwWUFpSVBrN213UEtlOHJ0WC1tYzlacC1JUlAtcTc0dG52Smgxd3dnOVVCWXVDbjZzOFBKdnBObG1Vc1JmYWQ5Q1VGRVhUeE5JVzlXcHhBRnUzaw?oc=5",
+      "dateLocation": "2026-12-16 | Reuters"
+    },
+    {
+      "headline": "Matheesha Pathirana Fetches Record INR 28 Crore Bid",
+      "brief": "In a historic milestone for the Indian Premier League, Matheesha Pathirana secured the highest bid in league history, being acquired by the Mumbai Indians for an astounding ₹28 crore during the mini-auction.",
+      "category": "sports",
+      "sourceUrl": "https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece",
       "dateLocation": "2026-12-16 | The Hindu"
     },
     {
-      "headline": "Microsoft GitHub COO Emphasizes AI Verification",
-      "brief": "Microsoft GitHub COO Kyle Daigle noted that the future of software engineering will depend less on raw code generation and more on rigorous verification, system security, and reliable production management as AI agent tools transform developer workflows.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-github-coo-kyle-daigle-has-a-message-for-engineers-on-coding-future-will-not-belong-to-whoever-generates-the-most-code-it-will-to-those-who-can-make/articleshow/136769766.cms",
-      "dateLocation": "2026-12-16 | The Times of India"
-    },
-    {
-      "headline": "Engineering Placements Suffer Amid AI Shift",
-      "brief": "Engineering campuses across India are reporting a noticeable squeeze in entry-level placements as companies adapt to AI-driven productivity tools. Software developer and frontend engineering roles have faced sharp declines at premier technical institutions.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/indias-engineering-students-face-a-claude-created-problem-as-placements-suffer-11797314950347.html",
-      "dateLocation": "2026-12-16 | Mint"
-    },
-    {
-      "headline": "Varanasi to Host IPL 2027 Matches",
-      "brief": "Varanasi is set to feature on the Indian Premier League map, with its newly constructed international stadium in Ganjari scheduled to host two Lucknow Super Giants home matches during the 2027 season, expanding elite cricket infrastructure in Uttar Pradesh.",
+      "headline": "Ben Stokes Acquired by Kolkata Knight Riders",
+      "brief": "Former England captain and all-rounder Ben Stokes has been picked up by the Kolkata Knight Riders during the IPL 2027 mini-auction to reinforce their squad's lineup for the upcoming season.",
       "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/varanasi-to-host-two-lsg-home-matches-in-ipl-2027/articleshow/136774821.cms",
-      "dateLocation": "2026-12-16 | The Times of India"
+      "sourceUrl": "https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece",
+      "dateLocation": "2026-12-16 | The Hindu"
     },
     {
-      "headline": "US Computer Exports Surge Before New Curbs",
-      "brief": "US export data reveals a sharp surge in computer equipment shipments—including servers housing advanced artificial intelligence chips—to Southeast Asia prior to the implementation of strict new trade restrictions aimed at preventing technology diversion.",
-      "category": "technology",
-      "sourceUrl": "https://www.livemint.com/news/us-news/us-computer-exports-to-southeast-asia-surged-before-latest-curbs-11797374975304.html",
-      "dateLocation": "2026-12-16 | Mint"
+      "headline": "Punjab Assembly Passes Resolution on Gujarat Gurdwara Demolition",
+      "brief": "The AAP government moved a resolution in the Punjab Assembly during a special session to strongly condemn the demolition of a historic Sikh shrine in the BJP-ruled state of Gujarat.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/gujarat-gurdwara-row-aap-govt-moves-resolution-in-punjab-assembly-against-demolition-of-sikh-shrine/article71821897.ece",
+      "dateLocation": "2026-12-16 | The Hindu"
     },
     {
-      "headline": "India Considers Broadening Safe Harbour Tax Rules",
-      "brief": "The Indian government is evaluating expansions to its Safe Harbour tax regime to simplify compliance frameworks and provide greater certainty for cross-border transactions, aiming to strengthen its position as a global hub for technology and research firms.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/safe-harbour-ease-compliance-tax-certainty-budget-11797326565351.html",
-      "dateLocation": "2026-12-16 | Mint"
+      "headline": "Supreme Court Rules on Hotel Music Copyright Licences",
+      "brief": "The Supreme Court has mandated that hotels must acquire separate copyright licences and pay royalties for music played through cable televisions inside guest rooms, upholding earlier high court rulings.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/india/supreme-court-ruling-hotels-must-obtain-separate-music-copyright-licence-for-cable-tv-in-rooms-pay-royalties-11797406130828.html",
+      "dateLocation": "2026-12-16 | Livemint"
     },
     {
-      "headline": "UK Supermarket Sainsbury Hit by Cyberattack",
-      "brief": "British supermarket chain Sainsbury's reported a cyberattack targeting its online ordering platform. While customer data may have been exposed, the company confirmed that payment card numbers remained unaccessed during the security incident.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/world/uks-sainsbury-s-becomes-latest-victim-of-cyberattack-says-customer-data-exposed-but-payment-card-numbers-unaccessed-11797384526917.html",
-      "dateLocation": "2026-12-16 | Mint"
+      "headline": "Delhi AQI Reaches Hazardous Levels at 358",
+      "brief": "Delhi's air quality deteriorated sharply, recording an AQI of 358 and placing the city in the hazardous category, with pollution levels equivalent to smoking nearly 9.3 cigarettes a day.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/india/delhi-aqi-turns-hazardous-at-358-air-equals-9-3-cigarettes-a-day-as-ghazipur-tops-indias-pollution-chart-11797385923752.html",
+      "dateLocation": "2026-12-16 | Livemint"
+    }
+  ],
+  "markets": [
+    {
+      "name": "NIFTY 50",
+      "level": 25690.4,
+      "change": -210.1999999999971,
+      "changePct": -0.8115642108676907
+    },
+    {
+      "name": "SENSEX",
+      "level": 83567.38,
+      "change": -892.5299999999988,
+      "changePct": -1.0567498828734234
+    },
+    {
+      "name": "DOW JONES",
+      "level": 47713.51,
+      "change": -786.0400000000009,
+      "changePct": -1.6207160684996065
+    },
+    {
+      "name": "S&P 500",
+      "level": 6893.46,
+      "change": -91.11999999999989,
+      "changePct": -1.3045881069441525
+    },
+    {
+      "name": "NASDAQ",
+      "level": 23106.428,
+      "change": -202.32200000000012,
+      "changePct": -0.8680087949804263
+    },
+    {
+      "name": "NIKKEI 225",
+      "level": 58033.11,
+      "change": -165.09999999999854,
+      "changePct": -0.28368570098633367
+    },
+    {
+      "name": "FTSE 100",
+      "level": 10549.35,
+      "change": -55.51000000000022,
+      "changePct": -0.5234392533234783
+    },
+    {
+      "name": "DAX",
+      "level": 25016.28,
+      "change": -125.4900000000016,
+      "changePct": -0.4991295362259761
+    },
+    {
+      "name": "HANG SENG",
+      "level": 21956.81,
+      "change": -169.54999999999927,
+      "changePct": -0.7662805811710525
     }
   ]
 }
