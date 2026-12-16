@@ -11,6 +11,8 @@ export interface MarketQuote {
 
 const UP = "#2E9E5B"; // only non-palette color: a muted green for gains
 const DOWN = "#CC0000";
+// Color-emoji font first so flags render as flags on Windows (which otherwise shows "IN", "US" as letters).
+const EMOJI_FONT = '"Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif';
 
 const fmt = (n: number, d = 2) =>
   n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -25,7 +27,11 @@ export default function MarketTicker({ markets }: { markets?: MarketQuote[] }) {
             return (
               <span key={m.name} className="flex items-center">
                 <span className="mx-4 text-[#CC0000]">✦</span>
-                {m.icon && <span className="mr-2 normal-case">{m.icon}</span>}
+                {m.icon && (
+                  <span className="mr-2 normal-case" style={{ fontFamily: EMOJI_FONT }}>
+                    {m.icon}
+                  </span>
+                )}
                 <span>{m.name}</span>
                 <span className="ml-2">{m.prefix}{fmt(m.level)}</span>
                 <span className="ml-2 font-bold" style={{ color: up ? UP : DOWN }}>
