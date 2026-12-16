@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import Marquee from "react-fast-marquee";
+import MarketTicker, { MarketQuote } from "./MarketTicker";
 
 interface Article {
   headline: string;
@@ -12,7 +12,7 @@ interface Article {
 
 interface NewsData {
   lastUpdated: string;
-  ticker: string[];
+  markets?: MarketQuote[];
   articles: Article[];
 }
 
@@ -33,7 +33,6 @@ function getNews(): NewsData {
   if (!fs.existsSync(filePath)) {
     return {
       lastUpdated: new Date().toISOString(),
-      ticker: ["ALVIN'S DEBRIEF IS INITIALIZING... RUN API TRIGGER TO POPULATE."],
       articles: [],
     };
   }
@@ -64,21 +63,8 @@ export default function Home() {
 
   return (
     <div className="min-h-screen font-body bg-[#F9F9F7] text-[#111111] flex flex-col selection:bg-[#CC0000] selection:text-white">
-      {/* 3. Scrolling Wire-Ticker Header */}
-      <div className="bg-[#111111] text-[#F9F9F7] py-2 border-b border-[#111111] overflow-hidden">
-        <Marquee speed={40} gradient={false} className="font-mono text-xs uppercase tracking-widest">
-          {news.ticker && news.ticker.length > 0 ? (
-            news.ticker.map((item, idx) => (
-              <span key={idx} className="flex items-center">
-                <span className="mx-4 text-[#CC0000]">✦</span>
-                <span>{item}</span>
-              </span>
-            ))
-          ) : (
-            <span className="mx-4">DAILY DEBRIEF ✦ ALL THE NEWS THAT'S FIT TO PRINT</span>
-          )}
-        </Marquee>
-      </div>
+      {/* 3. Scrolling market ticker (levels come from the cron, not Gemini) */}
+      <MarketTicker markets={news.markets} />
 
       {/* Header Container */}
       <header className="border-b-4 border-[#111111] px-4 py-8 max-w-screen-xl mx-auto w-full relative">

@@ -3,6 +3,7 @@ import Parser from "rss-parser";
 import fs from "fs";
 import path from "path";
 import { FEEDS } from "../config/feeds";
+import { fetchMarkets } from "./markets";
 
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY!);
 
@@ -51,12 +52,10 @@ async function runCron() {
        - "category": Choose strictly ONE from the allowed categories list.
        - "sourceUrl": Exact original article link.
        - "dateLocation": Format strictly as "Date | Location/Source".
-    5. Provide a "ticker" array of 5 ultra-short global breaking headlines.
 
     Return ONLY raw JSON with no markdown formatting:
     {
       "lastUpdated": "${new Date().toISOString()}",
-      "ticker": ["Headline 1", "Headline 2", "Headline 3", "Headline 4", "Headline 5"],
       "articles": [{ "headline": "...", "brief": "...", "category": "...", "sourceUrl": "...", "dateLocation": "..." }]
     }`;
 
@@ -68,6 +67,17 @@ async function runCron() {
     const filePath = path.join(process.cwd(), "data", "news.json");
     const dir = path.dirname(filePath);
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+
+    // Market levels come from code, never from Gemini. If every fetch fails, keep the last good set.
+    console.log("Fetching market indices...");
+    let markets = await fetchMarkets();
+    if (markets.length === 0 && fs.existsSync(filePath)) {
+      try {
+        markets = JSON.parse(fs.readFileSync(filePath, "utf-8")).markets ?? [];
+      } catch {}
+    }
+    parsedData.markets = markets;
+    delete parsedData.ticker;
 
     fs.writeFileSync(filePath, JSON.stringify(parsedData, null, 2), "utf-8");
     console.log(`Cron successfully updated ${parsedData.articles.length} articles.`);

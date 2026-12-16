@@ -1,0 +1,40 @@
+import Marquee from "react-fast-marquee";
+
+export interface MarketQuote {
+  name: string;
+  level: number;
+  change: number;
+  changePct: number;
+}
+
+const UP = "#2E9E5B"; // only non-palette color: a muted green for gains
+const DOWN = "#CC0000";
+
+const fmt = (n: number, d = 2) =>
+  n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+export default function MarketTicker({ markets }: { markets?: MarketQuote[] }) {
+  return (
+    <div className="bg-[#111111] text-[#F9F9F7] py-2 border-b border-[#111111] overflow-hidden">
+      <Marquee speed={40} gradient={false} className="font-mono text-xs uppercase tracking-widest">
+        {markets && markets.length > 0 ? (
+          markets.map((m) => {
+            const up = m.change >= 0;
+            return (
+              <span key={m.name} className="flex items-center">
+                <span className="mx-4 text-[#CC0000]">✦</span>
+                <span>{m.name}</span>
+                <span className="ml-2">{fmt(m.level)}</span>
+                <span className="ml-2 font-bold" style={{ color: up ? UP : DOWN }}>
+                  {up ? "▲" : "▼"} {fmt(Math.abs(m.changePct))}%
+                </span>
+              </span>
+            );
+          })
+        ) : (
+          <span className="mx-4">MARKET DATA UNAVAILABLE ✦ CHECK BACK AFTER THE NEXT REFRESH</span>
+        )}
+      </Marquee>
+    </div>
+  );
+}
