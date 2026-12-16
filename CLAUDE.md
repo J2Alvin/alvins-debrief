@@ -15,14 +15,14 @@ AI-curated daily news site. A cron job pulls RSS feeds, Gemini filters them to 1
 - `app/page.tsx`: server component, reads `data/news.json` via `fs` at render time
 - `app/layout.tsx`, `app/globals.css`: shell and global styles; `layout.tsx` also loads Google Analytics (GA4 ID `G-D6MHKET13E`) via `next/script`
 - `app/icon.svg`: site favicon (Next.js auto-detects it; replace the file to change it)
-- `config/feeds.ts`: RSS feed URLs (`FEEDS` array); `config/markets.ts`: ticker indices
+- `config/feeds.ts`: RSS feed URLs (`FEEDS` array); `config/markets.ts`: ticker instruments (symbol, icon, prefix)
 - `app/MarketTicker.tsx`: scrolling market ticker (server component)
 - `scripts/run-cron.ts`: fetch feeds + market quotes, prompt Gemini, write `data/news.json`
 - `.github/workflows/cron.yml`: runs the cron every 6 hours and auto-commits `data/news.json`
 
 ## Data contract (`data/news.json`)
-- Top level: `lastUpdated`, `markets` (index quotes: `name`, `level`, `change`, `changePct`), `articles` (15–20)
-- `markets` is fetched in code by `scripts/markets.ts` (Yahoo Finance, no key), never by Gemini; indices listed in `config/markets.ts`. If every fetch fails, the previous `markets` is kept.
+- Top level: `lastUpdated`, `markets` (quotes: `name`, `icon`, optional `prefix`, `level`, `change`, `changePct`), `articles` (15–20)
+- `markets` is fetched in code by `scripts/markets.ts` (Yahoo Finance, no key), never by Gemini; instruments listed in `config/markets.ts`. If every fetch fails, the previous `markets` is kept.
 - Article: `headline`, `brief`, `category`, `sourceUrl`, `dateLocation` (no image field; covers are resolved in the page)
 - Categories: technology, finance, politics, business, sports, health, world, general (max 2 stories per category)
 - If you change this shape, update both `scripts/run-cron.ts` (prompt and output) and `app/page.tsx` (rendering)

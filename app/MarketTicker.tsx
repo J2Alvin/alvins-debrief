@@ -2,6 +2,8 @@ import Marquee from "react-fast-marquee";
 
 export interface MarketQuote {
   name: string;
+  icon?: string;
+  prefix?: string;
   level: number;
   change: number;
   changePct: number;
@@ -23,8 +25,9 @@ export default function MarketTicker({ markets }: { markets?: MarketQuote[] }) {
             return (
               <span key={m.name} className="flex items-center">
                 <span className="mx-4 text-[#CC0000]">✦</span>
+                {m.icon && <span className="mr-2 normal-case">{m.icon}</span>}
                 <span>{m.name}</span>
-                <span className="ml-2">{fmt(m.level)}</span>
+                <span className="ml-2">{m.prefix}{fmt(m.level)}</span>
                 <span className="ml-2 font-bold" style={{ color: up ? UP : DOWN }}>
                   {up ? "▲" : "▼"} {fmt(Math.abs(m.changePct))}%
                 </span>
