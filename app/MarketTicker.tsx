@@ -1,9 +1,8 @@
 import Marquee from "react-fast-marquee";
+import { MARKETS } from "../config/markets";
 
 export interface MarketQuote {
   name: string;
-  icon?: string;
-  prefix?: string;
   level: number;
   change: number;
   changePct: number;
@@ -18,20 +17,25 @@ const fmt = (n: number, d = 2) =>
   n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 
 export default function MarketTicker({ markets }: { markets?: MarketQuote[] }) {
+  // Icons and prefixes live in config/markets.ts. Show only configured instruments, in config order.
+  const byName = new Map((markets ?? []).map((m) => [m.name, m]));
+  const items = MARKETS.flatMap((cfg) => {
+    const quote = byName.get(cfg.name);
+    return quote ? [{ ...quote, icon: cfg.icon, prefix: cfg.prefix }] : [];
+  });
+
   return (
     <div className="sticky top-0 z-50 bg-[#111111] text-[#F9F9F7] py-2 border-b border-[#111111] overflow-hidden">
       <Marquee speed={40} gradient={false} className="font-mono text-xs uppercase tracking-widest">
-        {markets && markets.length > 0 ? (
-          markets.map((m) => {
+        {items.length > 0 ? (
+          items.map((m) => {
             const up = m.change >= 0;
             return (
               <span key={m.name} className="flex items-center">
                 <span className="mx-4 text-[#CC0000]">✦</span>
-                {m.icon && (
-                  <span className="mr-2 normal-case" style={{ fontFamily: EMOJI_FONT }}>
-                    {m.icon}
-                  </span>
-                )}
+                <span className="mr-2 normal-case" style={{ fontFamily: EMOJI_FONT }}>
+                  {m.icon}
+                </span>
                 <span>{m.name}</span>
                 <span className="ml-2">{m.prefix}{fmt(m.level)}</span>
                 <span className="ml-2 font-bold" style={{ color: up ? UP : DOWN }}>

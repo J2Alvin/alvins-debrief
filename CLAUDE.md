@@ -21,8 +21,8 @@ AI-curated daily news site. A cron job pulls RSS feeds, Gemini filters them to 1
 - `.github/workflows/cron.yml`: runs the cron every 6 hours and auto-commits `data/news.json`
 
 ## Data contract (`data/news.json`)
-- Top level: `lastUpdated`, `markets` (quotes: `name`, `icon`, optional `prefix`, `level`, `change`, `changePct`), `articles` (15–20)
-- `markets` is fetched in code by `scripts/markets.ts` (Yahoo Finance, no key), never by Gemini; instruments listed in `config/markets.ts`. If every fetch fails, the previous `markets` is kept.
+- Top level: `lastUpdated`, `markets` (quotes: `name`, `level`, `change`, `changePct`), `articles` (15–20)
+- `markets` is fetched in code by `scripts/markets.ts` (Yahoo Finance, no key), never by Gemini; instruments listed in `config/markets.ts`. Icons/prefixes are presentation, read from that config by `app/MarketTicker.tsx` at render time (matched by `name`; only configured instruments are shown). If every fetch fails, the previous `markets` is kept.
 - Article: `headline`, `brief`, `category`, `sourceUrl`, `dateLocation` (no image field; covers are resolved in the page)
 - Categories: technology, finance, politics, business, sports, health, world, general (max 2 stories per category)
 - If you change this shape, update both `scripts/run-cron.ts` (prompt and output) and `app/page.tsx` (rendering)
