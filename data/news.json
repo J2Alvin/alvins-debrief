@@ -1,123 +1,102 @@
 {
-  "lastUpdated": "2026-12-17T04:34:55.061Z",
+  "lastUpdated": "2026-12-17T12:19:53.690Z",
   "articles": [
     {
+      "headline": "India Coal Mine Rescue Efforts Continue as Death Toll Rises",
+      "brief": "Rescue operations are intensifying at a collapsed coal mine in India as the death toll reaches 33. Teams are navigating treacherous paths and debris to reach multiple missing workers trapped underground.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
+      "dateLocation": "2026-12-17 | Reuters"
+    },
+    {
       "headline": "EU and India Sign Landmark Free Trade Agreement",
-      "brief": "The European Union and India have officially signed a sweeping free trade agreement. The pact aims to provide zero-duty access to roughly $33 billion in exports, heavily benefiting labor-intensive sectors such as textiles, footwear, leather, and seafood.",
+      "brief": "The European Union and India have officially signed a sweeping free trade agreement. The major economic pact is expected to open significant services markets, establish temporary work routes for professionals, and boost bilateral commerce.",
       "category": "business",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5",
       "dateLocation": "2026-12-17 | Reuters"
     },
     {
-      "headline": "Oil Prices Rise Following Middle East Tanker Attacks",
-      "brief": "Global oil prices extended recent gains after reported Middle East tanker attacks stoked renewed supply concerns. The geopolitical tension persists even as crude trades near four-month lows, threatening potential volatility in global energy markets.",
-      "category": "business",
+      "headline": "Music Labels Challenge OpenAI Court Win in India",
+      "brief": "Major music labels are seeking to overturn OpenAI's recent landmark legal victory in an Indian court. The ongoing dispute centers on copyright issues, AI training data, and intellectual property rights within the rapidly growing South Asian tech market.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
+      "dateLocation": "2026-12-17 | Reuters"
+    },
+    {
+      "headline": "Middle East Tanker Attacks Drive Oil Prices Up",
+      "brief": "Crude oil prices have extended recent gains following reports of tanker attacks in the Middle East. The escalating geopolitical tensions have stoked widespread supply concerns across global energy markets.",
+      "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
       "dateLocation": "2026-12-17 | Reuters"
     },
     {
-      "headline": "Death Toll Rises in India Coal Mine Blast",
-      "brief": "Rescue operations continue at a West Bengal coal mine following a devastating blast, with the death toll rising to 18 as dozens of workers remain trapped underground. Authorities have arrested a mine manager and announced ex-gratia compensation.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-      "dateLocation": "2026-12-17 | Reuters"
-    },
-    {
-      "headline": "Meta Launches Muse AI Agent in India",
-      "brief": "Meta has introduced its Muse artificial intelligence agent in India, rolling out the new tool shortly after restricting rival applications from operating on its WhatsApp platform, signaling an aggressive push in the regional AI market.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5",
-      "dateLocation": "2026-12-17 | Reuters"
-    },
-    {
-      "headline": "New Tuberculosis-Targeting Antibiotic Found in Soil",
-      "brief": "Researchers discovering a novel antibiotic compound in Canadian soil have found it effectively targets bacteria responsible for tuberculosis. The discovery offers promising potential for advanced treatments against drug-resistant strains of the disease.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaEpfMUg4ZWlIRHZmRGx0UGU2RlpyR0hraXVCRTE0VVhrSF9UOEpTcWJVcFptNUVhR2QxTXZUT05yT1M2M1RPNFhVblV5TzZtelNXazhsSWNvVFJiaVV3TTd6M3g4bFdPRGlqUFNWX2w1Z1pRMDRvbHpFbEdJUXZYTm55NGhmcmo2Z0hiTVkyR1pvSXkteUVVUXY5c043MXI1V3paeW5KUjhYMVJ2NmphcTEtSW0zRGR4QzNHejRrN3g3Sy0tOVByVEVybDdsb0R6cW00VVM5ZnNidUVfMHB1V1V3?oc=5",
-      "dateLocation": "2026-12-17 | Reuters"
-    },
-    {
-      "headline": "Norway Parliament Ousts Nobel Peace Prize Head",
-      "brief": "In a formal parliamentary decision, Norwegian lawmakers have ousted the head of the Nobel Peace Prize body, marking an unprecedented administrative shakeup at the prestigious institution responsible for selecting global peace laureates.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVptdkE4T0dmd044aE9vRTNSemprRVk3MlpxWk10bzMtYW05MjlTM0IzMzRPem56aHpZVjVPWDBtbWY0bm1oOFlRU2lIdzh3MzdNNjNCTkNKUGI4VzhMbGRubldWXzhUT0h1MW5HSjhRdGpqUW9xUEhEb3dvdzBzZTZ3aW9HRWQ4R01HZ1ZfWWpkOGZ4R0NBc053Y2xVU2xsUExGU0RoWFY5c0lmcVFJ?oc=5",
-      "dateLocation": "2026-12-17 | Reuters"
-    },
-    {
-      "headline": "UN Security Council Deadlocked Over UN Chief",
-      "brief": "The United Nations Security Council has failed to resolve its ongoing deadlock regarding the selection of the UN chief, highlighting deepening divisions among major global powers over international diplomatic leadership.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW0wTXRBZzNmNVJWMGZtbXBpb1pGYnJWamR2WHUzZVVRMGNpczZ0RU5aVUhFNzhSOXJjWVBPSER4cTY1MzRVTGMxdHB5QVVoRy1pSjNSUVVfc2VYMnJPb1g2d2FYRjd0YUNIcGRqbHpCeWhDV2V6M2t6RTIwRmdwb0F3NE5tOTRGbGtJVnM5T1N1TGdiSHRhYUJQRm5FSTRrTXpFVzFSN2VHYi1DRHRFSEFsUDJoVDFr?oc=5",
-      "dateLocation": "2026-12-17 | Reuters"
-    },
-    {
-      "headline": "Google to Let Schools Disable AI After FTC Settlement",
-      "brief": "Following a $1 billion settlement with the Federal Trade Commission, Google announced it will provide educational institutions with the option to completely turn off artificial intelligence features built into its search engine and core products.",
-      "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/technology/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1-billion-settlement/article71825559.ece",
+      "headline": "Rahul Gandhi Defends Congress Strategy Amid Delimitation Debate",
+      "brief": "Senior Congress leader Rahul Gandhi defended his party's ideological resistance to the recent delimitation bill during a rally in Uttar Pradesh. He emphasized fearless political opposition despite being isolated on the vote.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/rahul-gandhi-congress-saharanpur-rally-december-17-2026/article71826934.ece",
       "dateLocation": "2026-12-17 | The Hindu"
     },
     {
-      "headline": "India Plans Largest National Drug Use Survey",
-      "brief": "The Union government is preparing to roll out India's largest comprehensive drug use survey by January 2027. The initiative aims to scale up specialized addiction treatment facilities nationwide over the next three years.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
-      "dateLocation": "2026-12-17 | The Hindu"
+      "headline": "Prime Minister Modi Holds Bilateral Talks With Zelenskyy",
+      "brief": "Prime Minister Narendra Modi held formal discussions with Ukrainian President Volodymyr Zelenskyy in Brussels. The diplomatic meeting marked the conclusion of Modi's official visit to Belgium.",
+      "category": "world",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/pm-modi-holds-talks-with-zelenskyy-in-brussels-on-final-day-of-belgium-visit/articleshow/136820216.cms",
+      "dateLocation": "2026-12-17 | Times of India"
     },
     {
-      "headline": "Trump Family Crypto Portfolio Erodes Significantly",
-      "brief": "Holdings linked to the Trump family's digital asset empire have reportedly lost nearly 88% of their paper value throughout the year, dropping substantially from previous multi-billion-dollar peaks amid shifting market conditions.",
+      "headline": "Microsoft 365 Services Impacted by Global Login Outage",
+      "brief": "Microsoft confirmed that numerous users are experiencing multiple login errors and HTTP 503 issues across its 365 suite. Administrative teams are actively investigating the ongoing access disruptions.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-365-outage-company-confirms-some-users-facing-multiple-login-attempts-and-http-503-errors/articleshow/136816881.cms",
+      "dateLocation": "2026-12-17 | Times of India"
+    },
+    {
+      "headline": "Supreme Court Stays Karnataka High Court Order on Vijay Mallya Shares",
+      "brief": "The Supreme Court has stayed a Karnataka High Court observation regarding Vijay Mallya's loan recovery proceedings. The ruling came as banks pursue thousands of crores in outstanding claims from the tycoon.",
       "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/us-news/trump-familys-crypto-fortune-is-eroding-what-went-wrong-with-their-digital-asset-empire-explained-11797474529047.html",
+      "sourceUrl": "https://www.livemint.com/news/india/vijay-mallyas-2-700-crore-shares-sc-stays-diageo-sbi-dispute-order-questions-banks-8-751-crore-claim-11797502959440.html",
       "dateLocation": "2026-12-17 | LiveMint"
     },
     {
-      "headline": "Trump Signals Potential Easing of US Chip Curbs",
-      "brief": "US President Trump has hinted at a possible relaxation of strict semiconductor export controls against China, noting that Chinese leadership appeared receptive to collaborative artificial intelligence safety safeguards.",
+      "headline": "Supreme Court Directs Guarantors to Cover Defaulted Loans",
+      "brief": "In a stern warning to loan guarantors, an Indian court ordered two individuals to pay outstanding loan amounts plus steep interest after their friend defaulted on a personal financial agreement.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/wealth/legal/will/friend-defaulted-on-rs-50000-personal-loan-court-orders-two-guarantors-to-pay-rs-13670-with-15-interest/articleshow/136811568.cms",
+      "dateLocation": "2026-12-17 | Economic Times"
+    },
+    {
+      "headline": "Rajasthan Assembly Debuts Heated Debates Over Uniform Civil Code",
+      "brief": "The Rajasthan Assembly witnessed intense political clashes during the Uniform Civil Code bill debate. Lawmakers debated provisions concerning legal rights, family property inheritance rules, and live-in relationships.",
       "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/world/trump-signals-possible-easing-of-us-chip-curbs-on-china-says-xi-open-to-ai-safeguards-key-things-to-know-11797474345392.html",
-      "dateLocation": "2026-12-17 | LiveMint"
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/jaipur/rajasthan-mla-ravindra-singh-bhati-demands-law-to-disinherit-daughters-who-marry-without-parental-consent-during-ucc-bill-debate-as-cm-bhajan-lal-sharma-defends-the-bill-and-targets-congress/articleshow/136746028.cms",
+      "dateLocation": "2026-12-17 | Times of India"
     },
     {
-      "headline": "US Nuclear Missile Program Delayed By Five Years",
-      "brief": "The Pentagon's next-generation Sentinel intercontinental ballistic missile program has suffered a major setback, with the Air Force announcing a five-year delay that pushes the rollout timeline into the early-to-mid 2030s.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/us-news/us-sentinel-nuclear-missile-program-delayed-by-five-years-11797454642532.html",
-      "dateLocation": "2026-12-17 | LiveMint"
-    },
-    {
-      "headline": "RBI Bond Route Set to Alter Bank Borrowing Costs",
-      "brief": "The Reserve Bank of India's new bond issuance framework is expected to decrease commercial banks' heavy reliance on certificates of deposit while potentially driving up borrowing costs for non-banking financial companies.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/rbis-new-bond-route-may-reduce-banks-reliance-on-cds-raise-nbfc-borrowing-costs-11797408384980.html",
-      "dateLocation": "2026-12-17 | LiveMint"
-    },
-    {
-      "headline": "Chennaiyin Extends Winning Streak in ISL Match",
-      "brief": "Chennaiyin FC delivered a commanding performance to defeat Inter Kashi, further extending their impressive winning streak and solidifying their strong momentum in the current Indian Super League football season.",
+      "headline": "Dinesh Karthik Reveals RCB Auction Strategy for IPL 2027",
+      "brief": "Former cricketer Dinesh Karthik disclosed that Royal Challengers Bengaluru aggressively pursued marquee players like Ben Stokes at the IPL auction while retaining robust backup options to secure their squad targets.",
       "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/football/chennaiyin-breezes-past-inter-kashi-extends-hot-streak/article71823445.ece",
-      "dateLocation": "2026-12-17 | The Hindu"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-2027-auction-rcb-went-all-out-for-ben-stokes-but-had-backup-plans-reveals-dinesh-karthik/articleshow/136817348.cms",
+      "dateLocation": "2026-12-17 | Times of India"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25533,
-      "change": -133.70000000000073,
-      "changePct": -0.5209084144046594
+      "level": 25660.25,
+      "change": -271.25,
+      "changePct": -1.0460251046025104
     },
     {
       "name": "SENSEX",
-      "level": 83110.18,
-      "change": -427.14000000001397,
-      "changePct": -0.5113163793140765
+      "level": 83586.55,
+      "change": -1015.9499999999971,
+      "changePct": -1.2008510386808866
     },
     {
       "name": "USD/INR",
-      "level": 92.3675,
-      "change": 0.2875000000000085,
-      "changePct": 0.3122284969591752
+      "level": 92.09,
+      "change": 0.010000000000005116,
+      "changePct": 0.01086012163336785
     },
     {
       "name": "GOLD",
@@ -127,27 +106,27 @@
     },
     {
       "name": "SILVER",
-      "level": 43.095,
-      "change": 1.3269999999999982,
-      "changePct": 3.177073357594326
+      "level": 43.465,
+      "change": 1.6970000000000027,
+      "changePct": 4.062918981038122
     },
     {
       "name": "BRENT",
-      "level": 86.39,
-      "change": 1.7900000000000063,
-      "changePct": 2.1158392434988254
+      "level": 86.56,
+      "change": 1.960000000000008,
+      "changePct": 2.316784869976369
     },
     {
       "name": "FTSE 100",
-      "level": 10496.61,
-      "change": -261.09000000000015,
-      "changePct": -2.427005772609388
+      "level": 10561.68,
+      "change": 65.06999999999971,
+      "changePct": 0.6199144295158123
     },
     {
       "name": "NIKKEI 225",
-      "level": 59593.69,
-      "change": 1560.5800000000017,
-      "changePct": 2.6891200557750596
+      "level": 59765.96,
+      "change": 1732.8499999999985,
+      "changePct": 2.985967838015227
     },
     {
       "name": "S&P 500",
@@ -163,15 +142,15 @@
     },
     {
       "name": "BTC",
-      "level": 45023.8,
-      "change": 1042.060000000005,
-      "changePct": 2.3693014419165883
+      "level": 45691.77,
+      "change": 1710.0299999999988,
+      "changePct": 3.8880453570049727
     },
     {
       "name": "ETH",
-      "level": 1396.69,
-      "change": 38.00120000000015,
-      "changePct": 2.796902425338323
+      "level": 1439.04,
+      "change": 80.35120000000006,
+      "changePct": 5.9138781448702655
     }
   ]
 }
