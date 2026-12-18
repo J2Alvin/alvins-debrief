@@ -1,111 +1,161 @@
 {
-  "lastUpdated": "2026-12-18T03:51:52.654Z",
+  "lastUpdated": "2026-12-18T11:57:13.692Z",
   "articles": [
     {
-      "headline": "Adani Talks with IndiGo Co-Founder",
-      "brief": "India's Adani is reportedly in discussions with IndiGo co-founder Gangwal regarding a potential new airline venture, marking a major strategic development in the Indian aviation sector.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6?oc=5",
-      "dateLocation": "Dec 18, 2026 | Reuters"
-    },
-    {
-      "headline": "Meta Plans Enterprise Muse AI",
-      "brief": "Meta is reportedly planning to launch an enterprise version of its Muse AI assistant in the first half of 2027, targeting broader corporate integration.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5",
-      "dateLocation": "Dec 18, 2026 | Reuters"
-    },
-    {
-      "headline": "EU and India Sign Free Trade Agreement",
-      "brief": "The European Union and India have officially signed a comprehensive free trade agreement, significantly strengthening bilateral economic and commercial ties between the regions.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5",
-      "dateLocation": "Dec 18, 2026 | Reuters"
-    },
-    {
-      "headline": "Congress Overrides Trump Veto on Epstein Bill",
-      "brief": "In a rare bipartisan rebuke, the US House and Senate overwhelmingly voted to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/us-news/trump-faces-major-rebuff-as-congress-overrides-veto-on-epstein-transparency-act-ii-what-happens-next-explained-11797556644473.html",
-      "dateLocation": "Dec 18, 2026 | Livemint"
-    },
-    {
-      "headline": "Romania Foils Russian Sabotage Plots",
-      "brief": "Romania's security authorities successfully thwarted multiple recent sabotage attempts coordinated by Russia, which targeted defense factories, military sites, and critical energy infrastructure.",
+      "headline": "India Coal Mine Blast Claims 42 Lives",
+      "brief": "A tragic coal mine blast in India has left 42 people dead, with rescue operations facing slim chances of finding remaining trapped workers alive.",
       "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/world/romania-foils-new-russian-plots-against-defense-and-energy-sites-11797532756492.html",
-      "dateLocation": "Dec 18, 2026 | Livemint"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+      "dateLocation": "Current | Reuters"
     },
     {
-      "headline": "Rakshitta Ravi Wins Women's Chess Championship",
-      "brief": "Twenty-one-year-old Rakshitta Ravi has clinched the senior women's chess championship title after an undefeated and gruelling run, overcoming years of juggling academics and elite sports.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/chess/no-school-for-7-years-then-a-grind-how-rakshitta-ravi-became-indias-new-womens-chess-champion/articleshow/136836934.cms",
-      "dateLocation": "Dec 18, 2026 | Times of India"
+      "headline": "Bank of Japan Raises Interest Rates to 31-Year High",
+      "brief": "The Bank of Japan has officially raised its benchmark interest rates to a 31-year high, shifting away from its long-standing ultra-loose monetary policy stance.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFQwaFZrcVN3Yk0wTXpJRzZzMlNvdDFqRXUtMnhzMWx3Nzc5R0NsWnZDQVNGUk1feGc5Tl93NWs4SGV0bU5MUEJGbXNqc2lQUFhXOFYzdTUxXzlPVENWRTVOTkgzeTgwNWprMWducU1uVWk2NktIVVpTN2dKQUIxRGU4bWpFUktSM04wYWJoa08?oc=5",
+      "dateLocation": "Current | Reuters"
     },
     {
-      "headline": "Hospital Attendant Allegedly Assaults Patient",
-      "brief": "Family members of an 85-year-old patient admitted to a private hospital's intensive care unit alleged that a ward attendant slapped and pushed her after she asked for water.",
-      "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/kanpur/85-year-old-kanpur-woman-asks-icu-attendant-for-water-in-private-hospital-gets-slapped-and-thrown-onto-bed-cctv-footage-captures-assault/articleshow/136838178.cms",
-      "dateLocation": "Dec 18, 2026 | Times of India"
+      "headline": "Qualcomm Confirms Job Cuts Amid Smartphone Chip Slump",
+      "brief": "Tech giant Qualcomm has confirmed incoming job reductions as the company navigates a broader global downturn in the smartphone chip market.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZkVTMVY5V2lpdmU5QnpnMmNOQ2ptQS1Lb0ZhN2d6eGNKMWpMTDlINUYtdU81eUhlYjdOVENtcjlZT0VjUUFITkFpNnc1ZlNYeWFBaGhGakhuU3FzMWtDeWREYy1neGRTdnR2VHlsSTM2a0xDQ2haYkl5amJWYVB3VS1iVzJacEhJR3FaZjREMjl0ZFUzZ0p5WGVBZw?oc=5",
+      "dateLocation": "Current | Reuters"
     },
     {
-      "headline": "PM Modi Reviews Bengal Coal Mine Tragedy",
-      "brief": "Prime Minister Narendra Modi held a high-level review meeting with top officials, including Amit Shah, following a deadly coal mine explosion in West Bengal that left dozens dead and trapped.",
+      "headline": "Indonesia Cuts Free Meals Budget to Ease Fiscal Pressures",
+      "brief": "The Indonesian government has trimmed its signature free meals budget by an additional $1.1 billion in an effort to manage growing national fiscal pressures.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDFjeDdMZ2hGN0dZZEF4SGxIMkxmZ2hkX1d0Q2xPak02MkVqZUV5NmxxZUZoeW9hS1BpRW1paHozazBPYllQMjBXZkltQVhLd2Y0OHJUalRxTmJ5QXZYZDFFdDJ5ZmtqdC1ZbHpZRU9IUlYtS1RjY25OLUdhcmhCd0xNSy1ra1NtZk84cC0weGFycnp3cDFLb3R1N3hZOUNETjVVS3lxblMxZ1R6TnZ3QzlvMy1NemJ0VjNFdF9lcXpCYTFmeVp3eA?oc=5",
+      "dateLocation": "Current | Reuters"
+    },
+    {
+      "headline": "US Senate Bill Targets Relief for Indian Students",
+      "brief": "A newly introduced US Senate bill named the Keep Innovators in America Act seeks to protect OPT statuses and provide green card relief for Indian students.",
       "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/national/bengal-coal-mine-explosion-pm-modi-review-meeting-asansol-on-december-18-2026/article71829706.ece",
-      "dateLocation": "Dec 18, 2026 | The Hindu"
+      "sourceUrl": "https://www.livemint.com/news/us-news/keep-innovators-in-america-act-new-us-senate-bill-targets-opt-protection-green-card-relief-for-indian-students-11797589438833.html",
+      "sourceName": "Livemint",
+      "dateLocation": "Current | Livemint"
+    },
+    {
+      "headline": "Mercedes-Benz Slashes Prices on Imported Cars in India",
+      "brief": "Mercedes-Benz has announced price cuts of up to 65 lakh rupees on imported luxury cars following the implementation of the India-EU free trade agreement.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/auto/auto-news/mercedes-benz-cuts-prices-of-imported-cars-by-up-to-65-lakh-after-india-eu-fta/articleshow/136841203.cms",
+      "dateLocation": "Current | Economic Times"
+    },
+    {
+      "headline": "Delhi High Court Directs Wife to Vacate In-Laws' Home",
+      "brief": "The Delhi High Court has ruled that a wife must vacate her mother-in-law's house since the owner lives elsewhere, ordering the husband to arrange separate lodging.",
+      "category": "general",
+      "sourceUrl": "https://economictimes.indiatimes.com/wealth/legal/will/delhi-hc-orders-wife-to-vacate-in-laws-house-as-mother-in-law-lives-in-rented-house-son-ordered-to-arrange-separate-accommodation-for-wife/articleshow/136842953.cms",
+      "dateLocation": "Current | Economic Times"
+    },
+    {
+      "headline": "India Must Build National Resilience, Says Pankaj Saran",
+      "brief": "Speaking at a defense conclave, Pankaj Saran emphasized that India must prioritize building domestic national resilience rather than waiting for global powers.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-conclave-2026-india-must-build-national-resilience-instead-of-waiting-for-global-powers-to-shape-its-security-says-pankaj-saran/articleshow/136850353.cms",
+      "dateLocation": "Current | Times of India"
+    },
+    {
+      "headline": "Centre Considers Reserving Airport Slots for New Airlines",
+      "brief": "The Indian government is reportedly evaluating a proposal to reserve up to 5 percent of total airport slots to encourage operations by new airlines.",
+      "category": "business",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/centre-mulls-reserving-up-to-5-of-airport-slots-for-new-airlines-report/articleshow/136849841.cms",
+      "dateLocation": "Current | Times of India"
+    },
+    {
+      "headline": "Sunrisers Hyderabad Praised for IPL 2027 Auction Strategy",
+      "brief": "Former cricketer R Ashwin has lauded Sunrisers Hyderabad for executing a stellar IPL auction strategy, highlighting key international and local squad acquisitions.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/they-had-an-amazing-auction-r-ashwin-names-his-pick-for-best-ipl-2027-auction/articleshow/136847778.cms",
+      "dateLocation": "Current | Times of India"
+    },
+    {
+      "headline": "Baltimore Jury Awards $99 Million to Brain-Damaged Man",
+      "brief": "A Baltimore jury has awarded 19-year-old Jordan Biggs $99 million after finding a hospital negligent in his nursery care following a critical oxygen drop as a baby.",
+      "category": "health",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/a-baby-suffered-permanent-brain-damage-at-a-baltimore-hospital-in-2007-a-jury-verdict-of-nearly-35-million-was-later-overturned-and-a-new-jury-has-awarded-him-more-than-99-million-at-the-age-of-19/articleshow/136848132.cms",
+      "dateLocation": "Current | Times of India"
+    },
+    {
+      "headline": "AIADMK General Council Decisions Subject to Court Outcome",
+      "brief": "The Madras High Court issued an interim ruling stating that upcoming decisions by the AIADMK general council will depend on the final outcome of pending legal suits.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-general-council-decisions-shall-be-subject-to-outcome-of-pending-cases-madras-high-court/article71830151.ece",
+      "dateLocation": "Current | The Hindu"
+    },
+    {
+      "headline": "Ladakhi Filmmaker Stanzin Jigmet Takes Short to Oscars",
+      "brief": "Filmmaker Stanzin Jigmet discusses his cinematic journey and campaign for the 99th Academy Awards as his 14-minute short film gets shortlisted.",
+      "category": "technology",
+      "sourceUrl": "https://www.thehindu.com/entertainment/movies/the-dragon-letter-how-ladakhi-filmmaker-stanzin-jigmet-took-his-tender-short-to-the-oscars-2027/article71830665.ece",
+      "dateLocation": "Current | The Hindu"
+    },
+    {
+      "headline": "Understanding Period Pain Causes and Relief Methods",
+      "brief": "Medical explanations and helpful guidance shed light on common menstrual cramp causes and practical methods for managing severe period discomfort.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/children/period-pain-explained/article71707844.ece",
+      "dateLocation": "Current | The Hindu"
+    },
+    {
+      "headline": "Lalit Modi Predicts Massive Growth for IPL Media Rights",
+      "brief": "Former IPL chief Lalit Modi has projected that the league's media rights could double to reach at least $12 billion amid massive global expansions.",
+      "category": "sports",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/lalit-modi-sees-ipl-media-rights-doubling-to-at-least-12-billion-league-expanding-to-4-5-months/articleshow/136847704.cms",
+      "dateLocation": "Current | Economic Times"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25573.2,
-      "change": -87.04999999999927,
-      "changePct": -0.33924065431942113
+      "level": 25728.55,
+      "change": 61.849999999998545,
+      "changePct": 0.24097371302114626
     },
     {
       "name": "SENSEX",
-      "level": 83527.41,
-      "change": -1075.0899999999965,
-      "changePct": -1.2707544103306598
+      "level": 83912.12,
+      "change": 374.81999999999243,
+      "changePct": 0.4486857966441248
     },
     {
       "name": "USD/INR",
-      "level": 92.25,
-      "change": -0.03300000000000125,
-      "changePct": -0.03575956568382178
+      "level": 92.31,
+      "change": 0.027000000000001023,
+      "changePct": 0.029257826468581456
     },
     {
       "name": "GOLD",
-      "level": 3695.5,
-      "change": -39.09999999999991,
-      "changePct": -1.0469662078937478
+      "level": 3665.2,
+      "change": -69.40000000000009,
+      "changePct": -1.8582980774380147
     },
     {
       "name": "SILVER",
-      "level": 42.975,
-      "change": -0.7469999999999999,
-      "changePct": -1.708522025524907
+      "level": 42.71,
+      "change": -1.0120000000000005,
+      "changePct": -2.3146242166415085
     },
     {
       "name": "BRENT",
-      "level": 87.47,
-      "change": -0.23999999999999488,
-      "changePct": -0.2736290046744897
+      "level": 87.13,
+      "change": -0.5799999999999983,
+      "changePct": -0.661270094630029
     },
     {
       "name": "FTSE 100",
-      "level": 10596.25,
-      "change": 99.63999999999942,
-      "changePct": 0.9492588559544407
+      "level": 10642.52,
+      "change": 46.27000000000044,
+      "changePct": 0.4366639141205657
     },
     {
       "name": "NIKKEI 225",
-      "level": 60484.2,
-      "change": 718.239999999998,
-      "changePct": 1.201754309643814
+      "level": 60482.35,
+      "change": 716.3899999999994,
+      "changePct": 1.1986589021576821
     },
     {
       "name": "S&P 500",
@@ -121,15 +171,15 @@
     },
     {
       "name": "BTC",
-      "level": 44687.28,
-      "change": -82.19000000000233,
-      "changePct": -0.18358492964067324
+      "level": 44475.3,
+      "change": -294.16999999999825,
+      "changePct": -0.6570772448277772
     },
     {
       "name": "ETH",
-      "level": 1426.75,
-      "change": -8.398400000000038,
-      "changePct": -0.5851938377940593
+      "level": 1438.92,
+      "change": 3.771600000000035,
+      "changePct": 0.2628020907106216
     }
   ]
 }
