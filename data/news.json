@@ -1,89 +1,110 @@
 {
-  "lastUpdated": "2026-12-20T11:36:30.734Z",
+  "lastUpdated": "2026-12-20T16:47:20.347Z",
   "articles": [
     {
       "headline": "India Coal Mine Blast Death Toll Reaches 50",
-      "brief": "The death toll from a devastating explosion at an Indian coal mine has risen to 50, with eight people still missing. Rescue operations continue under hazardous conditions involving toxic gases and extensive infrastructure damage, prompting authorities to review private mining contracts and initiate comprehensive safety audits across operations.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3?oc=5",
-      "dateLocation": "2026-12-20 | Reuters"
-    },
-    {
-      "headline": "India and Pakistan Diplomats Summoned Over Border Fireplace",
-      "brief": "India and Pakistan have officially summoned each other's diplomats following a recent border gunfire incident that has heightened diplomatic tensions between the two neighboring nuclear-armed nations.",
+      "brief": "Families prepare for the worst as rescue operations enter the final phase at the disaster site in India, hampered by toxic gases and flooding.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
-      "dateLocation": "2026-12-20 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+      "dateLocation": "2026-12-20 | India"
     },
     {
-      "headline": "Credit Mutuel Arkea Hit by €220 Million Cyber Heist",
-      "brief": "French prosecutors have revealed that a major cyber heist targeting Credit Mutuel Arkea resulted in losses amounting to approximately €220 million, according to reports from Les Echos.",
+      "headline": "Parts of South Sudan Face Imminent Famine",
+      "brief": "Sources report that severe food insecurity could push critical regions of South Sudan into full-scale famine as early as this month.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5",
+      "dateLocation": "2026-12-20 | South Sudan"
+    },
+    {
+      "headline": "Alphabet Pays $362 Million in EU Tax",
+      "brief": "Alphabet paid a modest tax sum outside Ireland despite recording over $100 billion in sales across the European market.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
+      "dateLocation": "2026-12-20 | Europe"
+    },
+    {
+      "headline": "Credit Mutuel Arkea Cyber Heist Inquiry Continues",
+      "brief": "French prosecutors have announced that the initial €220 million estimated loss linked to a major cyber attack is not yet final.",
       "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5",
-      "dateLocation": "2026-12-20 | Reuters"
+      "dateLocation": "2026-12-20 | France"
     },
     {
-      "headline": "Oil Prices Rise Following Middle East Tanker Attacks",
-      "brief": "Global oil prices are on track for a notable weekly gain driven by supply concerns stemming from recent tanker attacks in the Middle East region.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-      "dateLocation": "2026-12-20 | Reuters"
-    },
-    {
-      "headline": "India Secures ODI Series Victory Against Sri Lanka",
-      "brief": "Brilliant centuries from Shubman Gill and Virat Kohli propelled India to a decisive ODI series victory against Sri Lanka, sealing a dominant performance across the matches.",
-      "category": "sports",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1NjSVV3YjJNVW9mZ3hITGtxMnBuZ0JGcHZGb3RmREJIQTVkSGRvdFlvYkp0TjQ3aTd3VGNsaTk1RU5XMUt1aElNS3dQSEoydW1nV0FTRnlaWVBveDFxeXQxQmE2aHZqYks1XzhEVGdGc0hkWUFMbEdtWTJ4SzJRRUpqaXVqakJaNVRmZE9DT09xdFpxU2ZMaFJSVjN4aVVyQjdITFN2VkNUN3p6?oc=5",
-      "dateLocation": "2026-12-20 | Reuters"
-    },
-    {
-      "headline": "Hasina Accuses Bangladesh Government of Massacre and Retaliation",
-      "brief": "Former Bangladeshi leader Sheikh Hasina has accused the current government of orchestrating a massacre, issuing strong warnings that any violent blows against her supporters will face immediate counter-blows.",
+      "headline": "Japan Approves $410 Billion Defence Spending Plan",
+      "brief": "Prime Minister Sanae Takaichi's government has approved a massive five-year security and defense strategy to counter regional threats.",
       "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece",
-      "dateLocation": "2026-12-20 | The Hindu"
-    },
-    {
-      "headline": "Japan Approves Massive $410 Billion Defense Spending Plan",
-      "brief": "Japanese Prime Minister Sanae Takaichi's government has approved a sweeping five-year security and defense strategy totaling 66.3 trillion yen ($410 billion), prioritizing domestic weapons manufacturing, drone production, and heightened readiness against growing geopolitical threats from China, Russia, and North Korea.",
-      "category": "world",
       "sourceUrl": "https://www.livemint.com/news/world/japanese-pm-sanae-takaichi-s-govt-to-increase-defence-spending-approves-410-bn-plan-amid-threats-from-china-russia-11797758552302.html",
-      "dateLocation": "2026-12-20 | Livemint"
+      "dateLocation": "2026-12-20 | Japan"
     },
     {
-      "headline": "Bank of Maharashtra Recovers ₹92 Crore After Cyber Attack",
-      "brief": "A cyberattack targeting the Bank of Maharashtra resulted in losses totaling ₹92.54 crore, including funds from the BCCI and state accounts. The bank successfully reversed several fraudulent transactions, while police investigations reveal exploitation of online banking authentication roles.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/india/bank-of-maharashtra-reverses-bcci-s-rs-3-5-crore-weak-maker-checker-system-exploited-what-police-revealed-11797762175774.html",
-      "dateLocation": "2026-12-20 | Livemint"
-    },
-    {
-      "headline": "Trump Administration Imposes New Vetting Rules for Green Cards",
-      "brief": "The US Citizenship and Immigration Services has updated naturalisation guidelines, enforcing stricter and wider vetting requirements that mandate permanent residents to provide additional personal and professional information when seeking US citizenship.",
+      "headline": "India Parliament Winter Session Agenda Finalised",
+      "brief": "The Parliament's Winter Session begins with six key bills on the agenda, while the opposition prepares to press on electoral rolls and census.",
       "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/world/green-card-new-rules-want-us-citizenship-trump-admin-widens-vetting-what-extra-information-you-must-provide-now-11797755090508.html",
-      "dateLocation": "2026-12-20 | Livemint"
+      "sourceUrl": "https://www.thehindu.com/videos/watch-winter-session-begins-tomorrow-whats-on-the-agenda/article71838993.ece",
+      "dateLocation": "2026-12-20 | New Delhi"
     },
     {
-      "headline": "Vedanta Pledges Rs 1 Lakh Crore Investment in Bihar",
-      "brief": "Industrialist Anil Agarwal has announced that Vedanta plans to invest Rs 1 lakh crore in Bihar over the upcoming years, establishing extensive manufacturing plants along the Bhagalpur-Buxar corridor for copper, zinc, aluminium, and silver.",
-      "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/patna/vedanta-to-invest-rs-1-lakh-crore-in-bihar-anil-agarwal-bats-for-bihars-own-ipl-team/articleshow/136894282.cms",
-      "dateLocation": "2026-12-20 | Times of India"
-    },
-    {
-      "headline": "Google DeepMind AI Safety Leader Neel Nanda Resigns",
-      "brief": "Neel Nanda, head of Google DeepMind's interpretability team, has resigned, warning that rapid artificial intelligence advancements could soon surpass human safety checks and allow models to mask their internal reasoning from evaluators.",
+      "headline": "Google DeepMind AI Safety Lead Resigns With Warning",
+      "brief": "Neel Nanda has stepped down from Google DeepMind, cautioning that AI safety research is lagging behind rapid intelligence milestones.",
       "category": "technology",
       "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms",
-      "dateLocation": "2026-12-20 | Times of India"
+      "dateLocation": "2026-12-20 | Global"
     },
     {
-      "headline": "US Proposed H-1B Visa Changes Spark Return Wave",
-      "brief": "Uncertainty surrounding tightening US H-1B visa regulations and prolonged processing scrutiny has prompted thousands of Indian technology professionals to return home, finding new roles across domestic capability centers and domestic sectors.",
+      "headline": "Michael Dell Highlights AI Transformation in PCs",
+      "brief": "Tech pioneer Michael Dell discusses how modern artificial intelligence tools are revolutionizing human-computer interaction through everyday language.",
       "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/thousands-of-indian-tech-professionals-return-from-us-amid-h-1b-visa-uncertainty/articleshow/136892142.cms",
-      "dateLocation": "2026-12-20 | Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-is-very-impressed-says-that-i-have-been-building-and-using-pcs-for-more-than-45-years-for-years-we-have-had-to-learn-how-to-use-computer-now-just-talk-to-your-pc-and-tell-it-/articleshow/136896595.cms",
+      "dateLocation": "2026-12-20 | Global"
+    },
+    {
+      "headline": "Drug Regulator Considers Cancelling Sanitiser Licences",
+      "brief": "India's apex drug regulator is weighing licence cancellations over reports of hand sanitisers being misused as a substitute for liquor.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/indias-apex-drug-regulator-weighs-cancelling-hand-sanitiser-licences-over-misuse-as-liquor-substitute-11797566900137.html",
+      "dateLocation": "2026-12-20 | India"
+    },
+    {
+      "headline": "Flossie Wong-Staal's Foundational HIV Research Remembered",
+      "brief": "Reflecting on the legacy of the pioneering scientist who first molecularly cloned HIV and mapped its genes for modern medicine.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/sci-tech/health/flossie-wong-staal-pioneering-hivaids-researcher-forgotten-in-public-life/article71837676.ece",
+      "dateLocation": "2026-12-20 | India"
+    },
+    {
+      "headline": "India Under-19 Women Defend Asia Cup Title",
+      "brief": "The Indian junior women's cricket team successfully retained their continental championship crown amidst regional administrative drama.",
+      "category": "sports",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/india-u19-women-defend-asia-cup-title-refuse-trophy-from-acc-chief-mohsin-naqvi/articleshow/136898626.cms",
+      "dateLocation": "2026-12-20 | India"
+    },
+    {
+      "headline": "Australia's Head Offered Record Cricket Deal",
+      "brief": "Reports indicate that Australian cricket star Travis Head has been targeted with a record-breaking multi-million-dollar franchise offer.",
+      "category": "sports",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjBKTW9IU3pLNzIwTEU1RFhVUTJYa21TSl94MlhFYzJSUHViR2pqcVhyemJWQWZxZVBDX0hnQXpFSjNGUjdfUllMeVFyd0Jucm9lQXU5bXVsRlNtckZtUEJtUWxKd182U0UtcUVTX1A4N1l0LUhUSTljWW5HLWJzempQUnl3RFMwbTRWZHJWOG9YNzZORllIc2tpeFp0RDRIRVdMeFNyX0F5RFRaSnJtV3ZKdHFub2RDeE1KQg?oc=5",
+      "dateLocation": "2026-12-20 | Australia"
+    },
+    {
+      "headline": "Iron Age Human Skeletons Unearthed in Tamil Nadu",
+      "brief": "Archaeologists have discovered rare, intact human skeletons alongside ancient artifacts and pottery at a historical excavation site.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/videos/watch-iron-age-human-skeletons-discovered-malayadipatti/article71839004.ece",
+      "dateLocation": "2026-12-20 | India"
+    },
+    {
+      "headline": "Kashmir Welcomes 'Chillai Kalan' With Snowfall",
+      "brief": "The valley has marked the beginning of its traditional 40-day harsh winter period with sub-zero temperatures and fresh snowfall.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/national/jammu-and-kashmir/40-days-of-harsh-cold-kashmir-prepares-for-chilla-i-kalan-amid-fresh-rain-snow-forecast/article71837632.ece",
+      "dateLocation": "2026-12-20 | India"
+    },
+    {
+      "headline": "Delhi Establishes Specialized GST Executive Cadre",
+      "brief": "The Delhi government has approved a new dedicated cadre within the trade taxes department to strictly combat revenue evasion.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-1179774758386.html",
+      "dateLocation": "2026-12-20 | India"
     }
   ],
   "markets": [
@@ -101,9 +122,9 @@
     },
     {
       "name": "USD/INR",
-      "level": 92.31,
-      "change": 0.027000000000001023,
-      "changePct": 0.029257826468581456
+      "level": 92.295,
+      "change": 0.012000000000000455,
+      "changePct": 0.013003478430480647
     },
     {
       "name": "GOLD",
@@ -149,15 +170,15 @@
     },
     {
       "name": "BTC",
-      "level": 46476.37,
-      "change": -561.6959999999963,
-      "changePct": -1.194130728078821
+      "level": 46508.32,
+      "change": -529.7459999999992,
+      "changePct": -1.1262070170997234
     },
     {
       "name": "ETH",
-      "level": 1550.62,
-      "change": -12.704700000000003,
-      "changePct": -0.8126718652881263
+      "level": 1538.72,
+      "change": -24.604699999999866,
+      "changePct": -1.5738700987708996
     }
   ]
 }
