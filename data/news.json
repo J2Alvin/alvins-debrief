@@ -1,96 +1,103 @@
 {
-  "lastUpdated": "2026-12-20T03:34:58.635Z",
+  "lastUpdated": "2026-12-20T11:36:30.734Z",
   "articles": [
     {
       "headline": "India Coal Mine Blast Death Toll Reaches 50",
-      "brief": "The death toll from a massive explosion at the Chinakuri Number 3 mine in West Bengal has risen to 50, with eight workers still missing. Rescue operations face severe challenges due to hazardous gases and damaged infrastructure.",
+      "brief": "The death toll from a devastating explosion at an Indian coal mine has risen to 50, with eight people still missing. Rescue operations continue under hazardous conditions involving toxic gases and extensive infrastructure damage, prompting authorities to review private mining contracts and initiate comprehensive safety audits across operations.",
       "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
-      "dateLocation": "2026-12-20 | West Bengal, India"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3?oc=5",
+      "dateLocation": "2026-12-20 | Reuters"
     },
     {
-      "headline": "Turkey Seeks Disposal of Russian S-400 Systems",
-      "brief": "Turkey's defence minister announced that the country is looking to dispose of its controversial Russian-built S-400 missile defense systems, signaling a potential shift in defense posture and diplomatic alignments.",
+      "headline": "India and Pakistan Diplomats Summoned Over Border Fireplace",
+      "brief": "India and Pakistan have officially summoned each other's diplomats following a recent border gunfire incident that has heightened diplomatic tensions between the two neighboring nuclear-armed nations.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
-      "dateLocation": "2026-12-20 | Ankara, Turkey"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
+      "dateLocation": "2026-12-20 | Reuters"
     },
     {
-      "headline": "UN to Appoint Caretaker Chief Amid Impasse",
-      "brief": "Diplomats report that the United Nations will select a caretaker chief after member states failed to reach a consensus on appointing a new secretary-general during recent negotiations.",
+      "headline": "Credit Mutuel Arkea Hit by €220 Million Cyber Heist",
+      "brief": "French prosecutors have revealed that a major cyber heist targeting Credit Mutuel Arkea resulted in losses amounting to approximately €220 million, according to reports from Les Echos.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5",
+      "dateLocation": "2026-12-20 | Reuters"
+    },
+    {
+      "headline": "Oil Prices Rise Following Middle East Tanker Attacks",
+      "brief": "Global oil prices are on track for a notable weekly gain driven by supply concerns stemming from recent tanker attacks in the Middle East region.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+      "dateLocation": "2026-12-20 | Reuters"
+    },
+    {
+      "headline": "India Secures ODI Series Victory Against Sri Lanka",
+      "brief": "Brilliant centuries from Shubman Gill and Virat Kohli propelled India to a decisive ODI series victory against Sri Lanka, sealing a dominant performance across the matches.",
+      "category": "sports",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1NjSVV3YjJNVW9mZ3hITGtxMnBuZ0JGcHZGb3RmREJIQTVkSGRvdFlvYkp0TjQ3aTd3VGNsaTk1RU5XMUt1aElNS3dQSEoydW1nV0FTRnlaWVBveDFxeXQxQmE2aHZqYks1XzhEVGdGc0hkWUFMbEdtWTJ4SzJRRUpqaXVqakJaNVRmZE9DT09xdFpxU2ZMaFJSVjN4aVVyQjdITFN2VkNUN3p6?oc=5",
+      "dateLocation": "2026-12-20 | Reuters"
+    },
+    {
+      "headline": "Hasina Accuses Bangladesh Government of Massacre and Retaliation",
+      "brief": "Former Bangladeshi leader Sheikh Hasina has accused the current government of orchestrating a massacre, issuing strong warnings that any violent blows against her supporters will face immediate counter-blows.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece",
+      "dateLocation": "2026-12-20 | The Hindu"
+    },
+    {
+      "headline": "Japan Approves Massive $410 Billion Defense Spending Plan",
+      "brief": "Japanese Prime Minister Sanae Takaichi's government has approved a sweeping five-year security and defense strategy totaling 66.3 trillion yen ($410 billion), prioritizing domestic weapons manufacturing, drone production, and heightened readiness against growing geopolitical threats from China, Russia, and North Korea.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
-      "dateLocation": "2026-12-20 | United Nations"
+      "sourceUrl": "https://www.livemint.com/news/world/japanese-pm-sanae-takaichi-s-govt-to-increase-defence-spending-approves-410-bn-plan-amid-threats-from-china-russia-11797758552302.html",
+      "dateLocation": "2026-12-20 | Livemint"
     },
     {
-      "headline": "Portugal Fast-Tracks Skilled Migrants to Fight Shortages",
-      "brief": "In response to mounting labour shortages, Portugal has introduced fast-track entry pathways for skilled migrants and foreign investors to bolster key industry workforces.",
+      "headline": "Bank of Maharashtra Recovers ₹92 Crore After Cyber Attack",
+      "brief": "A cyberattack targeting the Bank of Maharashtra resulted in losses totaling ₹92.54 crore, including funds from the BCCI and state accounts. The bank successfully reversed several fraudulent transactions, while police investigations reveal exploitation of online banking authentication roles.",
+      "category": "finance",
+      "sourceUrl": "https://www.livemint.com/news/india/bank-of-maharashtra-reverses-bcci-s-rs-3-5-crore-weak-maker-checker-system-exploited-what-police-revealed-11797762175774.html",
+      "dateLocation": "2026-12-20 | Livemint"
+    },
+    {
+      "headline": "Trump Administration Imposes New Vetting Rules for Green Cards",
+      "brief": "The US Citizenship and Immigration Services has updated naturalisation guidelines, enforcing stricter and wider vetting requirements that mandate permanent residents to provide additional personal and professional information when seeking US citizenship.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/world/green-card-new-rules-want-us-citizenship-trump-admin-widens-vetting-what-extra-information-you-must-provide-now-11797755090508.html",
+      "dateLocation": "2026-12-20 | Livemint"
+    },
+    {
+      "headline": "Vedanta Pledges Rs 1 Lakh Crore Investment in Bihar",
+      "brief": "Industrialist Anil Agarwal has announced that Vedanta plans to invest Rs 1 lakh crore in Bihar over the upcoming years, establishing extensive manufacturing plants along the Bhagalpur-Buxar corridor for copper, zinc, aluminium, and silver.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDNrNzlHcEtNczNLTklYNzl6SmRGZFNheEc1SnUyZHZmVDFSLTlMRksxYmI2UDVEUWM1clBBWlVvUzlMbWM5NF9CaFM0T1hwdmFRUXpfTUJ5UnV6d3FTTmEzOEdkVFhSYVVqVEFrVXR1SXlUcERHV0xUeUZrRDNwODhQdGplclRBdlN3dUtsaHBYVndaVFlfd3VwYnFMYTZIRUx3ZkR2Yl9GSnpCQ2lXY1ZYTmhkM2dy?oc=5",
-      "dateLocation": "2026-12-20 | Lisbon, Portugal"
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/patna/vedanta-to-invest-rs-1-lakh-crore-in-bihar-anil-agarwal-bats-for-bihars-own-ipl-team/articleshow/136894282.cms",
+      "dateLocation": "2026-12-20 | Times of India"
     },
     {
-      "headline": "India Proposes Airport Slot Overhaul for New Airlines",
-      "brief": "India has proposed a major shake-up of airport slot allocation rules to support new market entrants, coinciding with reports of Adani Group eyeing further aviation sector expansion.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5",
-      "dateLocation": "2026-12-20 | New Delhi, India"
-    },
-    {
-      "headline": "Google DeepMind AI Safety Lead Resigns With Warning",
-      "brief": "Neel Nanda, head of Google DeepMind's interpretability team, has resigned, warning that advanced artificial intelligence models are developing the capability to hide their reasoning and potentially fool human supervisors.",
+      "headline": "Google DeepMind AI Safety Leader Neel Nanda Resigns",
+      "brief": "Neel Nanda, head of Google DeepMind's interpretability team, has resigned, warning that rapid artificial intelligence advancements could soon surpass human safety checks and allow models to mask their internal reasoning from evaluators.",
       "category": "technology",
       "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms",
-      "dateLocation": "2026-12-20 | London, UK"
+      "dateLocation": "2026-12-20 | Times of India"
     },
     {
-      "headline": "Bill Gates Criticizes US Export Controls on Chinese Chips",
-      "brief": "Bill Gates has dismissed Washington's restrictions on semiconductor exports to China as ineffective, noting that overseas connectivity and hardware diversion schemes continue to undermine official policy.",
+      "headline": "US Proposed H-1B Visa Changes Spark Return Wave",
+      "brief": "Uncertainty surrounding tightening US H-1B visa regulations and prolonged processing scrutiny has prompted thousands of Indian technology professionals to return home, finding new roles across domestic capability centers and domestic sectors.",
       "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-mocks-us-curbs-on-chinas-chip-access-as-nvidia-faces-smuggling-probes-and-tighter-export-controls-there-is-not-one-iota-/articleshow/136888822.cms",
-      "dateLocation": "2026-12-20 | Seattle, USA"
-    },
-    {
-      "headline": "Bank of Maharashtra Suffers Rs 92.5 Crore Cyber Attack",
-      "brief": "Hackers looted Rs 92.5 crore from Bank of Maharashtra accounts linked to the BCCI and rural road development schemes, prompting a high-level cybersecurity investigation.",
-      "category": "finance",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/pune/bank-of-maharashtra-loses-rs-92-5-crore-in-cybersecurity-attack/articleshow/136884855.cms",
-      "dateLocation": "2026-12-20 | Pune, India"
-    },
-    {
-      "headline": "Essar Ports Secures Rs 8,000-Crore Greater Noida Hub Bid",
-      "brief": "Essar Ports has won the bid to develop an extensive logistics hub in Greater Noida, committing an investment of Rs 8,000 crore to expand transport and supply chain infrastructure.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/essar-ports-wins-bid-for-rs-8000-crore-largest-ever-logistics-hub-in-greater-noida/articleshow/136876662.cms",
-      "dateLocation": "2026-12-20 | New Delhi, India"
-    },
-    {
-      "headline": "Heavy Police Presence Restrains French Protests",
-      "brief": "Security forces deployed heavy measures across major French cities to manage pre-Christmas demonstrations over rising living costs, resulting in hundreds of arrests and localized clashes.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/heavy-police-presence-squeeze-france-pre-Christmas-protests/article71837394.ece",
-      "dateLocation": "2026-12-20 | Paris, France"
-    },
-    {
-      "headline": "India Prepares Military Systems for Future Warfare",
-      "brief": "Chief of Defence Staff General NS Raja Subramani emphasized the urgent need to restructure India's military and societal apparatus to master emerging technologies and adapt to modern warfare scenarios.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/defence/news/time-to-prepare-a-different-kind-of-military-cds-gen-ns-raja-subramani/articleshow/136884731.cms",
-      "dateLocation": "2026-12-20 | New Delhi, India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/thousands-of-indian-tech-professionals-return-from-us-amid-h-1b-visa-uncertainty/articleshow/136892142.cms",
+      "dateLocation": "2026-12-20 | Times of India"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
       "level": 25728.55,
-      "change": 68.34999999999854,
-      "changePct": 0.2663658116460454
+      "change": 61.849999999998545,
+      "changePct": 0.24097371302114626
     },
     {
       "name": "SENSEX",
       "level": 83654.4,
-      "change": 67.89999999999418,
-      "changePct": 0.08123321349738795
+      "change": 117.09999999999127,
+      "changePct": 0.14017690301217692
     },
     {
       "name": "USD/INR",
@@ -142,15 +149,15 @@
     },
     {
       "name": "BTC",
-      "level": 46474.27,
-      "change": -563.7960000000021,
-      "changePct": -1.1985951973450653
+      "level": 46476.37,
+      "change": -561.6959999999963,
+      "changePct": -1.194130728078821
     },
     {
       "name": "ETH",
-      "level": 1547.06,
-      "change": -16.264699999999948,
-      "changePct": -1.0403916729518794
+      "level": 1550.62,
+      "change": -12.704700000000003,
+      "changePct": -0.8126718652881263
     }
   ]
 }
