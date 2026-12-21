@@ -1,153 +1,160 @@
 {
-  "lastUpdated": "2026-12-21T03:52:52.970Z",
+  "lastUpdated": "2026-12-21T14:10:18.259Z",
   "articles": [
     {
-      "headline": "India Coal Mine Rescue Enters Final Phase",
-      "brief": "Families prepare for the worst as rescue operations in India's West Bengal coal mine enter their final phase following a tragic disaster that claimed multiple lives.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
-      "dateLocation": "21 Dec 2026 | Reuters"
-    },
-    {
-      "headline": "Vessels Struck by Projectiles in Strait of Hormuz",
-      "brief": "The United Kingdom Maritime Trade Operations agency reports that two commercial vessels have been struck by projectiles while navigating the strategic Strait of Hormuz.",
+      "headline": "India Coal Mine Rescue Reaches Final Phase Amid Tensions",
+      "brief": "Desperate families clashed with police as rescue operations for trapped workers at an Indian coal mine entered a critical final phase on the ninth day.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5FnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
-      "dateLocation": "21 Dec 2026 | Reuters"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbllHM01WNXBlLWhUUzlGbm5ySG9sT2c1WEdfOG5MZTFTQlNHaVdPZFJRUVdwY0VTOVhyM2FrUTItS21pcGZfSC1PUEZ4ZjA0WGY0R1VWMmw5X2ZVVEpHU0JKRl9hdVd2Mmc4cmk2MmlseF9PVlg5SzFHVUE2SXVaV1k2ZGlCTUttS0dFZ1g4cGFEam4wX1dLR0ZTZVRzYU9NajdhRDE0cFZNUm8yY1E?oc=5",
+      "dateLocation": "2026-12-21 | India"
     },
     {
-      "headline": "Air India Reports Staff Over Theft of Plane Parts",
-      "brief": "Air India has filed a formal police complaint against internal staff members regarding the alleged theft of safety-critical aircraft components.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5",
-      "dateLocation": "21 Dec 2026 | Reuters"
-    },
-    {
-      "headline": "Nvidia to Help Develop Medical Research Centre in Israel",
-      "brief": "Technology giant Nvidia has announced a partnership to help develop a new advanced research centre in collaboration with Israel's Sheba Medical Center.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5",
-      "dateLocation": "21 Dec 2026 | Reuters"
-    },
-    {
-      "headline": "South Sudan Faces Imminent Famine Risk",
-      "brief": "According to confidential sources, severe food insecurity could push parts of South Sudan into full-scale famine conditions as early as this month.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5",
-      "dateLocation": "21 Dec 2026 | Reuters"
-    },
-    {
-      "headline": "Malaysia's Unity Government Loses Key Coalition Support",
-      "brief": "The Barisan Nasional coalition has officially announced it is withdrawing support for Malaysia's unity government, signaling a major political crisis for the Prime Minister.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/key-political-coalition-says-has-withdrawn-support-for-malaysias-unity-government/article71840013.ece",
-      "dateLocation": "21 Dec 2026 | The Hindu"
-    },
-    {
-      "headline": "Microsoft CEO Critiques AI Labs on Cybersecurity Pricing",
-      "brief": "Microsoft CEO Satya Nadella has raised concerns regarding the pricing strategies implemented by major artificial intelligence labs for crucial cybersecurity defenses.",
-      "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839980.ece",
-      "dateLocation": "21 Dec 2026 | The Hindu"
-    },
-    {
-      "headline": "US Senate Clears Bipartisan Bill Tightening Chip Exports",
-      "brief": "The United States Senate has approved a package of bills designed to tighten export controls on advanced semiconductor chips destined for China.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/us-news/us-senate-clears-bill-to-tighten-export-control-of-advanced-chips-to-china-amid-nvidia-huang-controversy-what-we-know-11797816045052.html",
-      "dateLocation": "21 Dec 2026 | Livemint"
-    },
-    {
-      "headline": "India Targets 78% Oilseed Output Growth to Curb Imports",
-      "brief": "India has unveiled an ambitious plan to boost domestic oilseed production by 78 percent through better farm productivity and high-yielding varieties to reduce costly edible oil imports.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/india-targets-78-oilseed-output-growth-to-curb-edible-oil-imports-11797742137233.html",
-      "dateLocation": "21 Dec 2026 | Livemint"
-    },
-    {
-      "headline": "AI Push Threatens Billions in Indian IT Revenue",
-      "brief": "The accelerating adoption of artificial intelligence tools by global banks poses a direct threat to billions in potential revenue for Indian IT service providers.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-push-by-banks-threatens-up-to-2-2-billion-in-indian-it-services-revenue/articleshow/136898415.cms",
-      "dateLocation": "21 Dec 2026 | Economic Times"
-    },
-    {
-      "headline": "US Congress Approves Year-Round Sales of E15 Petrol",
-      "brief": "The United States Congress has formally approved legislation allowing the nationwide sale of E15 petrol throughout the entire calendar year.",
+      "headline": "Strait of Hormuz Vessels Struck by Projectiles",
+      "brief": "The UK Maritime Trade Operations reported that two vessels were struck by projectiles in the volatile Strait of Hormuz, raising regional security concerns.",
       "category": "world",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/us-congress-approves-year-round-sales-of-e15-petrol/articleshow/136909419.cms",
-      "dateLocation": "21 Dec 2026 | Economic Times"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+      "dateLocation": "2026-12-21 | Strait of Hormuz"
     },
     {
-      "headline": "Parliament Winter Session Opens Amid Heavy Opposition Focus",
-      "brief": "The Winter Session of Parliament has commenced with the government laying out its legislative agenda while opposition parties prepare to push hard on inflation, electoral rolls, and security issues.",
+      "headline": "China Holds Lending Benchmarks for 19th Month",
+      "brief": "China maintained its benchmark lending rates unchanged for the 19th consecutive month, signaling a cautious approach to monetary policy amid economic headwinds.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
+      "dateLocation": "2026-12-21 | Beijing"
+    },
+    {
+      "headline": "OMCs Lose Rs 88,153 Crore on Petrol and Diesel",
+      "brief": "State-owned oil marketing companies absorbed significant losses of over Rs 88,000 crore on retail fuel sales during an eight-month period, according to government data.",
+      "category": "finance",
+      "sourceUrl": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece",
+      "dateLocation": "2026-12-21 | New Delhi"
+    },
+    {
+      "headline": "US Senate Stalls Trump Defense Plan and Extends Spy Powers",
+      "brief": "In major legislative decisions, the US Senate stalled a massive defense spending plan while controversial government surveillance powers were extended.",
       "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/frosty-winter-session-of-parliament-to-begin-today-key-bills-flashpoints/articleshow/136907886.cms",
-      "dateLocation": "21 Dec 2026 | Times of India"
+      "sourceUrl": "https://www.livemint.com/news/us-news/two-major-us-senate-decisions-trumps-1-15-trillion-defence-spending-plan-stalled-controversial-spy-powers-extended-11797849079050.html",
+      "dateLocation": "2026-12-21 | Washington"
     },
     {
-      "headline": "Nebraska and Minnesota Reject Starlink Rural Broadband Offer",
-      "brief": "State officials in Nebraska and Minnesota have declined Starlink's federal broadband deployment proposal, citing restrictive compliance clauses and state funding limitations.",
-      "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/two-states-in-america-nebraska-and-minnesota-reject-free-offer-from-elon-musks-starlink-plan-to-reopen-bidding-as-they-are-unhappy-with-the-clause-allowing-/articleshow/136908525.cms",
-      "dateLocation": "21 Dec 2026 | Times of India"
+      "headline": "Centre Tables Three GST Bills to Streamline Refunds",
+      "brief": "The central government introduced three GST amendment bills aimed at accelerating tax refunds, removing arrest powers, and rationalizing input tax credit rules.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/india/gst-amendment-bills-2026-central-gst-amendment-bill-11797853345223.html",
+      "dateLocation": "2026-12-21 | New Delhi"
     },
     {
-      "headline": "Australia's Travis Head Offered Record Cricket Deal",
-      "brief": "Australian cricketer Travis Head has reportedly been targeted with a record multi-million dollar contract offer to join the Pakistan Super League.",
+      "headline": "Beijing Issues Warning Ahead of US AI Chip Export Vote",
+      "brief": "China warned of resolute countermeasures as US lawmakers prepared to vote on stringent new laws restricting access to advanced artificial intelligence chips.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/as-us-gets-ready-to-vote-today-on-new-laws-to-restrict-chinas-access-to-advanced-ai-chips-beijings-foreign-ministry-issues-a-warning-says-we-will-take-resolute-measures-to-firmly-/articleshow/136923702.cms",
+      "dateLocation": "2026-12-21 | Beijing"
+    },
+    {
+      "headline": "NCPCR Proposes Strict Safety Rules for Children on Social Media",
+      "brief": "New regulatory guidelines propose banning infinite scrolling, limiting personalized ads, and restricting stranger interactions to protect minors online.",
+      "category": "technology",
+      "sourceUrl": "https://www.livemint.com/news/india/no-infinite-scrolling-limits-on-ads-and-stranger-chats-how-ncpcr-plans-to-make-social-media-safer-for-children-11797855177192.html",
+      "dateLocation": "2026-12-21 | New Delhi"
+    },
+    {
+      "headline": "DGCA Flags 46 Findings in SpiceJet Safety Audits",
+      "brief": "India's aviation regulator uncovered 46 safety findings during comprehensive audits of SpiceJet amidst the airline's ongoing financial struggles.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/dgca-flags-46-findings-in-spicejet-audits-amid-financial-crisis-flight-suspension/articleshow/136923462.cms",
+      "dateLocation": "2026-12-21 | New Delhi"
+    },
+    {
+      "headline": "Puma Faces Turnaround Hurdles and Cost Cut Pressures",
+      "brief": "Ongoing turnaround challenges at Puma have reignited speculation regarding deeper cost-cutting measures and the need for additional investor backing.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzllY3AxMUg2dXYwMVlRMmh4Q1hlanVKRWVxU1R4dHVuX1FQR1plME5tak02MTVBU0Q1dmZuTEdIZkhVTS1RQ25YRkZ6LWlUOUZIOVVWLThNQmxpWWVJbWwzdWtwUzYzNXprMWQ2aEtXVkgwY0UzdnQ5ckMwRVNpOGdLYm5FVFc4cFNURGdLZUpGYVoxZWV5Zml3WU5TTlFCdmRBQThUb205QXFCclVoZ3F4bU1TNWZuSTRqcGg2VmN3YURWUmc?oc=5",
+      "dateLocation": "2026-12-21 | Frankfurt"
+    },
+    {
+      "headline": "Mitchell Starc Ruled Out of Boxing Day Test",
+      "brief": "Australia suffered a major setback ahead of the Boxing Day Test as fast bowler Mitchell Starc was ruled out due to a hamstring strain.",
       "category": "sports",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjBKTW9IU3pLNzIwTEU1RFhVUTJYa21TSl94MlhFYzJSUHViR2pqcVhyemJWQWZxZVBDX0hnQXpFSjNGUjdfUllMeVFyd0Jucm9lQXU5bXVsRlNtckZtUEJtUWxKd182U0UtcUVTX1A4N1l0LUhUSTljWW5HLWJzempQUnl3RFMwbTRWZHJWOG9YNzZORllIc2tpeFp0RDRIRVdMeFNyX0F5RFRaSnJtV3ZKdHFub2RDeE1KQg?oc=5",
-      "dateLocation": "21 Dec 2026 | Reuters"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/big-blow-for-australia-mitchell-starc-ruled-out-of-boxing-day-test-as-injury-crisis-deepens/articleshow/136921230.cms",
+      "dateLocation": "2026-12-21 | Melbourne"
+    },
+    {
+      "headline": "Shreyas Iyer Addresses ODI Form and Future Selection",
+      "brief": "Indian cricketer Shreyas Iyer spoke out regarding his recent ODI omission, stating he remains focused on seizing future opportunities across formats.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/it-must-be-crucial-for-you-for-me-shreyas-iyer-hits-back-over-odi-form-sri-lanka-series/articleshow/136923997.cms",
+      "dateLocation": "2026-12-21 | Mumbai"
+    },
+    {
+      "headline": "Novartis Drug Ianalumab Misses Primary Goal in Late Trial",
+      "brief": "Novartis announced that its late-stage clinical trial for the drug ianalumab failed to achieve its primary objective, dealing a setback to its pipeline.",
+      "category": "health",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNenVMMy1xQWFjMVNNend1TVh0UHlyckl5dVJtdE16Vkl5ZG1GdnByMGxNelpNVkI0ZUt6NklQRkZGcUZrbExLNERvYUI2b1RPY0RwQ0lwNmF2S3JWQXAzWVFIQl9qRWIwWFZuamFVMmpIeUdrTDRNVEFpYmFqTmNUajcxWTcxU1BFN3dpbWxFRDllb2FWVkZXd2tPWEpBdTBGa2R5Z3J1WEFRaVFiUmdjdkVjY1Y0NGxuQkF5bzVreGdwMUJoYURZYg?oc=5",
+      "dateLocation": "2026-12-21 | Basel"
+    },
+    {
+      "headline": "Delhi Bus Crash Leaves Eight Dead and 35 Injured",
+      "brief": "A runaway electric bus in Sangam Vihar struck multiple pedestrians and vehicles, resulting in eight deaths and dozens of injuries before crashing.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/delhi/rammed-into-everything-that-came-in-its-way-father-searches-for-missing-son-with-photograph-as-crushed-vehicles-and-bloodied-road-paint-grim-picture-at-sangam-vihar-dtc-bus-crash-site/articleshow/136922239.cms",
+      "dateLocation": "2026-12-21 | New Delhi"
+    },
+    {
+      "headline": "Government Warns Against Fake WhatsApp Wedding APK Scam",
+      "brief": "Authorities issued a cyber security warning regarding malicious Android application files disguised as wedding invitations circulating on messaging platforms.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/india/whatsapp-wedding-invite-could-be-a-cyber-trap-govt-warns-users-about-fake-apk-files-heres-how-to-protect-yourself-11797853894370.html",
+      "dateLocation": "2026-12-21 | New Delhi"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25634.85,
-      "change": -93.70000000000073,
-      "changePct": -0.3641868663410909
+      "level": 25562.55,
+      "change": -166,
+      "changePct": -0.6451976500813299
     },
     {
       "name": "SENSEX",
-      "level": 83654.4,
-      "change": 0,
-      "changePct": 0
+      "level": 83165.62,
+      "change": -488.77999999999884,
+      "changePct": -0.5842848672634061
     },
     {
       "name": "USD/INR",
-      "level": 92.2875,
-      "change": -0.00750000000000739,
-      "changePct": -0.008126117341142413
+      "level": 92.36,
+      "change": 0.06499999999999773,
+      "changePct": 0.07042635028982905
     },
     {
       "name": "GOLD",
-      "level": 3669.4,
-      "change": -8.5,
-      "changePct": -0.23111014437586663
+      "level": 3646.6,
+      "change": -31.300000000000182,
+      "changePct": -0.8510291198781963
     },
     {
       "name": "SILVER",
-      "level": 43.145,
-      "change": 0.006000000000000227,
-      "changePct": 0.013908528245903305
+      "level": 42.685,
+      "change": -0.4540000000000006,
+      "changePct": -1.052411970606645
     },
     {
       "name": "BRENT",
-      "level": 88.11,
-      "change": 0.3100000000000023,
-      "changePct": 0.3530751708428272
+      "level": 88.55,
+      "change": 0.75,
+      "changePct": 0.8542141230068337
     },
     {
       "name": "FTSE 100",
-      "level": 10684.84,
-      "change": 88.63999999999942,
-      "changePct": 0.8365263018818011
+      "level": 10717.17,
+      "change": 32.32999999999993,
+      "changePct": 0.30257823233665576
     },
     {
       "name": "NIKKEI 225",
-      "level": 61408.4,
-      "change": 926.0500000000029,
-      "changePct": 1.5311078355917105
+      "level": 61438.76,
+      "change": 956.4100000000035,
+      "changePct": 1.5813042978654162
     },
     {
       "name": "S&P 500",
@@ -163,15 +170,15 @@
     },
     {
       "name": "BTC",
-      "level": 45542.02,
-      "change": -863.5200000000041,
-      "changePct": -1.8608123081856263
+      "level": 45071.2,
+      "change": -1334.3400000000038,
+      "changePct": -2.875389447035858
     },
     {
       "name": "ETH",
-      "level": 1503.87,
-      "change": -36.33360000000016,
-      "changePct": -2.359012795451209
+      "level": 1485.34,
+      "change": -54.86360000000013,
+      "changePct": -3.5621004911298826
     }
   ]
 }
