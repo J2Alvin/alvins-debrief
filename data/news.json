@@ -1,167 +1,146 @@
 {
-  "lastUpdated": "2026-12-22T00:01:27.293Z",
+  "lastUpdated": "2026-12-22T13:27:09.252Z",
   "articles": [
     {
-      "headline": "SpaceX Successfully Catches Starship Booster",
-      "brief": "SpaceX successfully executed a test flight of its Starship rocket, achieving a monumental milestone by catching the booster back at the launchpad after a previous leak forced a delay.",
+      "headline": "WhatsApp Faces India Antitrust Probe Over Rival AI Blocking",
+      "brief": "India's antitrust watchdog has launched an investigation into WhatsApp, alleging Meta abused its market dominance by blocking rival AI agents on the messaging platform while simultaneously promoting its own Muse assistant.",
       "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
-      "dateLocation": "Dec 22, 2026 | The Hindu"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxFZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+      "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "US Congress Passes AI Chip Export Restrictions",
-      "brief": "Lawmakers have approved new legislation to tighten curbs on advanced AI chips and equipment exports to China, addressing growing national security and technological edge concerns.",
+      "headline": "India Summarily Summons Meta Over Facebook and Instagram Takedowns",
+      "brief": "India’s Ministry of Electronics and Information Technology has summoned Meta executives to provide official explanations regarding the sweeping takedowns and blocking of posts across Facebook and Instagram.",
       "category": "technology",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 22, 2026 | BBC News"
+      "sourceUrl": "https://www.livemint.com/news/india/indian-government-summons-meta-over-takedowns-of-posts-on-facebook-instagram-11797936932995.html",
+      "dateLocation": "2026-12-22 | MeitY"
     },
     {
-      "headline": "US Stock Market Rallies Ahead of Christmas",
-      "brief": "Wall Street indices rose significantly before the holiday break, led by a four percent jump in Alphabet shares and strong rebounds in other major tech stocks.",
+      "headline": "Gold Extends Losses Ahead of US Inflation Data Release",
+      "brief": "Gold prices continued to retreat as the US dollar strengthened ahead of crucial inflation figures that are expected to guide the Federal Reserve's upcoming monetary policy decisions.",
       "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms",
-      "dateLocation": "Dec 22, 2026 | Economic Times"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "Mumbai Police Freeze Assets Worth ₹4.51 Crore",
-      "brief": "Authorities in Mumbai seized properties, bank deposits, and cash totaling over ₹4.51 crore across multiple cities in an ongoing major drug trafficking investigation.",
+      "headline": "Indian Rupee Registers Worst Drop in Three Weeks",
+      "brief": "The Indian rupee logged its steepest daily decline in nearly three weeks, under heavy pressure from persistent foreign capital outflows and a surging US dollar in currency markets.",
       "category": "finance",
-      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece",
-      "dateLocation": "Dec 22, 2026 | The Hindu"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aH0SWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5",
+      "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "Security Council Picks Catherine Pollard Interim UN Chief",
-      "brief": "The UN Security Council recommended senior official Catherine Pollard to serve as interim Secretary-General for two months following an ongoing leadership logjam.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
-      "dateLocation": "Dec 22, 2026 | The Hindu"
-    },
-    {
-      "headline": "Prime Minister Modi Highlights Economic Growth",
-      "brief": "Addressing Parliament's winter session, Prime Minister Narendra Modi urged lawmakers to debate critical trade agreements and the women's reservation bill amid strong economic indicators.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/pm-talks-of-twin-miracles-takes-a-jibe-at-naraz-fufas/articleshow/136933244.cms",
-      "dateLocation": "Dec 22, 2026 | Times of India"
-    },
-    {
-      "headline": "Centre Bars Foreigners and OCI Holders From Agitations",
-      "brief": "The Indian government has tightened immigration regulations, officially barring foreign nationals and OCI cardholders from participating in local protests and political agitations.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/nri/latest-updates/centre-tightens-immigration-rules-after-imran-khan-protest-row-bars-foreigners-oci-cardholders-from-agitations/articleshow/136928824.cms",
-      "dateLocation": "Dec 22, 2026 | Economic Times"
-    },
-    {
-      "headline": "SpiceJet in Talks with Investors to Avoid Shutdown",
-      "brief": "SpiceJet Chairman Ajay Singh reassured employees that the airline is not shutting down and is currently engaged in advanced discussions with three potential investors.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-not-shutting-down-in-advanced-talks-with-3-investors-chairman-ajay-singh-tells-employees/articleshow/136923041.cms",
-      "dateLocation": "Dec 22, 2026 | Economic Times"
-    },
-    {
-      "headline": "Ben Stokes Appointed KKR Captain for IPL",
-      "brief": "Star all-rounder Ben Stokes has been named captain of Kolkata Knight Riders as the franchise looks toward securing its fourth Indian Premier League championship title.",
-      "category": "sports",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/korbo-lorbo-jeetbo-ben-stokes-to-captain-kkr-eyes-fourth-ipl-crown/articleshow/136925563.cms",
-      "dateLocation": "Dec 22, 2026 | Economic Times"
-    },
-    {
-      "headline": "Man City Premier League Appeal Hearing Concludes",
-      "brief": "Manchester City's legal appeal against an independent commission's verdict regarding financial regulation breaches has concluded, with a final outcome expected in January.",
-      "category": "sports",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 22, 2026 | BBC Sport"
-    },
-    {
-      "headline": "Assam Reviews COVID Compensation Claims",
-      "brief": "The Assam government has initiated a fresh review covering 28 COVID-19 compensation cases following a widespread social media appeal by a deceased employee's daughter.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/assam/assam-initiates-fresh-review-of-28-covid-compensation-cases/article71841767.ece",
-      "dateLocation": "Dec 22, 2026 | The Hindu"
-    },
-    {
-      "headline": "Global Drug Companies Prepare for Expanded India R&D",
-      "brief": "International pharmaceutical firms are ready to invest heavily in Indian research and development, provided authorities offer clearer frameworks concerning intellectual property rights.",
-      "category": "health",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi/articleshow/136932598.cms",
-      "dateLocation": "Dec 22, 2026 | Economic Times"
-    },
-    {
-      "headline": "Severe Winter Storm Threatens US Holiday Travel",
-      "brief": "A powerful winter weather system is forecast to sweep across the central and eastern United States, threatening severe transportation delays during peak holiday travel days.",
+      "headline": "UN Security Council Recommends Caretaker Leader After Deadlock",
+      "brief": "Following weeks of political deadlock, the UN Security Council has successfully recommended an internal figure to serve as a caretaker leader to oversee stability and future transition.",
       "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/us-news/winter-storm-threatens-us-holiday-travel-starting-tuesday-11797881769778.html",
-      "dateLocation": "Dec 22, 2026 | Livemint"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
+      "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "Israeli Strikes in Gaza Kill Seven Civilians",
-      "brief": "Local health officials reported that recent Israeli military airstrikes across the Gaza Strip killed seven people, including a child sheltering inside a closed UN facility.",
+      "headline": "US Approves Missile Warning System Sale to Saudi Arabia",
+      "brief": "The United States government has approved a prospective military sale to Saudi Arabia, featuring advanced ballistic missile warning components and robust satellite communications systems.",
       "category": "world",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 22, 2026 | BBC News"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
+      "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "Bus Accident in Delhi Leaves Six Dead",
-      "brief": "A transport corporation bus ran over pedestrians in South Delhi's Sangam Vihar area, resulting in six fatalities and leaving thirty others seriously injured.",
-      "category": "general",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/india/dtc-bus-runs-over-several-people-in-delhis-sangam-vihar-injured-rushed-to-aiims/articleshow/136916262.cms",
-      "dateLocation": "Dec 22, 2026 | Economic Times"
+      "headline": "Parliament Winter Session Passes NCT 2026 Amendment Bill",
+      "brief": "The Indian Parliament successfully passed the NCT 2026 Bill during its ongoing Winter Session, addressing critical governance structures in the National Capital Territory amid heavy legislative debate.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+      "dateLocation": "2026-12-22 | The Hindu"
     },
     {
-      "headline": "Rare Classical Mosaic Unearthed in Greece",
-      "brief": "Greek culture authorities announced the discovery of a large, remarkably well-preserved mosaic dating back to the Classical era at a historical school site.",
+      "headline": "Azim Premji Awarded 2026 Indira Gandhi Peace Prize",
+      "brief": "Renowned philanthropist and business icon Azim Premji has been honored with the prestigious 2026 Indira Gandhi Peace Prize in recognition of his extensive philanthropic efforts and nation-building contributions.",
+      "category": "politics",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/india/azim-premji-wins-2026-indira-gandhi-peace-prize-for-philanthropy-and-nation-building/articleshow/136951816.cms",
+      "dateLocation": "2026-12-22 | The Economic Times"
+    },
+    {
+      "headline": "Barrick Invokes Force Majeure at Pakistan Mine After Attack",
+      "brief": "Barrick Gold has formally invoked force majeure at its major development project in Pakistan following a disruptive militant attack that forced an immediate suspension of operational activities.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFZYdnEzX2NOZzVzSko3NE9NZEFybGN1T1hBQldnbEFFN0Fzdl9mbDNQYjNFelA2YmQtZ1FXSWVtUkllTkktODlnUTVBTmlQYWdZSWZpWU1ZVUU4VEhVZEhuODJYZjlxZDFIdVhTd3FWclNRRUtRS0Zqbmt3MS1qUGdad2xtYVgyRjUwanExdEc1d1pJdWVXY2Rxd0NlY2JmNlFjXy1CSEFLcnVVS2cwbl9qVmhRZ2tPUFA4MjRn?oc=5",
+      "dateLocation": "2026-12-22 | Reuters"
+    },
+    {
+      "headline": "CtrlS and Yotta Secure Over $500 Million in Data Center Loans",
+      "brief": "Indian Bank has provided a combined financial package exceeding $500 million in debt financing to prominent data center operators CtrlS Datacenters and Yotta Data Services to expand infrastructure.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/ctrls-yotta-raise-over-500-million-data-center-loans-11797931307342.html",
+      "dateLocation": "2026-12-22 | LiveMint"
+    },
+    {
+      "headline": "Five Rare Conditions Added to National Policy for Rare Diseases",
+      "brief": "India's Ministry of Health has expanded the National Policy for Rare Diseases to include five additional conditions, bringing the total to 68 covered diseases with financial aid up to ₹50 lakh.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece",
+      "dateLocation": "2026-12-22 | The Hindu"
+    },
+    {
+      "headline": "Teen Sensation Vaibhav Sooryavanshi Makes India T20I Home Debut",
+      "brief": "Fifteen-year-old batting sensation Vaibhav Sooryavanshi was named in India's playing XI for the opening T20I match against Sri Lanka in Rajkot, marking his long-awaited international home debut.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshis-india-wait-ends-teen-sensation-makes-home-debut-against-sri-lanka-in-rajkot/articleshow/136950694.cms",
+      "dateLocation": "2026-12-22 | Times of India"
+    },
+    {
+      "headline": "Grieving Families Clash With Police During India Mine Recovery",
+      "brief": "Desperate families clashed with local police as rescue and recovery operations at a collapsed coal mine in India entered their tenth consecutive day amid rising tensions and slow progress.",
       "category": "general",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "Dec 22, 2026 | BBC News"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5",
+      "dateLocation": "2026-12-22 | Reuters"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25562.55,
-      "change": -166,
-      "changePct": -0.6451976500813299
+      "level": 25465.2,
+      "change": -263.3999999999978,
+      "changePct": -1.023763438352642
     },
     {
       "name": "SENSEX",
-      "level": 83165.62,
-      "change": -488.77999999999884,
-      "changePct": -0.5842848672634061
+      "level": 82756.25,
+      "change": -898.1499999999942,
+      "changePct": -1.073643466452445
     },
     {
       "name": "USD/INR",
-      "level": 92.36,
-      "change": 0.06499999999999773,
-      "changePct": 0.07042635028982905
+      "level": 92.79,
+      "change": 0.4300000000000068,
+      "changePct": 0.4655695106106614
     },
     {
       "name": "GOLD",
-      "level": 3644.2,
-      "change": 8.299999999999727,
-      "changePct": 0.2282791055859547
+      "level": 3591.3,
+      "change": -44.59999999999991,
+      "changePct": -1.2266563986908305
     },
     {
       "name": "SILVER",
-      "level": 42.45,
-      "change": 0.14400000000000546,
-      "changePct": 0.3403772514537074
+      "level": 41.055,
+      "change": -1.2509999999999977,
+      "changePct": -2.957027372003966
     },
     {
       "name": "BRENT",
-      "level": 88.71,
-      "change": 0.11999999999999034,
-      "changePct": 0.13545546901455055
+      "level": 91.53,
+      "change": 2.9399999999999977,
+      "changePct": 3.3186589908567528
     },
     {
       "name": "FTSE 100",
-      "level": 10753.45,
-      "change": 68.61000000000058,
-      "changePct": 0.6421247299912828
+      "level": 10773.38,
+      "change": 88.57999999999993,
+      "changePct": 0.8290281521413592
     },
     {
       "name": "NIKKEI 225",
-      "level": 61438.76,
-      "change": 956.4100000000035,
-      "changePct": 1.5813042978654162
+      "level": 61013.6,
+      "change": -425.1600000000035,
+      "changePct": -0.6920061537700362
     },
     {
       "name": "S&P 500",
@@ -177,15 +156,15 @@
     },
     {
       "name": "BTC",
-      "level": 44964.57,
-      "change": -1440.9700000000012,
-      "changePct": -3.105168046746145
+      "level": 45168.06,
+      "change": 184.34500000000116,
+      "changePct": 0.4098038590187609
     },
     {
       "name": "ETH",
-      "level": 1484.85,
-      "change": -55.35360000000014,
-      "changePct": -3.593914466892568
+      "level": 1465.2,
+      "change": -20.451099999999997,
+      "changePct": -1.3765748902955743
     }
   ]
 }
