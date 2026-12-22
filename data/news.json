@@ -1,96 +1,110 @@
 {
-  "lastUpdated": "2026-12-22T13:27:09.252Z",
+  "lastUpdated": "2026-12-22T22:43:16.799Z",
   "articles": [
     {
-      "headline": "WhatsApp Faces India Antitrust Probe Over Rival AI Blocking",
-      "brief": "India's antitrust watchdog has launched an investigation into WhatsApp, alleging Meta abused its market dominance by blocking rival AI agents on the messaging platform while simultaneously promoting its own Muse assistant.",
+      "headline": "WhatsApp Faces India Antitrust Scrutiny Over AI Agents",
+      "brief": "Reuters reports that WhatsApp is facing antitrust scrutiny in India over allegations of blocking rival AI agents from its platform, potentially sparking broader regulatory challenges for tech giants in the region.",
       "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxFZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
       "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "India Summarily Summons Meta Over Facebook and Instagram Takedowns",
-      "brief": "India’s Ministry of Electronics and Information Technology has summoned Meta executives to provide official explanations regarding the sweeping takedowns and blocking of posts across Facebook and Instagram.",
-      "category": "technology",
-      "sourceUrl": "https://www.livemint.com/news/india/indian-government-summons-meta-over-takedowns-of-posts-on-facebook-instagram-11797936932995.html",
-      "dateLocation": "2026-12-22 | MeitY"
+      "headline": "Intel Secures $22 Billion in China AI Chip Commitments",
+      "brief": "Intel has landed up to $22 billion in purchase commitments from Chinese tech giants like ByteDance and Alibaba. This windfall follows strict US export curbs that have severely disrupted Nvidia's shipments into China, changing the semiconductor landscape.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/world/intel-wins-22-billion-in-china-ai-chip-commitments-how-nvidia-s-loss-is-turning-into-its-rival-s-gain-explained-11797958805500.html",
+      "dateLocation": "2026-12-22 | Livemint"
     },
     {
-      "headline": "Gold Extends Losses Ahead of US Inflation Data Release",
-      "brief": "Gold prices continued to retreat as the US dollar strengthened ahead of crucial inflation figures that are expected to guide the Federal Reserve's upcoming monetary policy decisions.",
+      "headline": "SpaceX Achieves Historic Double Catch of Starship and Booster",
+      "brief": "SpaceX has successfully executed a first-of-its-kind double catch of both the Starship spacecraft and its heavy booster, marking a massive engineering leap in reusable rocket technology and space exploration history.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/spacex-makes-rocket-history-with-first-ever-double-catch-of-starship-and-booster/articleshow/136962717.cms",
+      "dateLocation": "2026-12-22 | Times of India"
+    },
+    {
+      "headline": "Gold Hits Three-Week Low as Inflation Fears Lift Yields",
+      "brief": "Gold prices dropped to a more than three-week low as energy-driven inflation fears pushed treasury yields past five percent, dampening the appeal of non-yielding safe-haven assets across global markets.",
       "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
       "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "Indian Rupee Registers Worst Drop in Three Weeks",
-      "brief": "The Indian rupee logged its steepest daily decline in nearly three weeks, under heavy pressure from persistent foreign capital outflows and a surging US dollar in currency markets.",
+      "headline": "Global Stock Markets Lose $500 Billion on Chip Restrictions",
+      "brief": "US stock markets plummeted, wiping out $500 billion amid sharp tumbles in tech heavyweights like Nvidia, AMD, and Intel following aggressive export restrictions on chip shipments to China and mounting economic worries.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/world/business/500-billion-wiped-out-from-us-stock-market-today-why-are-nasdaq-dow-and-sp-500-falling-today-nvidia-amd-sandisk-and-intel-shares-tumble-after-china-chip-export-curbs-is-the-santa-claus-rally-now-at-risk/articleshow/136958465.cms",
+      "dateLocation": "2026-12-22 | Economic Times"
+    },
+    {
+      "headline": "Indian Shares Slip to One-Month Lows on Financial Losses",
+      "brief": "Indian equity markets dipped to one-month lows led by heavy losses in financial stocks. Meanwhile, Brent crude oil climbed above $91 per barrel amidst escalating geopolitical tensions in the Middle East.",
       "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aH0SWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5",
       "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "UN Security Council Recommends Caretaker Leader After Deadlock",
-      "brief": "Following weeks of political deadlock, the UN Security Council has successfully recommended an internal figure to serve as a caretaker leader to oversee stability and future transition.",
+      "headline": "Government Summons Meta Over AI Content Filtering Issues",
+      "brief": "India's Ministry of Electronics and Information Technology has summoned Meta executives for the second time in nine months, expressing deep dissatisfaction over inadequate AI content-filtering algorithms and the takedown of posts.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/dissatisfied-over-ai-filtering-meity-summons-meta-to-explain-algo-11797949334085.html",
+      "dateLocation": "2026-12-22 | Livemint"
+    },
+    {
+      "headline": "India Eases E-Visa Regime for Chinese Business Travelers",
+      "brief": "In a significant policy shift after six years, the Indian government has moved to ease the e-visa regime for Chinese business travelers, aiming to streamline economic engagement and bilateral commercial exchanges.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/6-years-on-government-eases-e-visa-regime-for-chinese-business-travellers/articleshow/136963173.cms",
+      "dateLocation": "2026-12-22 | Times of India"
+    },
+    {
+      "headline": "Oil Prices Jump Three Percent on Middle East Escalation",
+      "brief": "Crude oil prices surged by over three percent following reports of intensifying military attacks across the Middle East, raising fresh global concerns regarding energy supply disruptions and inflation pressures.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+      "dateLocation": "2026-12-22 | Reuters"
+    },
+    {
+      "headline": "UN Security Council Recommends Caretaker Leader Amid Deadlock",
+      "brief": "Following months of institutional deadlock, the UN Security Council has recommended a seasoned political insider to step in as caretaker leader to oversee transitional governance and restore administrative stability.",
       "category": "world",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
       "dateLocation": "2026-12-22 | Reuters"
     },
     {
-      "headline": "US Approves Missile Warning System Sale to Saudi Arabia",
-      "brief": "The United States government has approved a prospective military sale to Saudi Arabia, featuring advanced ballistic missile warning components and robust satellite communications systems.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
-      "dateLocation": "2026-12-22 | Reuters"
-    },
-    {
-      "headline": "Parliament Winter Session Passes NCT 2026 Amendment Bill",
-      "brief": "The Indian Parliament successfully passed the NCT 2026 Bill during its ongoing Winter Session, addressing critical governance structures in the National Capital Territory amid heavy legislative debate.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-      "dateLocation": "2026-12-22 | The Hindu"
-    },
-    {
-      "headline": "Azim Premji Awarded 2026 Indira Gandhi Peace Prize",
-      "brief": "Renowned philanthropist and business icon Azim Premji has been honored with the prestigious 2026 Indira Gandhi Peace Prize in recognition of his extensive philanthropic efforts and nation-building contributions.",
-      "category": "politics",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/india/azim-premji-wins-2026-indira-gandhi-peace-prize-for-philanthropy-and-nation-building/articleshow/136951816.cms",
-      "dateLocation": "2026-12-22 | The Economic Times"
-    },
-    {
-      "headline": "Barrick Invokes Force Majeure at Pakistan Mine After Attack",
-      "brief": "Barrick Gold has formally invoked force majeure at its major development project in Pakistan following a disruptive militant attack that forced an immediate suspension of operational activities.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFZYdnEzX2NOZzVzSko3NE9NZEFybGN1T1hBQldnbEFFN0Fzdl9mbDNQYjNFelA2YmQtZ1FXSWVtUkllTkktODlnUTVBTmlQYWdZSWZpWU1ZVUU4VEhVZEhuODJYZjlxZDFIdVhTd3FWclNRRUtRS0Zqbmt3MS1qUGdad2xtYVgyRjUwanExdEc1d1pJdWVXY2Rxd0NlY2JmNlFjXy1CSEFLcnVVS2cwbl9qVmhRZ2tPUFA4MjRn?oc=5",
-      "dateLocation": "2026-12-22 | Reuters"
-    },
-    {
-      "headline": "CtrlS and Yotta Secure Over $500 Million in Data Center Loans",
-      "brief": "Indian Bank has provided a combined financial package exceeding $500 million in debt financing to prominent data center operators CtrlS Datacenters and Yotta Data Services to expand infrastructure.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/ctrls-yotta-raise-over-500-million-data-center-loans-11797931307342.html",
-      "dateLocation": "2026-12-22 | LiveMint"
-    },
-    {
-      "headline": "Five Rare Conditions Added to National Policy for Rare Diseases",
-      "brief": "India's Ministry of Health has expanded the National Policy for Rare Diseases to include five additional conditions, bringing the total to 68 covered diseases with financial aid up to ₹50 lakh.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece",
-      "dateLocation": "2026-12-22 | The Hindu"
-    },
-    {
-      "headline": "Teen Sensation Vaibhav Sooryavanshi Makes India T20I Home Debut",
-      "brief": "Fifteen-year-old batting sensation Vaibhav Sooryavanshi was named in India's playing XI for the opening T20I match against Sri Lanka in Rajkot, marking his long-awaited international home debut.",
+      "headline": "India Beat Sri Lanka by Five Wickets in First T20I",
+      "brief": "Team India secured a comfortable five-wicket victory over Sri Lanka in the opening T20I encounter, successfully chasing down a target of 169 with twenty-one balls to spare.",
       "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshis-india-wait-ends-teen-sensation-makes-home-debut-against-sri-lanka-in-rajkot/articleshow/136950694.cms",
-      "dateLocation": "2026-12-22 | Times of India"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-five-wickets-in-first-t20i-chase-down-169-with-21-balls-to-spare/articleshow/136959697.cms",
+      "dateLocation": "2026-12-22 | Economic Times"
     },
     {
-      "headline": "Grieving Families Clash With Police During India Mine Recovery",
-      "brief": "Desperate families clashed with local police as rescue and recovery operations at a collapsed coal mine in India entered their tenth consecutive day amid rising tensions and slow progress.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5",
+      "headline": "Maradona's Doctor Found Guilty on Homicide Charges",
+      "brief": "An Argentine court has found a physician of football legend Diego Maradona guilty of homicide, sentencing him to 10 years in prison over negligence leading up to the superstar's death in 2020.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/maradonas-doctor-found-guilty-on-homicide-charge-judge-rules-11797965311719.html",
+      "dateLocation": "2026-12-22 | Livemint"
+    },
+    {
+      "headline": "AstraZeneca Scraps Cancer Drug While Lupus Drug Succeeds",
+      "brief": "Pharmaceutical giant AstraZeneca has officially scrapped an experimental cancer drug program following poor trial results, though it received a welcome boost after its novel lupus drug successfully met trial endpoints.",
+      "category": "health",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdVUGpsTUF4VEhXenVsbWNoUk5EcUZHa2pIcnhuekhQQzZCallLYW1MOGVtQ0pTNXJXNFBhZ0N3MWwxckdxYjRYazlkN1RkMVh1RS04VDZRck84QWduaFJwTXk5TkphbVdZYkZPcEgyNWthZ1lzZkpWQWkxT0lVem9hT2hTSEtpb2RhMGlmdEdWSHRLRzhCVmxSMFlyN2UzOWRPamc2R1o4cHFTeDRMbDBqMjhQcl9yU3pMeTM0b24weEsxaVFn?oc=5",
       "dateLocation": "2026-12-22 | Reuters"
+    },
+    {
+      "headline": "Delhi High Court Flags Endemic Sexual Harassment on Metro",
+      "brief": "The Delhi High Court has stated that sexual harassment of female commuters on city metro networks has become endemic, calling for stricter surveillance, dedicated security interventions, and systemic safety reforms.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/cities/Delhi/sexual-harassment-of-female-commuters-on-metro-endemic-says-delhi-high-court/article71845043.ece",
+      "dateLocation": "2026-12-22 | The Hindu"
+    },
+    {
+      "headline": "MEA Reports 325 Indians Joined Russian Army, 63 Killed",
+      "brief": "India's Ministry of External Affairs has confirmed that 325 Indian nationals joined the Russian military, out of which 140 have been discharged and released, while tragic casualties include 63 individuals killed in action.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/325-indians-joined-russian-army-140-released-63-killed-says-mea/articleshow/136964005.cms",
+      "dateLocation": "2026-12-22 | Times of India"
     }
   ],
   "markets": [
@@ -108,33 +122,33 @@
     },
     {
       "name": "USD/INR",
-      "level": 92.79,
-      "change": 0.4300000000000068,
-      "changePct": 0.4655695106106614
+      "level": 92.78,
+      "change": 0.4200000000000017,
+      "changePct": 0.4547423126894778
     },
     {
       "name": "GOLD",
-      "level": 3591.3,
-      "change": -44.59999999999991,
-      "changePct": -1.2266563986908305
+      "level": 3615.8,
+      "change": -20.09999999999991,
+      "changePct": -0.5528204846117855
     },
     {
       "name": "SILVER",
-      "level": 41.055,
-      "change": -1.2509999999999977,
-      "changePct": -2.957027372003966
+      "level": 41.76,
+      "change": -0.5459999999999994,
+      "changePct": -1.2905970784285903
     },
     {
       "name": "BRENT",
-      "level": 91.53,
-      "change": 2.9399999999999977,
-      "changePct": 3.3186589908567528
+      "level": 91.52,
+      "change": 2.9299999999999926,
+      "changePct": 3.307371035105534
     },
     {
       "name": "FTSE 100",
-      "level": 10773.38,
-      "change": 88.57999999999993,
-      "changePct": 0.8290281521413592
+      "level": 10802.32,
+      "change": 117.52000000000044,
+      "changePct": 1.0998802036537927
     },
     {
       "name": "NIKKEI 225",
@@ -144,27 +158,27 @@
     },
     {
       "name": "S&P 500",
-      "level": 7349.16,
-      "change": 47.82999999999993,
-      "changePct": 0.6550861281437755
+      "level": 7318.07,
+      "change": -31.090000000000146,
+      "changePct": -0.4230415448840431
     },
     {
       "name": "NASDAQ",
-      "level": 25017.283,
-      "change": 129.10299999999916,
-      "changePct": 0.5187321853184892
+      "level": 24745.98,
+      "change": -271.3029999999999,
+      "changePct": -1.0844622895300016
     },
     {
       "name": "BTC",
-      "level": 45168.06,
-      "change": 184.34500000000116,
-      "changePct": 0.4098038590187609
+      "level": 48310.02,
+      "change": 3326.3050000000003,
+      "changePct": 7.394464863562293
     },
     {
       "name": "ETH",
-      "level": 1465.2,
-      "change": -20.451099999999997,
-      "changePct": -1.3765748902955743
+      "level": 1550.7,
+      "change": 65.0489,
+      "changePct": 4.378477557752288
     }
   ]
 }
