@@ -1,110 +1,117 @@
 {
-  "lastUpdated": "2026-12-21T14:10:18.259Z",
+  "lastUpdated": "2026-12-22T00:01:27.293Z",
   "articles": [
     {
-      "headline": "India Coal Mine Rescue Reaches Final Phase Amid Tensions",
-      "brief": "Desperate families clashed with police as rescue operations for trapped workers at an Indian coal mine entered a critical final phase on the ninth day.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbllHM01WNXBlLWhUUzlGbm5ySG9sT2c1WEdfOG5MZTFTQlNHaVdPZFJRUVdwY0VTOVhyM2FrUTItS21pcGZfSC1PUEZ4ZjA0WGY0R1VWMmw5X2ZVVEpHU0JKRl9hdVd2Mmc4cmk2MmlseF9PVlg5SzFHVUE2SXVaV1k2ZGlCTUttS0dFZ1g4cGFEam4wX1dLR0ZTZVRzYU9NajdhRDE0cFZNUm8yY1E?oc=5",
-      "dateLocation": "2026-12-21 | India"
-    },
-    {
-      "headline": "Strait of Hormuz Vessels Struck by Projectiles",
-      "brief": "The UK Maritime Trade Operations reported that two vessels were struck by projectiles in the volatile Strait of Hormuz, raising regional security concerns.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
-      "dateLocation": "2026-12-21 | Strait of Hormuz"
-    },
-    {
-      "headline": "China Holds Lending Benchmarks for 19th Month",
-      "brief": "China maintained its benchmark lending rates unchanged for the 19th consecutive month, signaling a cautious approach to monetary policy amid economic headwinds.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
-      "dateLocation": "2026-12-21 | Beijing"
-    },
-    {
-      "headline": "OMCs Lose Rs 88,153 Crore on Petrol and Diesel",
-      "brief": "State-owned oil marketing companies absorbed significant losses of over Rs 88,000 crore on retail fuel sales during an eight-month period, according to government data.",
-      "category": "finance",
-      "sourceUrl": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece",
-      "dateLocation": "2026-12-21 | New Delhi"
-    },
-    {
-      "headline": "US Senate Stalls Trump Defense Plan and Extends Spy Powers",
-      "brief": "In major legislative decisions, the US Senate stalled a massive defense spending plan while controversial government surveillance powers were extended.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/us-news/two-major-us-senate-decisions-trumps-1-15-trillion-defence-spending-plan-stalled-controversial-spy-powers-extended-11797849079050.html",
-      "dateLocation": "2026-12-21 | Washington"
-    },
-    {
-      "headline": "Centre Tables Three GST Bills to Streamline Refunds",
-      "brief": "The central government introduced three GST amendment bills aimed at accelerating tax refunds, removing arrest powers, and rationalizing input tax credit rules.",
-      "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/india/gst-amendment-bills-2026-central-gst-amendment-bill-11797853345223.html",
-      "dateLocation": "2026-12-21 | New Delhi"
-    },
-    {
-      "headline": "Beijing Issues Warning Ahead of US AI Chip Export Vote",
-      "brief": "China warned of resolute countermeasures as US lawmakers prepared to vote on stringent new laws restricting access to advanced artificial intelligence chips.",
+      "headline": "SpaceX Successfully Catches Starship Booster",
+      "brief": "SpaceX successfully executed a test flight of its Starship rocket, achieving a monumental milestone by catching the booster back at the launchpad after a previous leak forced a delay.",
       "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/as-us-gets-ready-to-vote-today-on-new-laws-to-restrict-chinas-access-to-advanced-ai-chips-beijings-foreign-ministry-issues-a-warning-says-we-will-take-resolute-measures-to-firmly-/articleshow/136923702.cms",
-      "dateLocation": "2026-12-21 | Beijing"
+      "sourceUrl": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+      "dateLocation": "Dec 22, 2026 | The Hindu"
     },
     {
-      "headline": "NCPCR Proposes Strict Safety Rules for Children on Social Media",
-      "brief": "New regulatory guidelines propose banning infinite scrolling, limiting personalized ads, and restricting stranger interactions to protect minors online.",
+      "headline": "US Congress Passes AI Chip Export Restrictions",
+      "brief": "Lawmakers have approved new legislation to tighten curbs on advanced AI chips and equipment exports to China, addressing growing national security and technological edge concerns.",
       "category": "technology",
-      "sourceUrl": "https://www.livemint.com/news/india/no-infinite-scrolling-limits-on-ads-and-stranger-chats-how-ncpcr-plans-to-make-social-media-safer-for-children-11797855177192.html",
-      "dateLocation": "2026-12-21 | New Delhi"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 22, 2026 | BBC News"
     },
     {
-      "headline": "DGCA Flags 46 Findings in SpiceJet Safety Audits",
-      "brief": "India's aviation regulator uncovered 46 safety findings during comprehensive audits of SpiceJet amidst the airline's ongoing financial struggles.",
+      "headline": "US Stock Market Rallies Ahead of Christmas",
+      "brief": "Wall Street indices rose significantly before the holiday break, led by a four percent jump in Alphabet shares and strong rebounds in other major tech stocks.",
+      "category": "finance",
+      "sourceUrl": "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms",
+      "dateLocation": "Dec 22, 2026 | Economic Times"
+    },
+    {
+      "headline": "Mumbai Police Freeze Assets Worth ₹4.51 Crore",
+      "brief": "Authorities in Mumbai seized properties, bank deposits, and cash totaling over ₹4.51 crore across multiple cities in an ongoing major drug trafficking investigation.",
+      "category": "finance",
+      "sourceUrl": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece",
+      "dateLocation": "Dec 22, 2026 | The Hindu"
+    },
+    {
+      "headline": "Security Council Picks Catherine Pollard Interim UN Chief",
+      "brief": "The UN Security Council recommended senior official Catherine Pollard to serve as interim Secretary-General for two months following an ongoing leadership logjam.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+      "dateLocation": "Dec 22, 2026 | The Hindu"
+    },
+    {
+      "headline": "Prime Minister Modi Highlights Economic Growth",
+      "brief": "Addressing Parliament's winter session, Prime Minister Narendra Modi urged lawmakers to debate critical trade agreements and the women's reservation bill amid strong economic indicators.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/pm-talks-of-twin-miracles-takes-a-jibe-at-naraz-fufas/articleshow/136933244.cms",
+      "dateLocation": "Dec 22, 2026 | Times of India"
+    },
+    {
+      "headline": "Centre Bars Foreigners and OCI Holders From Agitations",
+      "brief": "The Indian government has tightened immigration regulations, officially barring foreign nationals and OCI cardholders from participating in local protests and political agitations.",
       "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/dgca-flags-46-findings-in-spicejet-audits-amid-financial-crisis-flight-suspension/articleshow/136923462.cms",
-      "dateLocation": "2026-12-21 | New Delhi"
+      "sourceUrl": "https://economictimes.indiatimes.com/nri/latest-updates/centre-tightens-immigration-rules-after-imran-khan-protest-row-bars-foreigners-oci-cardholders-from-agitations/articleshow/136928824.cms",
+      "dateLocation": "Dec 22, 2026 | Economic Times"
     },
     {
-      "headline": "Puma Faces Turnaround Hurdles and Cost Cut Pressures",
-      "brief": "Ongoing turnaround challenges at Puma have reignited speculation regarding deeper cost-cutting measures and the need for additional investor backing.",
+      "headline": "SpiceJet in Talks with Investors to Avoid Shutdown",
+      "brief": "SpiceJet Chairman Ajay Singh reassured employees that the airline is not shutting down and is currently engaged in advanced discussions with three potential investors.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzllY3AxMUg2dXYwMVlRMmh4Q1hlanVKRWVxU1R4dHVuX1FQR1plME5tak02MTVBU0Q1dmZuTEdIZkhVTS1RQ25YRkZ6LWlUOUZIOVVWLThNQmxpWWVJbWwzdWtwUzYzNXprMWQ2aEtXVkgwY0UzdnQ5ckMwRVNpOGdLYm5FVFc4cFNURGdLZUpGYVoxZWV5Zml3WU5TTlFCdmRBQThUb205QXFCclVoZ3F4bU1TNWZuSTRqcGg2VmN3YURWUmc?oc=5",
-      "dateLocation": "2026-12-21 | Frankfurt"
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-not-shutting-down-in-advanced-talks-with-3-investors-chairman-ajay-singh-tells-employees/articleshow/136923041.cms",
+      "dateLocation": "Dec 22, 2026 | Economic Times"
     },
     {
-      "headline": "Mitchell Starc Ruled Out of Boxing Day Test",
-      "brief": "Australia suffered a major setback ahead of the Boxing Day Test as fast bowler Mitchell Starc was ruled out due to a hamstring strain.",
+      "headline": "Ben Stokes Appointed KKR Captain for IPL",
+      "brief": "Star all-rounder Ben Stokes has been named captain of Kolkata Knight Riders as the franchise looks toward securing its fourth Indian Premier League championship title.",
       "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/big-blow-for-australia-mitchell-starc-ruled-out-of-boxing-day-test-as-injury-crisis-deepens/articleshow/136921230.cms",
-      "dateLocation": "2026-12-21 | Melbourne"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/korbo-lorbo-jeetbo-ben-stokes-to-captain-kkr-eyes-fourth-ipl-crown/articleshow/136925563.cms",
+      "dateLocation": "Dec 22, 2026 | Economic Times"
     },
     {
-      "headline": "Shreyas Iyer Addresses ODI Form and Future Selection",
-      "brief": "Indian cricketer Shreyas Iyer spoke out regarding his recent ODI omission, stating he remains focused on seizing future opportunities across formats.",
+      "headline": "Man City Premier League Appeal Hearing Concludes",
+      "brief": "Manchester City's legal appeal against an independent commission's verdict regarding financial regulation breaches has concluded, with a final outcome expected in January.",
       "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/it-must-be-crucial-for-you-for-me-shreyas-iyer-hits-back-over-odi-form-sri-lanka-series/articleshow/136923997.cms",
-      "dateLocation": "2026-12-21 | Mumbai"
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 22, 2026 | BBC Sport"
     },
     {
-      "headline": "Novartis Drug Ianalumab Misses Primary Goal in Late Trial",
-      "brief": "Novartis announced that its late-stage clinical trial for the drug ianalumab failed to achieve its primary objective, dealing a setback to its pipeline.",
+      "headline": "Assam Reviews COVID Compensation Claims",
+      "brief": "The Assam government has initiated a fresh review covering 28 COVID-19 compensation cases following a widespread social media appeal by a deceased employee's daughter.",
       "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNenVMMy1xQWFjMVNNend1TVh0UHlyckl5dVJtdE16Vkl5ZG1GdnByMGxNelpNVkI0ZUt6NklQRkZGcUZrbExLNERvYUI2b1RPY0RwQ0lwNmF2S3JWQXAzWVFIQl9qRWIwWFZuamFVMmpIeUdrTDRNVEFpYmFqTmNUajcxWTcxU1BFN3dpbWxFRDllb2FWVkZXd2tPWEpBdTBGa2R5Z3J1WEFRaVFiUmdjdkVjY1Y0NGxuQkF5bzVreGdwMUJoYURZYg?oc=5",
-      "dateLocation": "2026-12-21 | Basel"
+      "sourceUrl": "https://www.thehindu.com/news/national/assam/assam-initiates-fresh-review-of-28-covid-compensation-cases/article71841767.ece",
+      "dateLocation": "Dec 22, 2026 | The Hindu"
     },
     {
-      "headline": "Delhi Bus Crash Leaves Eight Dead and 35 Injured",
-      "brief": "A runaway electric bus in Sangam Vihar struck multiple pedestrians and vehicles, resulting in eight deaths and dozens of injuries before crashing.",
-      "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/delhi/rammed-into-everything-that-came-in-its-way-father-searches-for-missing-son-with-photograph-as-crushed-vehicles-and-bloodied-road-paint-grim-picture-at-sangam-vihar-dtc-bus-crash-site/articleshow/136922239.cms",
-      "dateLocation": "2026-12-21 | New Delhi"
+      "headline": "Global Drug Companies Prepare for Expanded India R&D",
+      "brief": "International pharmaceutical firms are ready to invest heavily in Indian research and development, provided authorities offer clearer frameworks concerning intellectual property rights.",
+      "category": "health",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi/articleshow/136932598.cms",
+      "dateLocation": "Dec 22, 2026 | Economic Times"
     },
     {
-      "headline": "Government Warns Against Fake WhatsApp Wedding APK Scam",
-      "brief": "Authorities issued a cyber security warning regarding malicious Android application files disguised as wedding invitations circulating on messaging platforms.",
+      "headline": "Severe Winter Storm Threatens US Holiday Travel",
+      "brief": "A powerful winter weather system is forecast to sweep across the central and eastern United States, threatening severe transportation delays during peak holiday travel days.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/us-news/winter-storm-threatens-us-holiday-travel-starting-tuesday-11797881769778.html",
+      "dateLocation": "Dec 22, 2026 | Livemint"
+    },
+    {
+      "headline": "Israeli Strikes in Gaza Kill Seven Civilians",
+      "brief": "Local health officials reported that recent Israeli military airstrikes across the Gaza Strip killed seven people, including a child sheltering inside a closed UN facility.",
+      "category": "world",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 22, 2026 | BBC News"
+    },
+    {
+      "headline": "Bus Accident in Delhi Leaves Six Dead",
+      "brief": "A transport corporation bus ran over pedestrians in South Delhi's Sangam Vihar area, resulting in six fatalities and leaving thirty others seriously injured.",
       "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/whatsapp-wedding-invite-could-be-a-cyber-trap-govt-warns-users-about-fake-apk-files-heres-how-to-protect-yourself-11797853894370.html",
-      "dateLocation": "2026-12-21 | New Delhi"
+      "sourceUrl": "https://economictimes.indiatimes.com/news/india/dtc-bus-runs-over-several-people-in-delhis-sangam-vihar-injured-rushed-to-aiims/articleshow/136916262.cms",
+      "dateLocation": "Dec 22, 2026 | Economic Times"
+    },
+    {
+      "headline": "Rare Classical Mosaic Unearthed in Greece",
+      "brief": "Greek culture authorities announced the discovery of a large, remarkably well-preserved mosaic dating back to the Classical era at a historical school site.",
+      "category": "general",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "Dec 22, 2026 | BBC News"
     }
   ],
   "markets": [
@@ -128,27 +135,27 @@
     },
     {
       "name": "GOLD",
-      "level": 3646.6,
-      "change": -31.300000000000182,
-      "changePct": -0.8510291198781963
+      "level": 3644.2,
+      "change": 8.299999999999727,
+      "changePct": 0.2282791055859547
     },
     {
       "name": "SILVER",
-      "level": 42.685,
-      "change": -0.4540000000000006,
-      "changePct": -1.052411970606645
+      "level": 42.45,
+      "change": 0.14400000000000546,
+      "changePct": 0.3403772514537074
     },
     {
       "name": "BRENT",
-      "level": 88.55,
-      "change": 0.75,
-      "changePct": 0.8542141230068337
+      "level": 88.71,
+      "change": 0.11999999999999034,
+      "changePct": 0.13545546901455055
     },
     {
       "name": "FTSE 100",
-      "level": 10717.17,
-      "change": 32.32999999999993,
-      "changePct": 0.30257823233665576
+      "level": 10753.45,
+      "change": 68.61000000000058,
+      "changePct": 0.6421247299912828
     },
     {
       "name": "NIKKEI 225",
@@ -158,27 +165,27 @@
     },
     {
       "name": "S&P 500",
-      "level": 7301.33,
-      "change": 104.72999999999956,
-      "changePct": 1.4552705444237495
+      "level": 7349.16,
+      "change": 47.82999999999993,
+      "changePct": 0.6550861281437755
     },
     {
       "name": "NASDAQ",
-      "level": 24888.18,
-      "change": 467.97999999999956,
-      "changePct": 1.9163643213405277
+      "level": 25017.283,
+      "change": 129.10299999999916,
+      "changePct": 0.5187321853184892
     },
     {
       "name": "BTC",
-      "level": 45071.2,
-      "change": -1334.3400000000038,
-      "changePct": -2.875389447035858
+      "level": 44964.57,
+      "change": -1440.9700000000012,
+      "changePct": -3.105168046746145
     },
     {
       "name": "ETH",
-      "level": 1485.34,
-      "change": -54.86360000000013,
-      "changePct": -3.5621004911298826
+      "level": 1484.85,
+      "change": -55.35360000000014,
+      "changePct": -3.593914466892568
     }
   ]
 }
