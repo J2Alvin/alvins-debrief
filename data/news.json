@@ -1,148 +1,141 @@
 {
-  "lastUpdated": "2026-12-22T22:43:16.799Z",
+  "lastUpdated": "2026-12-23T04:43:04.217Z",
   "articles": [
     {
-      "headline": "WhatsApp Faces India Antitrust Scrutiny Over AI Agents",
-      "brief": "Reuters reports that WhatsApp is facing antitrust scrutiny in India over allegations of blocking rival AI agents from its platform, potentially sparking broader regulatory challenges for tech giants in the region.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
-      "dateLocation": "2026-12-22 | Reuters"
+      "headline": "Bitcoin Surges 6% to Reach $47,580",
+      "brief": "Cryptocurrency markets saw a notable upward movement as Bitcoin climbed 6% to trade at $47,580, driven by shifting market sentiments and broader macroeconomic factors impacting digital assets.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnprUUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
+      "dateLocation": "Current | Reuters"
     },
     {
-      "headline": "Intel Secures $22 Billion in China AI Chip Commitments",
-      "brief": "Intel has landed up to $22 billion in purchase commitments from Chinese tech giants like ByteDance and Alibaba. This windfall follows strict US export curbs that have severely disrupted Nvidia's shipments into China, changing the semiconductor landscape.",
-      "category": "business",
-      "sourceUrl": "https://www.livemint.com/news/world/intel-wins-22-billion-in-china-ai-chip-commitments-how-nvidia-s-loss-is-turning-into-its-rival-s-gain-explained-11797958805500.html",
-      "dateLocation": "2026-12-22 | Livemint"
-    },
-    {
-      "headline": "SpaceX Achieves Historic Double Catch of Starship and Booster",
-      "brief": "SpaceX has successfully executed a first-of-its-kind double catch of both the Starship spacecraft and its heavy booster, marking a massive engineering leap in reusable rocket technology and space exploration history.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/spacex-makes-rocket-history-with-first-ever-double-catch-of-starship-and-booster/articleshow/136962717.cms",
-      "dateLocation": "2026-12-22 | Times of India"
-    },
-    {
-      "headline": "Gold Hits Three-Week Low as Inflation Fears Lift Yields",
-      "brief": "Gold prices dropped to a more than three-week low as energy-driven inflation fears pushed treasury yields past five percent, dampening the appeal of non-yielding safe-haven assets across global markets.",
+      "headline": "Gold Hits Three-Week Low Amid Inflation Fears",
+      "brief": "Gold prices dropped to a more than three-week low as energy-driven inflation fears pushed government bond yields higher, reducing the appeal of non-yielding bullion assets.",
       "category": "finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-      "dateLocation": "2026-12-22 | Reuters"
+      "dateLocation": "Current | Reuters"
     },
     {
-      "headline": "Global Stock Markets Lose $500 Billion on Chip Restrictions",
-      "brief": "US stock markets plummeted, wiping out $500 billion amid sharp tumbles in tech heavyweights like Nvidia, AMD, and Intel following aggressive export restrictions on chip shipments to China and mounting economic worries.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/world/business/500-billion-wiped-out-from-us-stock-market-today-why-are-nasdaq-dow-and-sp-500-falling-today-nvidia-amd-sandisk-and-intel-shares-tumble-after-china-chip-export-curbs-is-the-santa-claus-rally-now-at-risk/articleshow/136958465.cms",
-      "dateLocation": "2026-12-22 | Economic Times"
+      "headline": "WhatsApp Faces India Antitrust Scrutiny Over AI Agents",
+      "brief": "Messaging platform WhatsApp has encountered antitrust scrutiny in India regarding its alleged blocking of rival artificial intelligence agents on the service, raising competition concerns.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+      "dateLocation": "Current | Reuters"
     },
     {
-      "headline": "Indian Shares Slip to One-Month Lows on Financial Losses",
-      "brief": "Indian equity markets dipped to one-month lows led by heavy losses in financial stocks. Meanwhile, Brent crude oil climbed above $91 per barrel amidst escalating geopolitical tensions in the Middle East.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5",
-      "dateLocation": "2026-12-22 | Reuters"
+      "headline": "Intel Secures $22 Billion in China AI Chip Deals",
+      "brief": "Intel has clinched potential purchase commitments worth up to $22 billion from major Chinese technology firms, benefiting from US export curbs impacting rival manufacturer Nvidia.",
+      "category": "technology",
+      "sourceUrl": "https://www.livemint.com/news/world/intel-wins-22-billion-in-china-ai-chip-commitments-how-nvidia-s-loss-is-turning-into-its-rival-s-gain-explained-11797958805500.html",
+      "dateLocation": "Current | Livemint"
     },
     {
-      "headline": "Government Summons Meta Over AI Content Filtering Issues",
-      "brief": "India's Ministry of Electronics and Information Technology has summoned Meta executives for the second time in nine months, expressing deep dissatisfaction over inadequate AI content-filtering algorithms and the takedown of posts.",
+      "headline": "US Approves Saudi Ballistic Missile Warning Sale",
+      "brief": "The United States government has approved a prospective foreign military sale of a ballistic missile warning and satellite communications system to Saudi Arabia.",
       "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/dissatisfied-over-ai-filtering-meity-summons-meta-to-explain-algo-11797949334085.html",
-      "dateLocation": "2026-12-22 | Livemint"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
+      "dateLocation": "Current | Reuters"
     },
     {
-      "headline": "India Eases E-Visa Regime for Chinese Business Travelers",
-      "brief": "In a significant policy shift after six years, the Indian government has moved to ease the e-visa regime for Chinese business travelers, aiming to streamline economic engagement and bilateral commercial exchanges.",
+      "headline": "UN Security Council Recommends Caretaker Leader",
+      "brief": "Following a prolonged leadership deadlock and succession crisis, the UN Security Council has recommended an internal candidate to take over as caretaker leader.",
       "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/6-years-on-government-eases-e-visa-regime-for-chinese-business-travellers/articleshow/136963173.cms",
-      "dateLocation": "2026-12-22 | Times of India"
-    },
-    {
-      "headline": "Oil Prices Jump Three Percent on Middle East Escalation",
-      "brief": "Crude oil prices surged by over three percent following reports of intensifying military attacks across the Middle East, raising fresh global concerns regarding energy supply disruptions and inflation pressures.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-      "dateLocation": "2026-12-22 | Reuters"
-    },
-    {
-      "headline": "UN Security Council Recommends Caretaker Leader Amid Deadlock",
-      "brief": "Following months of institutional deadlock, the UN Security Council has recommended a seasoned political insider to step in as caretaker leader to oversee transitional governance and restore administrative stability.",
-      "category": "world",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
-      "dateLocation": "2026-12-22 | Reuters"
+      "dateLocation": "Current | Reuters"
     },
     {
-      "headline": "India Beat Sri Lanka by Five Wickets in First T20I",
-      "brief": "Team India secured a comfortable five-wicket victory over Sri Lanka in the opening T20I encounter, successfully chasing down a target of 169 with twenty-one balls to spare.",
+      "headline": "Oil Prices Rise Over 3% on Middle East Attacks",
+      "brief": "Crude oil prices surged by more than 3% amid escalating military attacks and security concerns across the Middle East, heightening worries over potential supply disruptions.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+      "dateLocation": "Current | Reuters"
+    },
+    {
+      "headline": "Nayara Energy Cuts Nationwide Fuel Prices",
+      "brief": "Private fuel retailer Nayara Energy announced a reduction in petrol and diesel prices nationwide, offering relief to motorists amidst fluctuating global energy markets.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/energy/oil-gas/nayara-energy-cuts-petrol-price-by-rs-5-diesel-by-rs-3/articleshow/136967642.cms",
+      "dateLocation": "Current | The Economic Times"
+    },
+    {
+      "headline": "Iran Vows Decisive Response After Attack in Iraq",
+      "brief": "Iran has promised a harsh and decisive response following an armed attack in neighboring Iraq, mounting further diplomatic and geopolitical tensions in the region.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/iran-vows-decisive-and-harsh-response-after-attack-in-iraq/article71847656.ece",
+      "dateLocation": "Current | The Hindu"
+    },
+    {
+      "headline": "Pakistan Airstrikes in Afghanistan Kill Twelve",
+      "brief": "At least twelve people were reported killed after military airstrikes attributed to Pakistan hit civilian residential areas inside Afghanistan, escalating cross-border friction.",
+      "category": "world",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/pakistan/12-killed-20-injured-as-pakistan-strikes-civilian-homes-in-afghanistan/articleshow/136968370.cms",
+      "dateLocation": "Current | The Times of India"
+    },
+    {
+      "headline": "India Announces Squad for Zimbabwe ODI Series",
+      "brief": "The Board of Control for Cricket in India has named Shreyas Iyer to captain the national squad for the upcoming three-match ODI series against Zimbabwe.",
       "category": "sports",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-five-wickets-in-first-t20i-chase-down-169-with-21-balls-to-spare/articleshow/136959697.cms",
-      "dateLocation": "2026-12-22 | Economic Times"
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/bcci-announces-squad-for-zimbabwe-odis-shreyas-iyer-to-lead-india-virat-kohli-rohit-sharma-included/articleshow/136968303.cms",
+      "dateLocation": "Current | The Times of India"
     },
     {
-      "headline": "Maradona's Doctor Found Guilty on Homicide Charges",
-      "brief": "An Argentine court has found a physician of football legend Diego Maradona guilty of homicide, sentencing him to 10 years in prison over negligence leading up to the superstar's death in 2020.",
-      "category": "health",
+      "headline": "Maradona's Doctor Sentenced to Ten Years in Prison",
+      "brief": "An Argentine court has found a physician of football legend Diego Maradona guilty on homicide charges related to the sports icon's death, handing down a 10-year prison sentence.",
+      "category": "sports",
       "sourceUrl": "https://www.livemint.com/news/maradonas-doctor-found-guilty-on-homicide-charge-judge-rules-11797965311719.html",
-      "dateLocation": "2026-12-22 | Livemint"
+      "dateLocation": "Current | Livemint"
     },
     {
-      "headline": "AstraZeneca Scraps Cancer Drug While Lupus Drug Succeeds",
-      "brief": "Pharmaceutical giant AstraZeneca has officially scrapped an experimental cancer drug program following poor trial results, though it received a welcome boost after its novel lupus drug successfully met trial endpoints.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdVUGpsTUF4VEhXenVsbWNoUk5EcUZHa2pIcnhuekhQQzZCallLYW1MOGVtQ0pTNXJXNFBhZ0N3MWwxckdxYjRYazlkN1RkMVh1RS04VDZRck84QWduaFJwTXk5TkphbVdZYkZPcEgyNWthZ1lzZkpWQWkxT0lVem9hT2hTSEtpb2RhMGlmdEdWSHRLRzhCVmxSMFlyN2UzOWRPamc2R1o4cHFTeDRMbDBqMjhQcl9yU3pMeTM0b24weEsxaVFn?oc=5",
-      "dateLocation": "2026-12-22 | Reuters"
-    },
-    {
-      "headline": "Delhi High Court Flags Endemic Sexual Harassment on Metro",
-      "brief": "The Delhi High Court has stated that sexual harassment of female commuters on city metro networks has become endemic, calling for stricter surveillance, dedicated security interventions, and systemic safety reforms.",
+      "headline": "Hollywood Legend Clint Eastwood Passes Away at 96",
+      "brief": "Renowned American actor, director, and cinematic icon Clint Eastwood has passed away at his home in Carmel, California, at the age of 96 after decades in entertainment.",
       "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/cities/Delhi/sexual-harassment-of-female-commuters-on-metro-endemic-says-delhi-high-court/article71845043.ece",
-      "dateLocation": "2026-12-22 | The Hindu"
+      "sourceUrl": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwood-passes-away-at-96-at-his-california-home/articleshow/136966818.cms",
+      "dateLocation": "Current | The Times of India"
     },
     {
-      "headline": "MEA Reports 325 Indians Joined Russian Army, 63 Killed",
-      "brief": "India's Ministry of External Affairs has confirmed that 325 Indian nationals joined the Russian military, out of which 140 have been discharged and released, while tragic casualties include 63 individuals killed in action.",
+      "headline": "Bihar Rock-Cut Caves Added to UNESCO Tentative List",
+      "brief": "Ancient rock-cut caves located in the Indian state of Bihar have officially been added to India's tentative list of UNESCO World Heritage sites, bringing the total to 82.",
       "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/325-indians-joined-russian-army-140-released-63-killed-says-mea/articleshow/136964005.cms",
-      "dateLocation": "2026-12-22 | Times of India"
+      "sourceUrl": "https://www.thehindu.com/news/national/bihar/bihars-rock-cut-caves-enter-indias-tentative-unesco-heritage-list/article71845385.ece",
+      "dateLocation": "Current | The Hindu"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25465.2,
-      "change": -263.3999999999978,
-      "changePct": -1.023763438352642
+      "level": 25379.8,
+      "change": -85.40000000000146,
+      "changePct": -0.33535962804141123
     },
     {
       "name": "SENSEX",
-      "level": 82756.25,
-      "change": -898.1499999999942,
-      "changePct": -1.073643466452445
+      "level": 82754.48,
+      "change": -77.08000000000175,
+      "changePct": -0.0930563181473363
     },
     {
       "name": "USD/INR",
-      "level": 92.78,
-      "change": 0.4200000000000017,
-      "changePct": 0.4547423126894778
+      "level": 92.9875,
+      "change": 0.20749999999999602,
+      "changePct": 0.22364733778831217
     },
     {
       "name": "GOLD",
-      "level": 3615.8,
-      "change": -20.09999999999991,
-      "changePct": -0.5528204846117855
+      "level": 3604.4,
+      "change": -2.900000000000091,
+      "changePct": -0.08039253735481082
     },
     {
       "name": "SILVER",
-      "level": 41.76,
-      "change": -0.5459999999999994,
-      "changePct": -1.2905970784285903
+      "level": 41.26,
+      "change": -0.08500000000000085,
+      "changePct": -0.20558713266416945
     },
     {
       "name": "BRENT",
-      "level": 91.52,
-      "change": 2.9299999999999926,
-      "changePct": 3.307371035105534
+      "level": 90.78,
+      "change": -0.5600000000000023,
+      "changePct": -0.6130939347492909
     },
     {
       "name": "FTSE 100",
@@ -152,15 +145,15 @@
     },
     {
       "name": "NIKKEI 225",
-      "level": 61013.6,
-      "change": -425.1600000000035,
-      "changePct": -0.6920061537700362
+      "level": 60368.15,
+      "change": -645.4499999999971,
+      "changePct": -1.057878899130681
     },
     {
       "name": "S&P 500",
-      "level": 7318.07,
-      "change": -31.090000000000146,
-      "changePct": -0.4230415448840431
+      "level": 7349.16,
+      "change": 47.82999999999993,
+      "changePct": 0.6550861281437755
     },
     {
       "name": "NASDAQ",
@@ -170,15 +163,15 @@
     },
     {
       "name": "BTC",
-      "level": 48310.02,
-      "change": 3326.3050000000003,
-      "changePct": 7.394464863562293
+      "level": 47243.67,
+      "change": -729.8400000000038,
+      "changePct": -1.521339589285845
     },
     {
       "name": "ETH",
-      "level": 1550.7,
-      "change": 65.0489,
-      "changePct": 4.378477557752288
+      "level": 1525.52,
+      "change": -19.2659000000001,
+      "changePct": -1.2471566448140226
     }
   ]
 }
