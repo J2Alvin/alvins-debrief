@@ -1,159 +1,159 @@
 {
-  "lastUpdated": "2026-12-23T22:32:40.412Z",
+  "lastUpdated": "2026-12-24T04:48:41.897Z",
   "articles": [
     {
-      "headline": "Bangladesh Ex-PM Hasina Plans Return From Exile",
-      "brief": "Former Bangladesh Prime Minister Sheikh Hasina is reportedly planning her return home after spending two years in exile. Supporters are being asked to gather at the Petrapole border as logistics and travel arrangements are finalized.",
+      "headline": "Oil Prices Fall as Supply Fears Ease",
+      "brief": "Oil prices dropped after Trump ruled out immediate military action against Iran, easing global supply fears and causing a reversal in intraday market losses.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "dateLocation": "2026-12-24 | Reuters"
+    },
+    {
+      "headline": "US Inflation Data Reinforces Rate Hike Bets",
+      "brief": "Sticky US inflation figures have reinforced market expectations for future interest rate hikes by the Federal Reserve, impacting global share prices and commodities.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
+      "dateLocation": "2026-12-24 | Reuters"
+    },
+    {
+      "headline": "SK Hynix Announces Massive $10 Billion Investment",
+      "brief": "SK Hynix has announced a major $10 billion capital commitment targeting advancements in artificial intelligence and semiconductor manufacturing technologies.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+      "dateLocation": "2026-12-24 | Reuters"
+    },
+    {
+      "headline": "OpenAI Details Experimental AI Agent Goals",
+      "brief": "OpenAI reported that employee involvement contributed to the successful execution of experimental AI agent goals, including planning weddings, with no external safety impacts.",
+      "category": "technology",
+      "sourceUrl": "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece",
+      "dateLocation": "2026-12-24 | The Hindu"
+    },
+    {
+      "headline": "Former Bangladesh PM Hasina Plans Return",
+      "brief": "Former Bangladesh Prime Minister Sheikh Hasina plans to end her two-year exile in India and return home by December 26, according to recent reports.",
       "category": "world",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
-      "dateLocation": "Dec 23, 2026 | Dhaka, Bangladesh"
+      "dateLocation": "2026-12-24 | Reuters"
     },
     {
-      "headline": "US and China Agree to Six-Month Trade Truce",
-      "brief": "The Trump administration announced that the United States and China have successfully agreed to extend their ongoing trade truce by an additional six months, pushing the deadline to July 10, 2027.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
-      "dateLocation": "Dec 23, 2026 | Washington, D.C."
-    },
-    {
-      "headline": "Finland Intercepts and Shoots Down Suspended Air Target",
-      "brief": "Finland's air force successfully shot down a suspected drone or missile within national airspace. This marks the first such hostile airspace violation and military engagement of its kind since the 1940s.",
+      "headline": "Finland Intercepts and Shoots Down Foreign Air Asset",
+      "brief": "Finland's air force successfully shot down a suspected drone or missile violating its airspace, marking the first such military incident since the 1940s.",
       "category": "world",
       "sourceUrl": "https://www.livemint.com/news/finland-shoots-down-suspect-drone-or-missile-in-its-airspace-11798059622218.html",
-      "dateLocation": "Dec 23, 2026 | Helsinki, Finland"
+      "dateLocation": "2026-12-24 | LiveMint"
     },
     {
-      "headline": "WhatsApp Faces India Antitrust Probe Over AI Blocking",
-      "brief": "Meta's WhatsApp is facing fresh antitrust scrutiny in India following allegations that the messaging platform intentionally blocked rival artificial intelligence agents to protect its own integrated services.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxFZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
-      "dateLocation": "Dec 23, 2026 | New Delhi, India"
+      "headline": "West Asia Conflict Spurs Air Cargo Growth",
+      "brief": "Escalating conflicts in West Asia have driven a significant freight shift from maritime shipping to air transport, boosting India's air cargo volume substantially.",
+      "category": "business",
+      "sourceUrl": "https://www.livemint.com/news/west-asia-war-boosts-indias-air-cargo-growth-as-freight-shifts-from-sea-to-air-11798040607460.html",
+      "dateLocation": "2026-12-24 | LiveMint"
     },
     {
-      "headline": "Central Bankers Issue Warning as Cash Attacks Rise Globally",
-      "brief": "Central banking authorities have issued a stark warning regarding an escalating frequency of physical and digital attacks targeting physical cash infrastructure, urging institutions to bolster security protocols immediately.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/finance/banking/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms",
-      "dateLocation": "Dec 23, 2026 | London, UK"
+      "headline": "Fortescue Halts China Talks and Builds Stockpiles",
+      "brief": "Mining giant Fortescue has ended discussions with China while flagging rising stockpiles as first-half sales continue to trail behind total shipments.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlpCYm52RVJpb3hrOXNic3BJLUxPOVRvWFVNa2h1M2VZOGgxQnF4QV8zS2hEVF9mUmNEbkJoNzRhTERYYjNhZjR4eWFtWUg0SC1nRE1mS3JJa3ZVeGg3YlprdHFfX28wZ2pmWkNSMHJULXJNVFpJY2pNYjVBcmlOdXc2a283dFBTcEo1T25vcExlNGhlcFViU04tYXBKdngwOVFNalE4eW5qbVFBU2FpQnNjZW9yeUtVYmczV1VJbGF6SjBrQkE?oc=5",
+      "dateLocation": "2026-12-24 | Reuters"
     },
     {
-      "headline": "Severe Winter Storm Disrupts US Holiday Travel",
-      "brief": "A massive winter storm has heavily snarled holiday travel across the United States, forcing highway closures and widespread flight delays while state authorities declare emergencies ahead of severe flooding along the East Coast.",
+      "headline": "Parliament Winter Session Continues Amid GST Debate",
+      "brief": "The Indian Parliament's Winter Session proceeded with Lok Sabha discussions on GST bills and parliamentary meetings attended by key NDA leadership.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+      "dateLocation": "2026-12-24 | The Hindu"
+    },
+    {
+      "headline": "Bihar Speaker Grants Separate Seating to Rebel MLAs",
+      "brief": "The Bihar Assembly Speaker has permitted three rebel RLM legislators separate seating arrangements in the House despite ongoing coalition alignments.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/bihar/bihar-speaker-allows-three-rebel-rlm-mlas-separate-seating-in-house/article71848864.ece",
+      "dateLocation": "2026-12-24 | The Hindu"
+    },
+    {
+      "headline": "Cristiano Ronaldo Leads Al-Nassr to Super Cup Victory",
+      "brief": "Cristiano Ronaldo scored a crucial goal as Al-Nassr secured the Saudi Super Cup title during a tournament final hosted in Kuwait City.",
+      "category": "sports",
+      "sourceUrl": "https://www.thehindu.com/sport/football/cristiano-ronaldo-scores-to-move-closer-to-1000-goals-as-al-nassr-wins-saudi-super-cup/article71851424.ece",
+      "dateLocation": "2026-12-24 | The Hindu"
+    },
+    {
+      "headline": "Deepa Malik Celebrates Decade of Paralympic Legacy",
+      "brief": "Athlete Deepa Malik marked ten years since her historic Paralympic medal win, reflecting on how her success paved the way for young Indian female para-athletes.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/more-sports/others/deepa-malik-on-10-years-of-rio-glory-that-medal-opened-doors-for-so-many-young-girls/articleshow/137001242.cms",
+      "dateLocation": "2026-12-24 | Times of India"
+    },
+    {
+      "headline": "Severe Fog Disrupts Northern India Travel",
+      "brief": "Dense fog and orange alerts across northern India led to widespread flight disruptions, train delays, and poor visibility affecting commuters in Delhi-NCR.",
+      "category": "general",
+      "sourceUrl": "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece",
+      "dateLocation": "2026-12-24 | The Hindu"
+    },
+    {
+      "headline": "Winter Storm Snarls Holiday Travel Across US",
+      "brief": "A powerful winter storm caused major disruptions to holiday travel across the United States, bringing torrential rain and flood warnings to the East Coast.",
       "category": "general",
       "sourceUrl": "https://www.livemint.com/news/us-news/winter-storm-snarls-us-holiday-travel-as-east-braces-for-floods-11798056734750.html",
-      "dateLocation": "Dec 23, 2026 | New York, USA"
-    },
-    {
-      "headline": "Afghanistan Claims Airstrikes Inside Northern Pakistan",
-      "brief": "The Afghan Ministry officially confirmed that it executed targeted airstrikes within northern Pakistan, striking a specific compound located in the Datoi area of the Khyber Pakhtunkhwa province.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece",
-      "dateLocation": "Dec 23, 2026 | Kabul, Afghanistan"
-    },
-    {
-      "headline": "Anthropic Operates Massive Internal AI Agent Workforce",
-      "brief": "Internal disclosures reveal that AI firm Anthropic utilizes a shadow network of autonomous code-writing agents that outnumber its human research staff tenfold, handling complex experimental routines and operational logistics.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/researcher-says-anthropic-has-a-shadow-company-of-code-writing-ai-agents-10x-larger-than-its-staff-as-you-might-imagine-this-is-/articleshow/136992506.cms",
-      "dateLocation": "Dec 23, 2026 | San Francisco, USA"
-    },
-    {
-      "headline": "Banks Tighten Business Payment Rules Amid Cyber Threats",
-      "brief": "Commercial banks are aggressively phasing out one-click business payouts and tightening transaction authentication rules to combat a rising wave of sophisticated cyber scams targeting corporate accounts.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/banking/finance/banking/no-more-one-click-payouts-banks-tighten-rules-for-business-payments-amid-cyber-scares/articleshow/136994268.cms",
-      "dateLocation": "Dec 23, 2026 | Mumbai, India"
-    },
-    {
-      "headline": "Ahmedabad Defenders Secure Prime Volleyball Crown",
-      "brief": "The Ahmedabad Defenders clinched their second Prime Volleyball League championship title after defeating the Kerala Torpedoes in a closely contested final showdown, repeating their victory from the 2023 season.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/ahmedabad-defenders-cinch-second-crown/article71850379.ece",
-      "dateLocation": "Dec 23, 2026 | New Delhi, India"
-    },
-    {
-      "headline": "Oracle Faces Pressure Over Massive AI Spending and Cuts",
-      "brief": "Market watchers warn that aggressive artificial intelligence infrastructure spending by Oracle could precede extensive workforce reductions affecting tens of thousands of roles as demanding work schedules spark industry concern.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/oracle-layoffs-soon-larry-ellisons-263-billion-ai-bet-sparks-fears-of-41000-more-job-cuts-as-employees-face-100-hour-workweeks-and-sleepless-nights/articleshow/136992328.cms",
-      "dateLocation": "Dec 23, 2026 | Austin, USA"
-    },
-    {
-      "headline": "Gold Dips Near One-Month Lows on Rate-Hike Bets",
-      "brief": "Global gold prices hovered near a one-month low as persistent market expectations for additional US Federal Reserve interest rate hikes outweighed recent soft inflation data metrics.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "dateLocation": "Dec 23, 2026 | New York, USA"
-    },
-    {
-      "headline": "Indian Tennis Players Advance at International Tournaments",
-      "brief": "Indian third-seeded tennis player Vaidehee secured a hard-fought three-set victory over Japanese qualifier Hiroko Kuwata to advance successfully into the next round of her ongoing tournament opener.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/tennis/tennis-vaidehee-sahaja-advance/article71850523.ece",
-      "dateLocation": "Dec 23, 2026 | New Delhi, India"
-    },
-    {
-      "headline": "Delhi Issues Orange Alert as Dense Fog Returns",
-      "brief": "The India Meteorological Department issued an orange alert for Delhi as a thick layer of dense fog returned, causing visibility at Palam to drop sharply to 150 meters and disrupting transit schedules.",
-      "category": "general",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/india/delhi-weather-imd-issues-orange-alert-as-dense-fog-returns-visibility-drops-to-150-metres-at-palam/articleshow/136990379.cms",
-      "dateLocation": "Dec 23, 2026 | New Delhi, India"
+      "dateLocation": "2026-12-24 | LiveMint"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25526,
-      "change": -202.59999999999854,
-      "changePct": -0.7874505414208257
+      "level": 25324.3,
+      "change": -201.70000000000073,
+      "changePct": -0.790174723811019
     },
     {
       "name": "SENSEX",
-      "level": 82815.05,
-      "change": -839.3499999999913,
-      "changePct": -1.0033542766429397
+      "level": 82515.54,
+      "change": -449.79000000000815,
+      "changePct": -0.542142121293326
     },
     {
       "name": "USD/INR",
       "level": 92.835,
-      "change": 0.05499999999999261,
-      "changePct": 0.05928001724508796
+      "change": 0,
+      "changePct": 0
     },
     {
       "name": "GOLD",
-      "level": 3641.4,
-      "change": 34.09999999999991,
-      "changePct": 0.9453053530341227
+      "level": 3653.9,
+      "change": 35.30000000000018,
+      "changePct": 0.9755153926933118
     },
     {
       "name": "SILVER",
-      "level": 42.29,
-      "change": 0.9450000000000003,
-      "changePct": 2.285645180795744
+      "level": 42.44,
+      "change": 0.6329999999999956,
+      "changePct": 1.514100509484047
     },
     {
       "name": "BRENT",
-      "level": 88.3,
-      "change": -3.0400000000000063,
-      "changePct": -3.3282242172104293
+      "level": 87.75,
+      "change": -0.7000000000000028,
+      "changePct": -0.7914075749010773
     },
     {
       "name": "FTSE 100",
       "level": 10907.42,
-      "change": 105.10000000000036,
-      "changePct": 0.9729391464055903
+      "change": 153.92000000000007,
+      "changePct": 1.4313479332310417
     },
     {
       "name": "NIKKEI 225",
-      "level": 60196.63,
-      "change": -816.9700000000012,
-      "changePct": -1.3389965515885
+      "level": 60582.18,
+      "change": 385.5500000000029,
+      "changePct": 0.6404843593403865
     },
     {
       "name": "S&P 500",
       "level": 7378.44,
-      "change": 60.36999999999989,
-      "changePct": 0.8249442817573471
+      "change": 29.279999999999745,
+      "changePct": 0.39841287983932505
     },
     {
       "name": "NASDAQ",
@@ -163,15 +163,15 @@
     },
     {
       "name": "BTC",
-      "level": 47085.5,
-      "change": -888.010000000002,
-      "changePct": -1.8510423773453348
+      "level": 47143.02,
+      "change": 142.54999999999563,
+      "changePct": 0.3032948393920223
     },
     {
       "name": "ETH",
-      "level": 1523.99,
-      "change": -20.795900000000074,
-      "changePct": -1.3461994959948866
+      "level": 1530.61,
+      "change": 6.513999999999896,
+      "changePct": 0.4274008986310506
     }
   ]
 }
