@@ -1,82 +1,110 @@
 {
-  "lastUpdated": "2026-12-27T04:12:20.022Z",
+  "lastUpdated": "2026-12-27T12:38:13.657Z",
   "articles": [
     {
       "headline": "SK Hynix Begins HBM4E Chip Production Amid Intense Rivalry",
-      "brief": "SK Hynix has officially initiated production of its advanced HBM4E memory chips, escalating its competitive race with Samsung in the high-demand semiconductor market.",
+      "brief": "SK Hynix has officially initiated the production of advanced HBM4E memory chips, escalating its high-stakes market rivalry with competitor Samsung as global semiconductor demand continues to evolve rapidly across the tech sector.",
       "category": "technology",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
       "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "Microsoft AI Chief Discusses Healthcare Applications and Industry Chaos",
-      "brief": "Microsoft AI CEO Mustafa Suleyman highlighted the transformative potential of artificial intelligence in healthcare diagnostics alongside the ongoing challenges and chaotic impacts driven by autonomous AI agents across global digital platforms.",
-      "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-sees-ai-doing-incredible-things-among-all-the-chaos-and-damage-that-ai-agents-have-been-doing-reason-is-same-as-sam-altman-says-it-can-cure-/articleshow/137074095.cms",
-      "dateLocation": "December 27, 2026 | Times of India"
-    },
-    {
-      "headline": "China's Industrial Profit Growth Slows to Three-Month Low",
-      "brief": "China's industrial profit growth decelerated to a three-month low in November as domestic and external demand remained sluggish, prompting officials to outline plans for increased economic spending next year.",
+      "headline": "China's Industrial Profit Growth Hits Three-Month Low",
+      "brief": "China's industrial profit growth slowed to a three-month low in November, weighed down by persistent domestic demand weakness and challenging economic conditions that continue to pressure the broader manufacturing sector.",
       "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlT1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
       "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "SEBI Chairman Stresses Trust as Foundation for Capital Markets",
-      "brief": "SEBI Chairman Tuhin Kanta Pandey emphasized that market trust successfully attracts capital, noting that the regulatory watchdog is actively exploring domestic AI models and drafting enhanced security guidelines.",
-      "category": "business",
-      "sourceUrl": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
-      "dateLocation": "December 27, 2026 | The Hindu"
-    },
-    {
-      "headline": "Ousted Bangladeshi PM Sheikh Hasina Reaffirms Return Plan",
-      "brief": "Ousted Bangladeshi Prime Minister Sheikh Hasina has reaffirmed her intention to return to the country despite severe security risks, while the current government has firmly dismissed her planned homecoming.",
+      "headline": "Bangladesh Government Dismisses Ousted PM Hasina's Return Plan",
+      "brief": "The interim Bangladeshi government has firmly dismissed plans by ousted Prime Minister Sheikh Hasina to return to the country, as political tensions remain heightened surrounding her proposed movement.",
       "category": "politics",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
       "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "Cuban President Vows No Surrender Against U.S. Pressure",
-      "brief": "Cuban President declared his administration will not surrender in the face of escalating U.S. aggression and military positioning near the island nation, amid ongoing economic and political pressure campaigns.",
+      "headline": "Tropical Cyclone Brewing Off Australia's Queensland Coast",
+      "brief": "Meteorological authorities are tracking a developing tropical cyclone brewing off the coast of Australia's Queensland state, prompting warnings for local coastal communities to prepare for severe weather conditions.",
       "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
-      "dateLocation": "December 27, 2026 | The Hindu"
-    },
-    {
-      "headline": "England Bows Out South Africa for 247 in Test Clash",
-      "brief": "England delivered a disciplined bowling performance to dismiss South Africa for 247 runs, taking firm control of the ongoing Test match encounter.",
-      "category": "sports",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFM0UjBvazY0eGRHdWUyM1lrNWZES3FENjJrODF3UW8zaWhKM2pnM1E3ZFFuLVJrWG5TTnh0cFUxQWxDNGk0S1BXcGZubHR0TEJWQkJxcEV5Um5vZ0NnVkVBS1hMWThzdHBtX1dQY191Y2E4aEItV085c3ZUdWJLb1RXZG01SVlYTTdjcHBPZVljZHdDOUhJZ1V1d0J0M25CMVE2VDBHcVlxUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGl2M0xOTGRNTVdTaXJhOTFRRldEMDZYdjBrYVRiMUZiRkFzMHNXYVAtOUZCSFlnLWVZMUhVMjJfQ2pmNWFqZ29ZLVlWajRrYkRNNmh4MEo1elhFYy1wVTFldDFrLVBvZ1BGTUVJbFM2YmFsR3VucEY2RkZOSXVaODBSTlpOU0h4VklHTEFFX3hZR0h3N3pNZ1V6aDVWZGFJQmM4cENOU1NtYzFkNXNGT3Vfdw?oc=5",
       "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "Crypto Exchange Coinbase Suffers Hack via Deposit Bug",
-      "brief": "Coinbase disclosed that attackers exploited a deposit system vulnerability to steal a quantity of corporate cash, though customer funds and primary operations remained unaffected.",
-      "category": "finance",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/international-business/crypto-exchange-coinbase-hacked-attackers-steal-corporate-cash-by-exploiting-system-bug/articleshow/137074577.cms",
-      "dateLocation": "December 27, 2026 | Times of India"
-    },
-    {
-      "headline": "Turkey to Begin Transfer of Russian S-400s to Indonesia",
-      "brief": "Sources report that Turkey is set to begin transferring Russian-made S-400 missile defense systems to Indonesia in the coming hours, marking a significant defense logistics shift.",
+      "headline": "Turkey Set to Transfer Russian S-400s to Indonesia",
+      "brief": "Sources indicate that Turkey is preparing to begin the transfer of Russian-made S-400 missile defense systems to Indonesia in the coming hours, marking a significant strategic shift in defense logistics.",
       "category": "world",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
       "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "Avalanche and Falling Boulders Kill Seven in Indian Kashmir",
-      "brief": "Heavy snowfall triggered severe avalanches and falling boulders in Indian Kashmir, resulting in the deaths of seven individuals and widespread transport disruptions.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN29BQnV5WWZ5UWEtNk1HaWtWZ1d4d2c5Q2ZXcF8xbDlaMDRveDFZcnItYkZVUTVnZVMyaUx0UjVhX2FWX3hfS0dGSXZlUjFTczRZTVJBMG5GbWdIR2gtV3NvUE1mNjlFNFJYRVBsYXpjWEIxV3ZLTnBmQkh6ZjQxVlprdjhpY0J4bWRNdExBQ0dIX1lkUm12QWstTnhxa2hUUjkzV3Vra2tYMEpHamIyYW5SMm43Qm1uQThVaA?oc=5",
+      "headline": "England Bows Out South Africa for 247 in Cricket Test",
+      "brief": "England capitalized on a disciplined bowling display to dismiss South Africa for 247 runs, taking a commanding position in the ongoing test match encounter.",
+      "category": "sports",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFM0UjBvazY0eGRHdWUyM1lrNWZES3FENjJrODF3UW8zaWhKM2pnM1E3ZFFuLVJrWG5TTnh0cFUxQWxDNGk0S1BXcGZubHR0TEJWQkJxcEV5Um5vZ0NnVkVBS1hMWThzdHBtX1dQY191Y2E4aEItV085c3ZUdWJLb1RXZG01SVlYTTdjcHBPZVljZHdDOUhJZ1V1d0J0M25CMVE2VDBHcVlxUQ?oc=5",
       "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "Severe Weather Disrupts Travel Across U.S. Coasts",
-      "brief": "A potent nor'easter on the East Coast and a series of heavy Pacific storms on the West Coast have combined to create major holiday travel disruptions and safety concerns.",
+      "headline": "Russian Attacks Kill 10 Across Ukraine Amid Drone Incursions",
+      "brief": "Russian military strikes have resulted in the deaths of 10 people across Ukraine, while several European nations reported separate airspace incursions and drone crashes near their borders.",
       "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/us-news/noreaster-on-the-east-coast-series-of-pacific-storms-on-the-west-force-americans-to-gear-up-for-holiday-travel-chaos-11798334531918.html",
+      "sourceUrl": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+      "dateLocation": "December 27, 2026 | The Hindu"
+    },
+    {
+      "headline": "Japan's SMFG Set to Acquire India's Yes Bank",
+      "brief": "Japan's Sumitomo Mitsui Financial Group is reportedly poised to acquire India's Yes Bank in a massive Rs 74,000 crore transaction, marking a major milestone in cross-border banking consolidation.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal/articleshow/137081130.cms",
+      "dateLocation": "December 27, 2026 | Economic Times"
+    },
+    {
+      "headline": "Srinagar Paralyzed by Heaviest Single-Day Snowfall in a Decade",
+      "brief": "Srinagar recorded its heaviest single-day snowfall in over a decade, leading to widespread flight cancellations, highway closures, and emergency railway operations to assist stranded travelers.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/india/srinagar-sees-heaviest-single-day-snowfall-in-over-a-decade-all-flights-cancelled-highway-shut-7-dead-11798365236304.html",
       "dateLocation": "December 27, 2026 | Livemint"
+    },
+    {
+      "headline": "Orlando Health Hit by Same AI Cyberattack Tool Flagged by FBI",
+      "brief": "Major Florida healthcare network Orlando Health confirmed it was targeted by the same sophisticated AI cyberattack tool recently highlighted by the FBI, prompting temporary offline safety procedures.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/one-of-the-biggest-florida-healthcare-systems-hacked-by-same-ai-tool-that-targeted-51-us-government-websites-and-fbi-warned-about-read-orlando-healths-notice-and-updates/articleshow/137078863.cms",
+      "dateLocation": "December 27, 2026 | Times of India"
+    },
+    {
+      "headline": "Nine Women Killed in Stadium Stampede in Cameroon",
+      "brief": "A tragic stadium stampede in Cameroon has left nine women dead during crowds gathering ahead of a scheduled concert performance by French rapper Tiakola.",
+      "category": "world",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/rest-of-world/9-women-killed-in-stampede-at-cameroon-stadium-ahead-of-french-rapper-tiakolas-concert-top-developments/articleshow/137080885.cms",
+      "dateLocation": "December 27, 2026 | Times of India"
+    },
+    {
+      "headline": "PM Modi Highlights 2026 as Year of Major Economic Growth",
+      "brief": "Prime Minister Narendra Modi lauded 2026 as a historic year of achievements for India, citing robust eight percent economic growth and record-setting export figures.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/pm-modi-calls-2026-a-year-of-achievements-for-india-citing-8-growth-and-860-billion-exports/articleshow/137077644.cms",
+      "dateLocation": "December 27, 2026 | Economic Times"
+    },
+    {
+      "headline": "US Midterm Results Trigger 29% Surge in Firearm Sales",
+      "brief": "American consumer demand for firearms and ammunition experienced a sharp 29% year-over-year increase in November following the midterm elections, driven by policy concerns.",
+      "category": "finance",
+      "sourceUrl": "https://www.livemint.com/news/us-news/us-midterm-results-trigger-gun-buying-spree-why-americans-are-stocking-up-on-firearms-ammunition-as-sales-jump-29-11798366362231.html",
+      "dateLocation": "December 27, 2026 | Livemint"
+    },
+    {
+      "headline": "Congress Flags High Court Judge's Reservation Remarks",
+      "brief": "The Congress party has formally urged the Chief Justice of India to intervene regarding controversial remarks made by a High Court judge concerning reservations.",
+      "category": "politics",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/could-undermine-public-trust-congress-flags-hc-judges-reservation-remarks-urges-cji-to-intervenes/articleshow/137079846.cms",
+      "dateLocation": "December 27, 2026 | Times of India"
+    },
+    {
+      "headline": "Sydney Sixers Fielder Undergoes Surgery After Collision",
+      "brief": "A Sydney Sixers fielder is set to undergo facial surgery after sustaining severe fractures during a high-speed collision with a teammate in the Big Bash League.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/sydney-sixers-fielder-suffers-facial-fracture-after-collision-with-teammate-in-big-bash-set-to-undergo-surgery/articleshow/137080786.cms",
+      "dateLocation": "December 27, 2026 | Times of India"
     }
   ],
   "markets": [
@@ -100,15 +128,15 @@
     },
     {
       "name": "GOLD",
-      "level": 3646.7,
-      "change": 0,
-      "changePct": 0
+      "level": 3651.5,
+      "change": 4.800000000000182,
+      "changePct": 0.13162585351139885
     },
     {
       "name": "SILVER",
-      "level": 42.753,
-      "change": 0,
-      "changePct": 0
+      "level": 42.81,
+      "change": 0.05700000000000216,
+      "changePct": 0.13332397726475842
     },
     {
       "name": "BRENT",
@@ -142,15 +170,15 @@
     },
     {
       "name": "BTC",
-      "level": 49307.66,
-      "change": 10.195000000006985,
-      "changePct": 0.02068057657732905
+      "level": 49788.31,
+      "change": 490.84500000000116,
+      "changePct": 0.9956800009899113
     },
     {
       "name": "ETH",
-      "level": 1579.67,
-      "change": 1.5921000000000731,
-      "changePct": 0.10088855562834212
+      "level": 1592.47,
+      "change": 14.392100000000028,
+      "changePct": 0.9120018726578725
     }
   ]
 }
