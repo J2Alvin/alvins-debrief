@@ -1,96 +1,82 @@
 {
-  "lastUpdated": "2026-12-26T21:21:32.326Z",
+  "lastUpdated": "2026-12-27T04:12:20.022Z",
   "articles": [
     {
-      "headline": "Hasina Reaffirms Return Plan Despite Government Dismissal",
-      "brief": "Ousted Bangladeshi Prime Minister Sheikh Hasina has reaffirmed her plans to return to the country despite considerable political risks and the interim government's outright dismissal of her scheduled arrival.",
+      "headline": "SK Hynix Begins HBM4E Chip Production Amid Intense Rivalry",
+      "brief": "SK Hynix has officially initiated production of its advanced HBM4E memory chips, escalating its competitive race with Samsung in the high-demand semiconductor market.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+      "dateLocation": "December 27, 2026 | Reuters"
+    },
+    {
+      "headline": "Microsoft AI Chief Discusses Healthcare Applications and Industry Chaos",
+      "brief": "Microsoft AI CEO Mustafa Suleyman highlighted the transformative potential of artificial intelligence in healthcare diagnostics alongside the ongoing challenges and chaotic impacts driven by autonomous AI agents across global digital platforms.",
+      "category": "health",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-sees-ai-doing-incredible-things-among-all-the-chaos-and-damage-that-ai-agents-have-been-doing-reason-is-same-as-sam-altman-says-it-can-cure-/articleshow/137074095.cms",
+      "dateLocation": "December 27, 2026 | Times of India"
+    },
+    {
+      "headline": "China's Industrial Profit Growth Slows to Three-Month Low",
+      "brief": "China's industrial profit growth decelerated to a three-month low in November as domestic and external demand remained sluggish, prompting officials to outline plans for increased economic spending next year.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlT1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+      "dateLocation": "December 27, 2026 | Reuters"
+    },
+    {
+      "headline": "SEBI Chairman Stresses Trust as Foundation for Capital Markets",
+      "brief": "SEBI Chairman Tuhin Kanta Pandey emphasized that market trust successfully attracts capital, noting that the regulatory watchdog is actively exploring domestic AI models and drafting enhanced security guidelines.",
+      "category": "business",
+      "sourceUrl": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+      "dateLocation": "December 27, 2026 | The Hindu"
+    },
+    {
+      "headline": "Ousted Bangladeshi PM Sheikh Hasina Reaffirms Return Plan",
+      "brief": "Ousted Bangladeshi Prime Minister Sheikh Hasina has reaffirmed her intention to return to the country despite severe security risks, while the current government has firmly dismissed her planned homecoming.",
       "category": "politics",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
-      "dateLocation": "2026-12-26 | Reuters"
+      "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "Avalanches and Landslides Leave Nine Dead in J&K",
-      "brief": "Heavy snowfall across Indian Kashmir triggered severe avalanches and falling boulders, resulting in the deaths of seven individuals in one incident and bringing the total death toll to nine, including four tourists.",
-      "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN29BQnV5WWZ5UWEtNk1HaWtWZ1d4d2c5Q2ZXcF8xbDlaMDRveDFZcnItYkZVUTVnZVMyaUx0UjVhX2FWX3hfS0dGSXZlUjFTczRZTVJBMG5GbWdIR2gtV3NvUE1mNjlFNFJYRVBsYXpjWEIxV3ZLTnBmQkh6ZjQxVlprdjhpY0J4bWRNdExBQ0dIX1lkUm12QWstTnhxa2hUUjkzV3Vra2tYMEpHamIyYW5SMm43Qm1uQThVaA?oc=5",
-      "dateLocation": "2026-12-26 | Reuters"
+      "headline": "Cuban President Vows No Surrender Against U.S. Pressure",
+      "brief": "Cuban President declared his administration will not surrender in the face of escalating U.S. aggression and military positioning near the island nation, amid ongoing economic and political pressure campaigns.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
+      "dateLocation": "December 27, 2026 | The Hindu"
     },
     {
-      "headline": "Turkey to Begin Transfer of S-400s to Indonesia",
-      "brief": "Sources report that Turkey is set to begin the transfer of Russian-made S-400 missile systems to Indonesia within the coming hours, marking a significant defense shift in the region.",
+      "headline": "England Bows Out South Africa for 247 in Test Clash",
+      "brief": "England delivered a disciplined bowling performance to dismiss South Africa for 247 runs, taking firm control of the ongoing Test match encounter.",
+      "category": "sports",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFM0UjBvazY0eGRHdWUyM1lrNWZES3FENjJrODF3UW8zaWhKM2pnM1E3ZFFuLVJrWG5TTnh0cFUxQWxDNGk0S1BXcGZubHR0TEJWQkJxcEV5Um5vZ0NnVkVBS1hMWThzdHBtX1dQY191Y2E4aEItV085c3ZUdWJLb1RXZG01SVlYTTdjcHBPZVljZHdDOUhJZ1V1d0J0M25CMVE2VDBHcVlxUQ?oc=5",
+      "dateLocation": "December 27, 2026 | Reuters"
+    },
+    {
+      "headline": "Crypto Exchange Coinbase Suffers Hack via Deposit Bug",
+      "brief": "Coinbase disclosed that attackers exploited a deposit system vulnerability to steal a quantity of corporate cash, though customer funds and primary operations remained unaffected.",
+      "category": "finance",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/international-business/crypto-exchange-coinbase-hacked-attackers-steal-corporate-cash-by-exploiting-system-bug/articleshow/137074577.cms",
+      "dateLocation": "December 27, 2026 | Times of India"
+    },
+    {
+      "headline": "Turkey to Begin Transfer of Russian S-400s to Indonesia",
+      "brief": "Sources report that Turkey is set to begin transferring Russian-made S-400 missile defense systems to Indonesia in the coming hours, marking a significant defense logistics shift.",
       "category": "world",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
-      "dateLocation": "2026-12-26 | Reuters"
+      "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "Quest Global Files for $1.2 Billion India IPO",
-      "brief": "Engineering services firm Quest Global has officially filed for an initial public offering in India aiming to raise up to $1.2 billion, highlighting strong domestic capital markets.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcU9vZUhQcE1OTHhpZ0xWZVZHX21lUHp5aGU0X3lSbmNMWS1nNzhOcE04Uk40X1o0Vmw4UGRLLXlYeEtBRmJOM2p5ZDlWMEYtTzg5ZEdrd0oyaEw5YnpZOEE2NHpqTWN6dUhVRmYtQWY0ZkhhVlVpeUxPWU9oZU00SE51TjNmekRiellPYWMxMVFFcGF5?oc=5",
-      "dateLocation": "2026-12-26 | Reuters"
-    },
-    {
-      "headline": "Europe Focuses on Factory Know-How in AI Robot Race",
-      "brief": "European industrial firms are leveraging deep manufacturing expertise to gain an edge against the United States and China in the burgeoning market for advanced artificial intelligence-driven factory robots.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
-      "dateLocation": "2026-12-26 | Reuters"
-    },
-    {
-      "headline": "Shafali Powers India to Five-Wicket Win Against SA",
-      "brief": "Shafali Verma played a pivotal role with the bat, guiding the Indian women's cricket team to a comfortable five-wicket victory over South Africa in the opening match of the T20I series.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/cricket/saw-vs-indw-1st-t20i-shafali-powers-india-to-five-wicket-win-in-series-opener/article71860236.ece",
-      "dateLocation": "2026-12-26 | The Hindu"
-    },
-    {
-      "headline": "Rajasthan Govt Websites Inoperative Amid Ransomware Threat",
-      "brief": "Several official Rajasthan government websites remained offline for a third consecutive day following a suspected ransomware cyberattack, with system logs currently under analysis by CERT-In.",
-      "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-      "dateLocation": "2026-12-26 | The Hindu"
-    },
-    {
-      "headline": "Gurugram Police Return ₹41.34 Crore in Cybercrime Crackdown",
-      "brief": "Gurugram Police reported a massive crackdown on cyber fraud in 2026, registering 1,444 cases, arresting over 2,000 suspects, and successfully recovering and returning ₹41.34 crore to scam victims.",
+      "headline": "Avalanche and Falling Boulders Kill Seven in Indian Kashmir",
+      "brief": "Heavy snowfall triggered severe avalanches and falling boulders in Indian Kashmir, resulting in the deaths of seven individuals and widespread transport disruptions.",
       "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/inside-gurugram-police-s-massive-2026-cybercrime-crackdown-41-34-cr-returned-to-victims-1-444-cases-2-026-arrested-11798307007354.html",
-      "dateLocation": "2026-12-26 | Livemint"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN29BQnV5WWZ5UWEtNk1HaWtWZ1d4d2c5Q2ZXcF8xbDlaMDRveDFZcnItYkZVUTVnZVMyaUx0UjVhX2FWX3hfS0dGSXZlUjFTczRZTVJBMG5GbWdIR2gtV3NvUE1mNjlFNFJYRVBsYXpjWEIxV3ZLTnBmQkh6ZjQxVlprdjhpY0J4bWRNdExBQ0dIX1lkUm12QWstTnhxa2hUUjkzV3Vra2tYMEpHamIyYW5SMm43Qm1uQThVaA?oc=5",
+      "dateLocation": "December 27, 2026 | Reuters"
     },
     {
-      "headline": "China Markets J-10C Jets as Bangladesh Agrees to Buy 20",
-      "brief": "Reports indicate Bangladesh has agreed to purchase 20 fighter jets from China, following aggressive marketing by Beijing highlighting the aircraft's performance metrics against India.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/world/china-markets-pakistan-s-j-10c-performance-against-india-in-op-sindoor-as-bangladesh-agrees-to-buy-20-jets-report-11798302444740.html",
-      "dateLocation": "2026-12-26 | Livemint"
-    },
-    {
-      "headline": "IRS Launches New $1,700 School Tax Credit Starting January",
-      "brief": "The Internal Revenue Service is preparing to roll out a new $1,700 school tax credit on January 1, allowing qualifying families to deduct specific educational expenses for the upcoming tax year.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/world/money/irs-1700-school-tax-credit-starts-january-1-who-qualifies-which-education-expenses-count-and-how-can-families-benefit-in-2027/articleshow/137062319.cms",
-      "dateLocation": "2026-12-26 | Economic Times"
-    },
-    {
-      "headline": "Hotels Experience Strong Holiday Surge in Demand",
-      "brief": "The hospitality industry is reporting a robust surge in holiday bookings as consumer travel demand remains high across major tourist destinations heading into the year-end celebrations.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/hotels-check-in-a-holiday-surge-as-demand-runs-hot/articleshow/137069048.cms",
-      "dateLocation": "2026-12-26 | Economic Times"
-    },
-    {
-      "headline": "Government Weighs Raw Hair Export Curbs Amid Domestic Shortages",
-      "brief": "Indian trade authorities are actively considering export restrictions on raw human hair to stabilize local processing industries facing severe material shortages and rising costs.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms",
-      "dateLocation": "2026-12-26 | Economic Times"
-    },
-    {
-      "headline": "Israeli Military Strikes Senior Hezbollah Member Near Capital",
-      "brief": "The Israeli military announced it conducted a targeted strike against a senior Hezbollah operative in the Mount Lebanon region, marking one of the closest military actions to Beirut since the recent ceasefire.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
-      "dateLocation": "2026-12-26 | The Hindu"
+      "headline": "Severe Weather Disrupts Travel Across U.S. Coasts",
+      "brief": "A potent nor'easter on the East Coast and a series of heavy Pacific storms on the West Coast have combined to create major holiday travel disruptions and safety concerns.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/us-news/noreaster-on-the-east-coast-series-of-pacific-storms-on-the-west-force-americans-to-gear-up-for-holiday-travel-chaos-11798334531918.html",
+      "dateLocation": "December 27, 2026 | Livemint"
     }
   ],
   "markets": [
@@ -102,9 +88,9 @@
     },
     {
       "name": "SENSEX",
-      "level": 82141.19,
-      "change": -824.1399999999994,
-      "changePct": -0.9933546940631701
+      "level": 82179.2,
+      "change": -786.1000000000058,
+      "changePct": -0.9475045591349707
     },
     {
       "name": "USD/INR",
@@ -139,8 +125,8 @@
     {
       "name": "NIKKEI 225",
       "level": 60245.04,
-      "change": -370.34999999999854,
-      "changePct": -0.6109834482628892
+      "change": -370.3600000000006,
+      "changePct": -0.6109998449238982
     },
     {
       "name": "S&P 500",
@@ -156,15 +142,15 @@
     },
     {
       "name": "BTC",
-      "level": 49264.24,
-      "change": -593.6430000000037,
-      "changePct": -1.1906702897914934
+      "level": 49307.66,
+      "change": 10.195000000006985,
+      "changePct": 0.02068057657732905
     },
     {
       "name": "ETH",
-      "level": 1572.74,
-      "change": -15.152199999999993,
-      "changePct": -0.9542335430578974
+      "level": 1579.67,
+      "change": 1.5921000000000731,
+      "changePct": 0.10088855562834212
     }
   ]
 }
