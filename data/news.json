@@ -1,148 +1,176 @@
 {
-  "lastUpdated": "2026-12-27T21:52:00.325Z",
+  "lastUpdated": "2026-12-28T04:41:37.749Z",
   "articles": [
     {
-      "headline": "Japan's SMFG Plans Acquisition of India's Yes Bank",
-      "brief": "Japan's Sumitomo Mitsui Financial Group is reportedly planning to acquire India's Yes Bank in a massive Rs 74,000 crore deal, signaling major consolidation and foreign interest in the Indian banking sector.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
-      "dateLocation": "Dec 27, 2026 | Tokyo/New Delhi"
+      "headline": "Axis Bank Reports Cybersecurity Breach Without Operational Impact",
+      "brief": "Axis Bank has disclosed a cybersecurity incident, assuring customers that necessary precautionary measures were promptly initiated and all banking services, digital channels, and payment systems continue to operate without any disruptions or business continuity impacts.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5",
+      "dateLocation": "2026-12-28 | Reuters"
     },
     {
-      "headline": "SK Hynix Commences Production of Advanced HBM4E Chips",
-      "brief": "South Korean semiconductor giant SK Hynix has officially initiated mass production of its HBM4E memory chips, intensifying its high-stakes rivalry with Samsung in the booming AI hardware market.",
+      "headline": "Electrolux Warns of Cyberattack Affecting Australian Stores",
+      "brief": "Electrolux reported a cyberattack on its Australian online stores where a malicious script redirected customers to an unauthorized form, potentially compromising personal data and impacting around 18,000 customers.",
+      "category": "technology",
+      "sourceUrl": "https://www.thehindu.com/sci-tech/technology/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers/article71863867.ece",
+      "dateLocation": "2026-12-28 | The Hindu"
+    },
+    {
+      "headline": "SK Hynix Begins Production of Advanced HBM4E Chips",
+      "brief": "SK Hynix has officially commenced production of its HBM4E memory chips, intensifying its high-stakes rivalry with Samsung in the critical artificial intelligence hardware and semiconductor market.",
       "category": "technology",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-      "dateLocation": "Dec 27, 2026 | Seoul"
+      "dateLocation": "2026-12-28 | Reuters"
     },
     {
-      "headline": "China's Industrial Profit Growth Slumps to Three-Month Low",
-      "brief": "China's industrial profit growth slowed significantly to a three-month low in November, highlighting persistent domestic demand weaknesses and mounting economic pressures heading into the new year.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-      "dateLocation": "Dec 27, 2026 | Beijing"
-    },
-    {
-      "headline": "Turkey Expected to Transfer Russian S-400s to Indonesia",
-      "brief": "Sources report that Turkey is set to begin transferring its controversial Russian-built S-400 missile defense systems to Indonesia in the coming hours, marking a major geopolitical shift.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
-      "dateLocation": "Dec 27, 2026 | Ankara"
-    },
-    {
-      "headline": "Bangladesh Vows Arrest as Hasina Plans Return",
-      "brief": "While India's West Bengal region promises security, Bangladeshi authorities have vowed to arrest ousted Prime Minister Sheikh Hasina if she follows through on plans to return home.",
-      "category": "politics",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-      "dateLocation": "Dec 27, 2026 | Dhaka/Kolkata"
-    },
-    {
-      "headline": "US Vastly Underestimated Iran War Campaign, Report Finds",
-      "brief": "A classified government report has revealed that the United States severely underestimated the operational scope and challenges of its military campaign against Iran, highlighting key strategic failures.",
-      "category": "world",
-      "sourceUrl": "https://timesofindia.indiatimes.com/world/middle-east/us-vastly-underestimated-iran-war-campaign-secret-report-flags-major-failures/articleshow/137091351.cms",
-      "dateLocation": "Dec 27, 2026 | Washington"
-    },
-    {
-      "headline": "Satya Nadella Questions Societal Value of the AI Boom",
-      "brief": "Microsoft CEO Satya Nadella has admitted in a public essay that he sometimes questions whether rapid advancements in artificial intelligence will genuinely leave people better off in the long run.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-has-a-confession-about-the-ai-boom-says-while-often-the-scaling-laws-feel-like-theyre-handing-us-superpowers-i-sometimes-catch-myself-wondering-whether-/articleshow/137088168.cms",
-      "dateLocation": "Dec 27, 2026 | San Francisco"
-    },
-    {
-      "headline": "Vaibhav Sooryavanshi Smashes Milestone with 100 T20 Sixes",
-      "brief": "Young batting sensation Vaibhav Sooryavanshi has made cricket history by becoming the youngest player to hit 100 T20 sixes in a single calendar year following a blistering performance.",
-      "category": "sports",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/sports/cricket/vaibhav-sooryavanshi-becomes-youngest-batter-to-hit-100-sixes-in-t20-cricket-in-a-calendar-year-smashes-fastest-t20i-fifty-in-17-balls/articleshow/137085253.cms",
-      "dateLocation": "Dec 27, 2026 | New Delhi"
-    },
-    {
-      "headline": "India Proposes Strict Tracking for Codeine Cough Syrups",
-      "brief": "Uttar Pradesh has submitted stringent proposals to the central government aimed at enhancing the regulation, tracking, and risk-based inspections of codeine-based pharmaceutical manufacturing units.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
-      "dateLocation": "Dec 27, 2026 | Lucknow"
-    },
-    {
-      "headline": "Pune Imposes Strict Alternate-Day Water Supply and Fines",
-      "brief": "Citing severely depleted dam reserves and deficient rainfall, the Pune Municipal Corporation has announced alternate-day water rationing alongside steep fines of up to ₹10,000 for water wastage.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/pune-water-cuts-pmc-announces-alternate-day-supply-from-dec-30-strict-rules-10-000-fine-for-wastage-11798388177226.html",
-      "dateLocation": "Dec 27, 2026 | Pune"
-    },
-    {
-      "headline": "Kaul Edges Out Shubhankar to Clinch TATA Open Golf",
-      "brief": "In a thrilling conclusion to the tournament, Kaul outperformed competitor Shubhankar by a single shot to secure the prestigious TATA Open championship title.",
-      "category": "sports",
-      "sourceUrl": "https://www.thehindu.com/sport/other-sports/kaul-edges-out-shubhankar-by-one-shot-to-clinch-tata-open/article71862577.ece",
-      "dateLocation": "Dec 27, 2026 | India"
-    },
-    {
-      "headline": "ECB Rules Outlaw Interest-Free Funding for MNC Arms",
-      "brief": "New external commercial borrowing regulations implemented by authorities will strip multinational corporate subsidiaries of their access to interest-free funding from parent companies.",
+      "headline": "Japan's SMFG Plans Massive Acquisition of Yes Bank",
+      "brief": "Japan's SMFG is planning a major open offer to acquire a controlling 51% stake in India's Yes Bank in a transaction potentially valued at over $8 billion, aiming to transform the lender into a subsidiary.",
       "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/banking/finance/banking/mnc-arms-lose-access-to-interest-free-parent-funding-under-new-ecb-rules/articleshow/137090329.cms",
-      "dateLocation": "Dec 27, 2026 | Mumbai"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
+      "dateLocation": "2026-12-28 | Reuters"
     },
     {
-      "headline": "Rahul Gandhi Demands Supreme Court Probe Into Bengal Death",
-      "brief": "Senior political leader Rahul Gandhi has strongly condemned a recent police firing incident in West Bengal that resulted in a truck driver's death, demanding a court-monitored investigation.",
+      "headline": "Centre Weighs Conservative 11% Nominal Growth for FY28 Budget",
+      "brief": "The Indian government is considering a conservative 11% nominal GDP growth assumption for the upcoming FY28 budget, balancing strict fiscal consolidation targets against persistent global uncertainties and fluctuating inflation trajectories.",
+      "category": "finance",
+      "sourceUrl": "https://www.livemint.com/news/centre-weighs-11-nominal-growth-assumption-for-fy28-budget-11798366747682.html",
+      "dateLocation": "2026-12-28 | Livemint"
+    },
+    {
+      "headline": "Indian Shares Open Lower Amid Weakness in Banking Sector",
+      "brief": "Indian benchmark equity indices opened on a lower note, dragged down by widespread losses across major lending institutions and ongoing macroeconomic cautiousness heading into the year-end.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+      "dateLocation": "2026-12-28 | Reuters"
+    },
+    {
+      "headline": "Parliament Winter Session Set for Key Debate on Tribal Rights",
+      "brief": "The Winter Session of the Indian Parliament is scheduled to feature extensive discussions on tribal developments and rights in the Lok Sabha, following a consensus reached between the government and persistent opposition members.",
       "category": "politics",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/murder-in-cold-blood-is-not-justice-rahul-gandhi-seeks-sc-monitored-probe-into-truck-drivers-death-in-bengal-police-firing/articleshow/137088375.cms",
-      "dateLocation": "Dec 27, 2026 | New Delhi"
+      "sourceUrl": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+      "dateLocation": "2026-12-28 | The Hindu"
     },
     {
-      "headline": "Himachal Pradesh Issues High Alert Amid Heavy Snowfall",
-      "brief": "Severe weather conditions have blocked nearly 183 roads across Himachal Pradesh, prompting local police to place seven districts on high alert as tourist vehicle inflows surge.",
+      "headline": "Trump Backs Down From Signing Semiconductor Export Control Bill",
+      "brief": "US President Donald Trump announced he will allow the bipartisan semiconductor export control legislation to become law without his signature, warning that the restrictions could negatively impact American farmers and push China toward self-reliance.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/us-news/donald-trump-backs-out-of-signing-chip-export-bill-says-he-will-allow-the-misguided-legislation-to-move-forward-11798420803947.html",
+      "dateLocation": "2026-12-28 | Livemint"
+    },
+    {
+      "headline": "Lawmakers Urge Caution Against US Military Action in Cuba",
+      "brief": "Both Democratic and Republican lawmakers have strongly cautioned the Trump administration against pursuing military intervention in Cuba, warning that unprovoked escalation could destabilize the region and spark an unnecessary conflict.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/us-news/democrats-republicans-warn-against-military-action-as-donald-trump-says-us-has-a-chance-to-free-cuba-11798424302861.html",
+      "dateLocation": "2026-12-28 | Livemint"
+    },
+    {
+      "headline": "Bangladesh Braces for Sheikh Hasina's Return Amid Heavy Unrest",
+      "brief": "Ousted former Prime Minister Sheikh Hasina has neared the India-Bangladesh border for a risky political return despite facing severe legal threats and a death sentence, prompting violent clashes and strict army deployments in Dhaka.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+      "dateLocation": "2026-12-28 | Reuters"
+    },
+    {
+      "headline": "Sudan Recalls Ambassador to Ethiopia Following Border Airstrike",
+      "brief": "The Sudanese government has recalled its ambassador to Ethiopia for urgent consultations after alleging that an aggressive airstrike and military assault on its eastern border originated from Ethiopian territory.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/sudan-recalls-its-ambassador-to-ethiopia-after-border-airstrike-11798421695324.html",
+      "dateLocation": "2026-12-28 | Livemint"
+    },
+    {
+      "headline": "Israel Escalates Strikes in Lebanon, Killing Hezbollah Chief",
+      "brief": "Middle East tensions escalated sharply over the weekend as Israeli forces intensified military operations in Lebanon, resulting in the targeted death of a senior Hezbollah military commander.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/world/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare-11798413328465.html",
+      "dateLocation": "2026-12-28 | Livemint"
+    },
+    {
+      "headline": "Vaibhav Sooryavanshi Breaks Records as India Sweeps Series",
+      "brief": "Young Indian opening batsman Vaibhav Sooryavanshi smashed a blistering 66 off 25 balls against Sri Lanka, securing a 17-run victory in Pune and completing a dominant 3-0 T20 series sweep for India.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-scripts-history-surpasses-dhoni-pant-gill-and-sehwag-in-t20i-record-books/articleshow/137095958.cms",
+      "dateLocation": "2026-12-28 | Times of India"
+    },
+    {
+      "headline": "Andhra Pradesh Youth Tests Negative for Nipah Virus",
+      "brief": "Health authorities in Andhra Pradesh confirmed that tests conducted at the National Institute of Virology on a 17-year-old boy from Palnadu district came back negative for the Nipah virus.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/boy-from-palnadu-district-in-andhra-pradesh-tests-negative-for-nipah-virus/article71861972.ece",
+      "dateLocation": "2026-12-28 | The Hindu"
+    },
+    {
+      "headline": "Redeployment of Pulmonology Professors Alarms Medical Experts",
+      "brief": "Medical professionals in Tamil Nadu have expressed serious concern over the recent administrative redeployment of pulmonology professors, urging health authorities to restore Respiratory Medicine as an independent mandatory department.",
+      "category": "health",
+      "sourceUrl": "https://www.thehindu.com/news/cities/Madurai/redeployment-of-pulmonology-professors-alarms-doctors-in-tamil-nadu/article71861583.ece",
+      "dateLocation": "2026-12-28 | The Hindu"
+    },
+    {
+      "headline": "Severe Fire at Delhi Guest House Leaves Two Dead",
+      "brief": "A major fire erupted in a five-storey guest house located in northeast Delhi's Kabir Nagar, resulting in two fatalities and seven injuries as emergency responders deployed multiple fire tenders to contain the blaze.",
       "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/himachal-snowfall-183-roads-blocked-4-lakh-vehicles-enter-why-has-police-put-7-districts-on-alert-11798388026209.html",
-      "dateLocation": "Dec 27, 2026 | Shimla"
+      "sourceUrl": "https://www.thehindu.com/news/cities/Delhi/fire-in-oyo-guest-house-in-kabir-nagar-delhi/article71863862.ece",
+      "dateLocation": "2026-12-28 | The Hindu"
     },
     {
-      "headline": "China Plans Aggressive Fiscal Spending to Boost Economy",
-      "brief": "Beijing has outlined comprehensive plans to significantly increase government spending in the coming year in a concerted effort to stabilize and stimulate slowing domestic economic growth.",
+      "headline": "Indian Railways Proposes Heavy Fines for Damaging Train Property",
+      "brief": "A new amendments bill proposed by Indian Railways introduces hefty on-the-spot fines ranging from Rs 2,000 to Rs 3,000 for stealing linen, damaging seats, or engaging in stone-pelting, aiming to significantly bolster passenger safety.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/railways-amendment-bill-proposes-rs-2000-fine-for-taking-blankets-and-linen-rs-3000-for-damaging-seats-and-stone-pelting-offenders-who-fail-to-pay-could-face-jail-bill-also-proposes-enabling-a-separate-regulatory-framework-for-bullet-trains-high-speed-corridors/articleshow/137095936.cms",
+      "dateLocation": "2026-12-28 | Times of India"
+    },
+    {
+      "headline": "IMD Issues Widespread Weather Warnings for Winter Rains and Fog",
+      "brief": "The India Meteorological Department has issued widespread weather alerts warning of unseasonal winter rain, dense fog, and dropping temperatures across northern, central, and Himalayan regions of the country.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/india/imd-weather-warnings-today-december-28-delhi-wakes-up-to-winter-rain-check-cold-wave-and-fog-alerts-in-various-states-11798427248650.html",
+      "dateLocation": "2026-12-28 | Livemint"
+    },
+    {
+      "headline": "Oil Prices Fall as US Pushes for Direct Talks With Iran",
+      "brief": "Crude oil prices declined in international markets following reports that the US administration is pursuing direct diplomatic discussions with Iran, helping to ease geopolitical supply risk premiums in the Middle East.",
       "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
-      "dateLocation": "Dec 27, 2026 | Beijing"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+      "dateLocation": "2026-12-28 | Reuters"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25280.4,
-      "change": -245.59999999999854,
-      "changePct": -0.9621562328606069
+      "level": 25178.35,
+      "change": -102.05000000000291,
+      "changePct": -0.40367241024668477
     },
     {
       "name": "SENSEX",
-      "level": 82179.2,
-      "change": -786.1000000000058,
-      "changePct": -0.9475045591349707
+      "level": 81971.92,
+      "change": -207.27999999999884,
+      "changePct": -0.25222927456095806
     },
     {
       "name": "USD/INR",
-      "level": 92.93,
-      "change": 0.10300000000000864,
-      "changePct": 0.1109590959526955
+      "level": 93.1775,
+      "change": 0.24749999999998806,
+      "changePct": 0.2663294953190445
     },
     {
       "name": "GOLD",
-      "level": 3651.5,
-      "change": 4.800000000000182,
-      "changePct": 0.13162585351139885
+      "level": 3610.1,
+      "change": -36.59999999999991,
+      "changePct": -1.0036471330243757
     },
     {
       "name": "SILVER",
-      "level": 42.81,
-      "change": 0.05700000000000216,
-      "changePct": 0.13332397726475842
+      "level": 41.985,
+      "change": -0.7680000000000007,
+      "changePct": -1.7963651673566783
     },
     {
       "name": "BRENT",
-      "level": 87.94,
-      "change": -0.28000000000000114,
-      "changePct": -0.31738834731353566
+      "level": 88.16,
+      "change": -0.060000000000002274,
+      "changePct": -0.06801178871004565
     },
     {
       "name": "FTSE 100",
@@ -152,9 +180,9 @@
     },
     {
       "name": "NIKKEI 225",
-      "level": 60245.04,
-      "change": -370.3600000000006,
-      "changePct": -0.6109998449238982
+      "level": 60045.67,
+      "change": -199.37000000000262,
+      "changePct": -0.33093180783015935
     },
     {
       "name": "S&P 500",
@@ -170,15 +198,15 @@
     },
     {
       "name": "BTC",
-      "level": 49564.42,
-      "change": 266.95500000000175,
-      "changePct": 0.5415187170374821
+      "level": 48303.66,
+      "change": -937.6059999999998,
+      "changePct": -1.9041062023060082
     },
     {
       "name": "ETH",
-      "level": 1582.92,
-      "change": 4.842100000000073,
-      "changePct": 0.30683529628037204
+      "level": 1555.66,
+      "change": -21.986599999999953,
+      "changePct": -1.393632769214598
     }
   ]
 }
