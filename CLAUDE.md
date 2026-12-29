@@ -16,7 +16,7 @@ AI-curated daily news site. A cron job pulls RSS feeds, Gemini filters them to 1
 - `app/layout.tsx`, `app/globals.css`: shell and global styles; `layout.tsx` also loads Google Analytics (GA4 ID `G-D6MHKET13E`) via `next/script`
 - `app/icon.svg`: site favicon (Next.js auto-detects it; replace the file to change it)
 - `config/feeds.ts`: RSS feed URLs (`FEEDS` array); `config/markets.ts`: ticker instruments (symbol, icon, prefix)
-- `app/MarketTicker.tsx`: scrolling market ticker (server component)
+- `app/MarketTicker.tsx`: market ticker items (server component); `app/TickerScroller.tsx` (client) handles auto-scroll, swipe, wheel and pause
 - `scripts/run-cron.ts`: fetch feeds + market quotes, prompt Gemini, write `data/news.json`
 - `.github/workflows/cron.yml`: runs the cron every 6 hours and auto-commits `data/news.json`
 

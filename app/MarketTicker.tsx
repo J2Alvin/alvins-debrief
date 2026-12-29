@@ -1,4 +1,4 @@
-import Marquee from "react-fast-marquee";
+import TickerScroller from "./TickerScroller";
 import { MARKETS } from "../config/markets";
 
 export interface MarketQuote {
@@ -26,7 +26,7 @@ export default function MarketTicker({ markets }: { markets?: MarketQuote[] }) {
 
   return (
     <div className="sticky top-0 z-50 bg-[#111111] text-[#F9F9F7] py-2 border-b border-[#111111] overflow-hidden">
-      <Marquee speed={40} gradient={false} className="font-mono text-xs uppercase tracking-widest">
+      <TickerScroller>
         {items.length > 0 ? (
           items.map((m) => {
             const up = m.change >= 0;
@@ -47,7 +47,7 @@ export default function MarketTicker({ markets }: { markets?: MarketQuote[] }) {
         ) : (
           <span className="mx-4">MARKET DATA UNAVAILABLE ✦ CHECK BACK AFTER THE NEXT REFRESH</span>
         )}
-      </Marquee>
+      </TickerScroller>
     </div>
   );
 }
