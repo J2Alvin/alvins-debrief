@@ -1,125 +1,103 @@
 {
-  "lastUpdated": "2026-12-29T14:30:34.847Z",
+  "lastUpdated": "2026-12-29T23:03:09.638Z",
   "articles": [
     {
-      "headline": "Andhra Pradesh Police Busts Major Terror and Espionage Ring",
-      "brief": "The Andhra Pradesh police successfully uncovered a dangerous ISIS-linked terror and espionage network in 2026, according to the state DGP. While overall crime rates dipped by over 11 percent, cybercrimes surged by 20 percent, prompting authorities to ramp up technological modernization and focused crime prevention strategies across the region.",
+      "headline": "SpaceX Seeks US Approval for Lunarlink Satellite Network",
+      "brief": "SpaceX has formally applied for US regulatory approval to deploy the Lunarlink satellite network around the moon, expanding commercial space communication infrastructure.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
+      "dateLocation": "December 29, 2026 | Washington / Reuters"
+    },
+    {
+      "headline": "Ericsson CEO Urges Telecom Giants to Match Starlink Scale",
+      "brief": "Ericsson's chief executive has warned European telecom operators that fragmentation across dozens of mobile networks limits their ability to compete with Starlink and fund 6G and AI upgrades.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/ericsson-ceo-sends-message-to-44-telecom-companies-across-europe-says-that-to-compete-with-elon-musks-starlink-all-of-us-need-to-/articleshow/137139217.cms",
+      "dateLocation": "December 29, 2026 | Stockholm / Times of India"
+    },
+    {
+      "headline": "Argentina Raises Golden Passport Price to $500,000",
+      "brief": "Argentina has increased the cost of its golden passport program to half a million dollars while introducing strict new residency requirements for applicants.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk?oc=5",
+      "dateLocation": "December 29, 2026 | Buenos Aires / Reuters"
+    },
+    {
+      "headline": "India Stocks Fall as Elevated Oil Prices Weigh on Markets",
+      "brief": "Indian shares suffered losses led heavily by banking stocks, as elevated international crude oil prices negatively impacted investor sentiment.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
+      "dateLocation": "December 29, 2026 | Mumbai / Reuters"
+    },
+    {
+      "headline": "UN Security Council Spars Over Recent US Airstrikes on Cuba",
+      "brief": "Top US and Cuban diplomats clashed fiercely at an emergency UN Security Council meeting over Washington's recent airstrikes, with the US defending the military action.",
+      "category": "world",
+      "sourceUrl": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+      "dateLocation": "December 29, 2026 | United Nations / The Hindu"
+    },
+    {
+      "headline": "Cuban Armed Forces Enter Full Combat Readiness After Strikes",
+      "brief": "Following US airstrikes, Cuban officials announced that the country's armed forces have been placed in a state of full combat readiness amid rising international diplomatic tensions.",
+      "category": "world",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/cuban-armed-forces-in-full-combat-readiness-envoy-says-at-un-security-council-meeting-after-us-strikes/articleshow/137148010.cms",
+      "dateLocation": "December 29, 2026 | Havana / Economic Times"
+    },
+    {
+      "headline": "Bangladesh Unrest Death Toll Rises to 17 Amid Political Crisis",
+      "brief": "The death toll from ongoing civil unrest in Bangladesh linked to former leader Sheikh Hasina has climbed to 17, with authorities arresting a former cricketer.",
+      "category": "politics",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2szVU9IMTM2eEx6bVBkQVBPMFFxSjhiaTZHNmR5YVhONjI2UEt0R1ZIaHVjd0xBbHo2REtvZl9JakNEeEV5bEFSSWlPQlBJcFJiRmlZSEhRdTlBcGRaYW5wZmFXZ1FUTm5tRlZuZ1ZUeE9hbEdCMDFQdUxYd1lYNjdkRVpsOU53eUtZRXZsTS1hQlhBTklUREVsdHllYTlOVTRoRXVRdzJwUl9nY3pwdmMtekZkeE90SnNLSGdvTEk?oc=5",
+      "dateLocation": "December 29, 2026 | Dhaka / Reuters"
+    },
+    {
+      "headline": "West Bengal CM Announces Plans to Implement Uniform Civil Code",
+      "brief": "West Bengal Chief Minister declared intentions to implement a Uniform Civil Code and make Vande Mataram mandatory across all schools in the state.",
+      "category": "politics",
+      "sourceUrl": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
+      "dateLocation": "December 29, 2026 | Kolkata / The Hindu"
+    },
+    {
+      "headline": "Parliament Approves Amendments for India Bullet Train Operations",
+      "brief": "The Indian Parliament has officially approved key amendments to the Railways Act, providing a crucial legal framework necessary for high-speed bullet train operations.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/transportation/railways/parliament-approves-amendments-to-the-railways-act-paving-the-way-for-indias-bullet-train-operations/articleshow/137149616.cms",
+      "dateLocation": "December 29, 2026 | New Delhi / Economic Times"
+    },
+    {
+      "headline": "India's SpiceJet Extends Flight Suspensions Amid Cash Crunch",
+      "brief": "Struggling to secure immediate cash flow, India's SpiceJet has extended its ongoing flight suspensions for a third consecutive time, deepening operational concerns.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkF2SGpJdkdhcmpNZGlJWGc3RUJ1aWVrZTRrdjZGaXVWY3ZyaEk3UlV0c200RXBqXzA4aC1NNWdlMEN4SkhNYzVnYjhPWkpnQjhnc24ydWRyMmx4ZFhLZEtSMWp2TzY3ei1zMkFEb1RNSnlVdG5sSTU5OWM1YWI2ZFBqdzdjckRtdmRDbjJSRE1MTjJrUlF2czlUdXM5TGthdmlRaURXWEhvaFdZVjl1OVhTcW8ydlNhbGV5cmNrc0VzZw?oc=5",
+      "dateLocation": "December 29, 2026 | New Delhi / Reuters"
+    },
+    {
+      "headline": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+      "brief": "An Indian seafarer was killed following a suspected drone attack targeting a vessel navigating through the volatile Strait of Hormuz.",
       "category": "general",
-      "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-police-busted-isis-terror-links-espionage-racket-in-2026-says-dgp/article71868883.ece",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Amaravati, India"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5",
+      "dateLocation": "December 29, 2026 | New Delhi / Reuters"
     },
     {
-      "headline": "US Strikes Cuban Military Base, Escalating Regional Tensions",
-      "brief": "The US military launched targeted strikes against a Cuban military base in the early hours of Monday morning, drawing sharp international focus. Analysts and officials are assessing the fallout of the attack, particularly concerning alleged drone and weapons threats originating from the island nation and the geopolitical repercussions of severed diplomatic ties.",
-      "category": "world",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Washington/Havana"
+      "headline": "Kashmir Avalanche Toll Climbs as Two Truckers Rescued Alive",
+      "brief": "The death toll from severe avalanches in Jammu and Kashmir has reached 25, even as rescue teams successfully pulled two truck drivers alive after four days under snow.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/2-drivers-buried-under-snow-for-days-in-drass-rescued-7-more-bodies-push-avalanche-death-toll-to-25/articleshow/137150873.cms",
+      "dateLocation": "December 29, 2026 | Srinagar / Times of India"
     },
     {
-      "headline": "Putin Admits Russian Cruise Missile Breached Finnish Airspace",
-      "brief": "Russian President Vladimir Putin acknowledged that a Russian cruise missile entered Finnish airspace during a phone call with Finnish President Alexander Stubb. Moscow claimed that an accidental technical error was entirely responsible for the dangerous cross-border incursion, which has raised immediate security concerns across northern Europe.",
-      "category": "world",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Helsinki/Moscow"
-    },
-    {
-      "headline": "India Approves Five New Firms for Rare-Earth Magnet Plants",
-      "brief": "India's ambitious ₹7,280 crore rare-earth magnet initiative has advanced significantly as five private firms secured official government approval to establish advanced manufacturing plants. The strategic move aims to bolster domestic industrial self-reliance, secure critical mineral supply chains, and reduce heavy reliance on foreign technological components.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-rs-7280-crore-rare-earth-magnet-bet-takes-shape-as-five-firms-get-nod-to-set-up-plants/articleshow/137135564.cms",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | New Delhi, India"
-    },
-    {
-      "headline": "Government Extends Sugar Stock Restrictions Until March 2027",
-      "brief": "The central government has officially extended strict sugar stock limits for bulk consumers through March 31, 2027. The regulatory measure is designed to maintain steady domestic availability, curb speculative hoarding, and effectively stabilize retail sugar prices amidst fluctuating agricultural output and seasonal demand cycles.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/agriculture/govt-extends-sugar-stock-limits-for-bulk-consumers-till-march-31-2027/articleshow/137140555.cms",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | New Delhi, India"
-    },
-    {
-      "headline": "ED Arrests Gurugram Real Estate Developer Over Fund Diversion",
-      "brief": "The Enforcement Directorate has arrested Ninaniya Estates Managing Director Prateik Rao in connection with an alleged ₹165-crore investor fund diversion scheme linked to two major Gurugram projects. Investigators claim that funds promised for timely property delivery were improperly siphoned off to repay unrelated loans and service prior investors.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/ed-arrests-gurugram-real-estate-builder-prateik-rao-over-165-crore-investor-fund-diversion-what-is-the-case-11798547313702.html",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Gurugram, India"
-    },
-    {
-      "headline": "Government Considers Airfare Caps Amid Surging Travel Costs",
-      "brief": "Civil Aviation Minister K Rammohan Naidu announced that the central government is monitoring surging airfares and remains fully prepared to impose price caps in exceptional market situations. While maintaining sensitivity toward passenger financial burdens, the ministry is balancing these concerns with the long-term economic sustainability of commercial airlines.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/india/will-airfares-be-capped-again-naidu-explains-when-govt-may-intervene-says-ministry-sensitive-to-issue-what-is-the-said-11798548711471.html",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | New Delhi, India"
-    },
-    {
-      "headline": "Delhi High Court Penalizes Lawyer Over AI-Drafted Petition",
-      "brief": "The Delhi High Court imposed a ₹10,000 cost on a legal counsel after discovering an unverified, AI-generated petition containing major errors. The flawed court filing featured non-existent petitioners and exposed a leftover system prompt reading 'To be filled, see Filing Note', highlighting growing judicial scrutiny over unchecked artificial intelligence use.",
-      "category": "technology",
-      "sourceUrl": "https://www.livemint.com/news/india/lawyers-ai-drafted-petition-backfires-delhi-high-court-spots-leftover-prompt-imposes-10-000-costs-11798544278903.html",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | New Delhi, India"
-    },
-    {
-      "headline": "BYD Surpasses Tesla to Become World's Leading EV Seller",
-      "brief": "Fifteen years after Tesla chief Elon Musk publicly dismissed BYD's prospects in China, the Chinese electric vehicle manufacturer has officially outpaced Tesla to become the largest global seller of electric cars. BYD delivered over 2.25 million EVs in 2025, eclipsing Tesla's 1.64 million deliveries during the same period.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-once-said-byd-should-focus-on-making-sure-they-dont-die-in-china-15-years-later-it-outsells-tesla-globally-and-its-top-executive-says-i-dont-/articleshow/137134694.cms",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Beijing/Global"
-    },
-    {
-      "headline": "England Crumbles to South Africa in Second Test Defeat",
-      "brief": "England suffered a comprehensive and chastening defeat in the second Test against South Africa at Centurion Park. The touring side's top order was completely steamrollered by a potent South African bowling attack, leaving England searching for answers ahead of the remaining matches in the series.",
-      "category": "sports",
-      "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Centurion, South Africa"
-    },
-    {
-      "headline": "Steve Smith Matches Ponting's Record at Melbourne Cricket Ground",
-      "brief": "Australian batsman Steve Smith delivered a gritty half-century against New Zealand, notching his 64th score above fifty to equal Ricky Ponting's historic record at the Melbourne Cricket Ground. Smith's disciplined defensive approach anchored Australia's fourth-day fightback amidst challenging pitch conditions and aggressive swing bowling.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/steve-smith-equals-ricky-pontings-mcg-record-with-gritty-half-century-against-new-zealand/articleshow/137140279.cms",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Melbourne, Australia"
-    },
-    {
-      "headline": "NHS Issues Urgent Health Warning Over Festive Heart Attack Spike",
-      "brief": "The UK National Health Service has issued a high-alert warning urging the public to remain vigilant regarding a noticeable spike in heart attacks during the winter festive period. Health officials published key physical warning signs to watch out for, aiming to reduce emergency room pressures and prevent preventable cardiac fatalities.",
+      "headline": "Severe Winter Storms Threaten California With Heavy Rainfall",
+      "brief": "California is bracing for an intense wave of pounding rain and dangerous blizzards as back-to-back atmospheric rivers driven by El Niño systems make landfall.",
       "category": "health",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | London, United Kingdom"
+      "sourceUrl": "https://www.livemint.com/news/us-news/storms-to-blitz-california-while-nor-easter-power-outages-linger-11798572172476.html",
+      "dateLocation": "December 29, 2026 | Los Angeles / LiveMint"
     },
     {
-      "headline": "Rotary Clubs Donate Critical Neonatal Equipment in Chennai",
-      "brief": "Local Rotary Clubs have stepped forward to donate advanced neonatal medical equipment to the Kanchi Kamakoti Childs Trust Hospital in Chennai. The newly contributed devices are specifically engineered to provide critical support for newborn resuscitation, precise thermal management, and advanced clinical respiratory care.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/cities/chennai/rotary-clubs-donate-neonatal-equipment-to-kkcth/article71869119.ece",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Chennai, India"
-    },
-    {
-      "headline": "Rift Deepens Within Bihar's INDIA Bloc Opposition Alliance",
-      "brief": "Political tensions within the RJD-Congress opposition alliance in Bihar escalated significantly as the state Congress chief openly declared that a severe betrayal had occurred. Disagreements over coalition governance and seat-sharing frameworks have strained intra-alliance coordination ahead of upcoming legislative electoral battles.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/national/bihar/rift-in-rjd-congress-alliance-in-bihar-deepens-state-congress-chief-says-a-betrayal-has-been-committed/article71865241.ece",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Patna, India"
-    },
-    {
-      "headline": " Samajwadi Party MP Questions Accuracy of Uttar Pradesh Electoral Rolls",
-      "brief": "Samajwadi Party MP Dharmendra Yadav has raised serious concerns regarding voter list accuracy in Uttar Pradesh, claiming that individual voters have been improperly listed up to 14 times on electoral rolls. Yadav criticized the Election Commission for registering voters without implementing rigorous physical verification protocols.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/national/some-voters-listed-14-times-on-up-electoral-rolls-says-sp-mp/article71868830.ece",
-      "sourceDate": "2026-12-29",
-      "dateLocation": "December 29, 2026 | Lucknow, India"
+      "headline": "German Police Suspect Deliberate Blast in Building Collapse",
+      "brief": "German law enforcement authorities have launched an investigation suspecting a deliberate explosion following a deadly structural collapse in a residential building.",
+      "category": "sports",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
+      "dateLocation": "December 29, 2026 | Berlin / Reuters"
     }
   ],
   "markets": [
@@ -137,33 +115,33 @@
     },
     {
       "name": "USD/INR",
-      "level": 93.5725,
-      "change": 0.09250000000000114,
-      "changePct": 0.09895164741121217
+      "level": 93.567,
+      "change": 0.08699999999998909,
+      "changePct": 0.09306803594350566
     },
     {
       "name": "GOLD",
-      "level": 3600.6,
-      "change": -2.5,
-      "changePct": -0.06938469651133747
+      "level": 3556.2,
+      "change": -8,
+      "changePct": -0.22445429549408005
     },
     {
       "name": "SILVER",
-      "level": 42.385,
-      "change": 0.49099999999999966,
-      "changePct": 1.1720055377858398
+      "level": 41.395,
+      "change": -0.07699999999999818,
+      "changePct": -0.18566743827160054
     },
     {
       "name": "BRENT",
-      "level": 88.03,
-      "change": 0.04000000000000625,
-      "changePct": 0.045459711330840154
+      "level": 86.92,
+      "change": -0.2600000000000051,
+      "changePct": -0.2982335398027129
     },
     {
       "name": "FTSE 100",
-      "level": 10937.24,
-      "change": -0.7600000000002183,
-      "changePct": -0.006948253794114265
+      "level": 10945.47,
+      "change": 7.469999999999345,
+      "changePct": 0.0682940208447554
     },
     {
       "name": "NIKKEI 225",
@@ -173,27 +151,27 @@
     },
     {
       "name": "S&P 500",
-      "level": 7412.08,
-      "change": -6.890000000000327,
-      "changePct": -0.09287003451962102
+      "level": 7393.4,
+      "change": -25.57000000000062,
+      "changePct": -0.34465700764392654
     },
     {
       "name": "NASDAQ",
-      "level": 25065.338,
-      "change": -25.29200000000128,
-      "changePct": -0.10080257052135111
+      "level": 24936.332,
+      "change": -154.2980000000025,
+      "changePct": -0.6149626374467381
     },
     {
       "name": "BTC",
-      "level": 48340.75,
-      "change": -624.760000000002,
-      "changePct": -1.2759184985513312
+      "level": 48135.13,
+      "change": -830.3800000000047,
+      "changePct": -1.6958467296674835
     },
     {
       "name": "ETH",
-      "level": 1550.68,
-      "change": -22.16619999999989,
-      "changePct": -1.4093049911682332
+      "level": 1537.8,
+      "change": -35.0462,
+      "changePct": -2.2282026049336547
     }
   ]
 }
