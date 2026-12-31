@@ -1,161 +1,154 @@
 {
-  "lastUpdated": "2026-12-31T04:56:23.148Z",
+  "lastUpdated": "2026-12-31T14:00:00.000Z",
   "articles": [
     {
-      "headline": "NSA Identifies Vulnerable Cryptographic Algorithms Amid Escalating Cybersecurity Threats",
-      "brief": "Following weeks of widespread industry speculation, the National Security Agency has officially identified specific vulnerable cryptographic algorithms, triggering urgent calls for federal agencies and enterprise networks to upgrade their security architecture before sophisticated quantum threats materialize.",
+      "headline": "Deadly Avalanche Strikes Indian Kashmir Amid Severe Snowfall",
+      "brief": "At least 65 people have died following a massive avalanche in Indian Kashmir, triggered by decades-worst snowfall. Officials report severe communication breakdowns, leaving many trapped while rescue operations face immense weather challenges.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
+      "dateLocation": "Dec 31, 2026 | Srinagar"
+    },
+    {
+      "headline": "Yes Bank Shares Plunge Following $7.5 Billion SMBC Deal",
+      "brief": "Shares of India's Yes Bank declined sharply after a massive $7.5 billion agreement with SMBC sparked investor concerns regarding equity dilution.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5",
+      "dateLocation": "Dec 31, 2026 | Mumbai"
+    },
+    {
+      "headline": "India Proposes New Local Battery Storage Manufacturing Rules",
+      "brief": "The Indian government has introduced local battery storage equipment regulations aimed at boosting domestic manufacturing while still permitting the import of individual cells.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3h6aElEWTJaaEVyMWNXY1RVYjRFdkFLM2I0YjVzVjktTW1VUjR2SHliUmNYVUp1T2VycDJzY3paSk82YkVENTZiUXNHdTFZUF9ZTnptRnFNTUZvRFNWUlBIN19oXzVaWkJWVW4yNXlsX2swTkx2ZElicjliR0h3a2M5MU5waWJsVmFDQW81TFZYOVdfU2FIbENhaks2RmlFSjBDaU5taGQ0OFZLTjliN2lFYUtsMkJiZWlKZmk0TTFWTnhZOU9JZ2lJTQ?oc=5",
+      "dateLocation": "Dec 31, 2026 | New Delhi"
+    },
+    {
+      "headline": "NSA Identifies Vulnerable Cryptographic Algorithms Amid Ongoing Scrutiny",
+      "brief": "Following weeks of widespread speculation within the cybersecurity sector, the National Security Agency has officially identified specific cryptographic algorithms deemed vulnerable.",
       "category": "technology",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
-      "dateLocation": "December 31, 2026 | Reuters"
+      "dateLocation": "Dec 31, 2026 | Washington"
     },
     {
-      "headline": "Zoho Reports Major Data Breach Following Targeted Social Engineering",
-      "brief": "Zoho has disclosed a security breach after attackers leveraged social engineering tactics to compromise two employee accounts, copying customer database records including contact details and financial documents. The company urges users to closely monitor official channels for payment requests.",
+      "headline": "India Directs Banks to Run Cyberattack Simulations",
+      "brief": "Amid escalating artificial intelligence-powered threats, Indian authorities have instructed domestic financial institutions to conduct rigorous cyberattack simulations to test defense readiness.",
       "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/zoho-hacked-company-want-everyone-to-read-its-full-security-notice-says-two-employees-/articleshow/137187886.cms",
-      "dateLocation": "December 31, 2026 | Times of India"
-    },
-    {
-      "headline": "Gold Heads for Worst Year Since 2013 on Rate Hikes",
-      "brief": "Gold prices are on track for their worst annual performance since 2013 as aggressive global interest rate hikes and sustained dollar strength heavily diminish the precious metal's safe-haven appeal among institutional investors.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "dateLocation": "December 31, 2026 | Reuters"
-    },
-    {
-      "headline": "Stock Markets Rebound in Early Trade Led by Banking Sector",
-      "brief": "Indian equity markets recovered ground during early trading sessions, driven by strong buying interest in major banking stocks, though rising crude oil prices and ongoing foreign capital outflows capped broader gains.",
-      "category": "finance",
-      "sourceUrl": "https://www.thehindu.com/business/markets/stock-markets-rebound-in-early-trade-on-buying-in-banks/article71875350.ece",
-      "dateLocation": "December 31, 2026 | The Hindu"
-    },
-    {
-      "headline": "India Establishes New Delimitation Commission Led by Justice Satish Sharma",
-      "brief": "The central government has officially constituted a new Delimitation Commission headed by retired Supreme Court judge Justice Satish Chandra Sharma to redraw Lok Sabha and Assembly constituencies ahead of upcoming national legislative frameworks.",
-      "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
-      "dateLocation": "December 31, 2026 | Times of India"
-    },
-    {
-      "headline": "Modi Urges Ministries to Leverage Free Trade Agreements for Exports",
-      "brief": "Prime Minister Narendra Modi instructed government ministries to work closely with state administrations to fully capitalize on newly signed Free Trade Agreements to significantly accelerate India's international export targets.",
-      "category": "politics",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/year-end-council-of-ministers-meet-modi-asks-ministries-to-work-with-states-to-tap-fta-opportunities-and-boost-exports/articleshow/137180011.cms",
-      "dateLocation": "December 31, 2026 | Economic Times"
-    },
-    {
-      "headline": "Sagar Defence Engineering Debuts at Massive $2.3 Billion Valuation",
-      "brief": "Sagar Defence Engineering made a stellar market debut, commanding a valuation of $2.3 billion following strong investor demand amid expanding domestic defense manufacturing initiatives in India.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFlUlN1b20yQzNGRm9TYWJYNFFXVmhzdnjjLWF1T1NpM04yU1dDeE9YQlRCNXNhcks2RFBlV3FfMUszWXgxUFZ1V3p5bHdGYlREMkpiSER5SWJ3NGtiUGdENl9rTHR0amVlLWJsQTBKM3g0V3ZrbGdxTWdHam1wcnl0STZGUmI2SDF3Zll5aDZnOWdieVRVcWw0TGc3OC1pLXJ1M3hPdHJhclBlT3FVQ2c3Zi1KTHc?oc=5",
-      "dateLocation": "December 31, 2026 | Reuters"
-    },
-    {
-      "headline": "Trump Signs Legislation Banning Chinese Vehicles Through 2042",
-      "brief": "US President Donald Trump has signed sweeping new legislation that strictly prevents Chinese-manufactured automobiles from entering American domestic transport networks for at least the next two decades.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/business/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/articleshow/137186905.cms",
-      "dateLocation": "December 31, 2026 | Economic Times"
-    },
-    {
-      "headline": "Kane Williamson Awarded Knighthood in New Zealand Honours List",
-      "brief": "Former New Zealand cricket captain Kane Williamson has received a knighthood in the country's New Year Honours List, honoring his illustrious 16-year international career and immense contributions to the sport.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/sir-kane-williamson-former-new-zealand-captain-receives-knighthood/articleshow/137187696.cms",
-      "dateLocation": "December 31, 2026 | Times of India"
-    },
-    {
-      "headline": "Ashwin Questions Jasprit Bumrah's Workload Management Authority",
-      "brief": "Veteran Indian spinner Ravichandran Ashwin stated that team support staff rather than players should exclusively determine fast bowler Jasprit Bumrah's availability and match workloads during high-profile Test series.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/he-should-not-have-that-power-ashwins-blunt-take-on-jasprit-bumrahs-workload-management/articleshow/137187648.cms",
-      "dateLocation": "December 31, 2026 | Times of India"
-    },
-    {
-      "headline": "Severe Cold Wave and Dense Fog Grips Northern India",
-      "brief": "The India Meteorological Department has issued severe cold wave and dense fog warnings across Delhi, Uttar Pradesh, and neighboring regions, disrupting daily transit as temperatures drop significantly below normal levels.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/india/delhi-braces-for-cold-new-year-imd-warns-of-severe-cold-wave-dense-fog-across-north-india-11798688071314.html",
-      "dateLocation": "December 31, 2026 | Livemint"
-    },
-    {
-      "headline": "California Braces for Catastrophic Flooding and Storms",
-      "brief": "California enters the New Year facing severe weather threats, including catastrophic flooding, landslides, and heavy mountain blizzards, as a powerful series of El Niño-driven storms targets the West Coast.",
-      "category": "health",
-      "sourceUrl": "https://www.livemint.com/news/us-news/california-faces-catastrophic-flooding-as-el-ni-o-fuels-storms-11798661328154.html",
-      "dateLocation": "December 31, 2026 | Livemint"
-    },
-    {
-      "headline": "Russia Anticipates New Peace Talks With Ukraine in Abu Dhabi",
-      "brief": "A senior aide to President Vladimir Putin announced that a fresh round of diplomatic peace talks between Russia and Ukraine could take place in Abu Dhabi in January, alongside temporary holiday ceasefires.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/world/russia-touts-new-peace-talks-with-ukraine-after-trump-call-11798662120450.html",
-      "dateLocation": "December 31, 2026 | Livemint"
-    },
-    {
-      "headline": "Turkey Confirms Russian S-400 Defense Systems Have Left Country",
-      "brief": "The Turkish government has officially confirmed that its controversial Russian-supplied S-400 air defense systems have been removed from the country, marking a notable shift in regional strategic alignments.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
-      "dateLocation": "December 31, 2026 | Reuters"
-    },
-    {
-      "headline": "India Launches Financial Cybersecurity Simulations Amid AI-Driven Threats",
-      "brief": "In response to rapidly escalating artificial intelligence-powered threats, Indian authorities have directed commercial banks to execute comprehensive simulations of sophisticated cyberattacks to test system resilience.",
-      "category": "general",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
-      "dateLocation": "December 31, 2026 | Reuters"
+      "dateLocation": "Dec 31, 2026 | Mumbai"
     },
     {
-      "headline": "Bangladesh Security Crackdown Follows Failed Return of Sheikh Hasina",
-      "brief": "Bangladesh security forces have launched a rigorous nationwide crackdown following the failed political return attempt of former leader Sheikh Hasina from India, prompting heightened diplomatic vigilance.",
+      "headline": "Centre Expands IVF Reimbursement Rules for Unmarried Women",
+      "brief": "The Union Health Ministry has officially removed the marital-status barrier for IVF reimbursement under revised government health scheme guidelines, opening access to unmarried, widowed, and divorced women subject to eligibility.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/centre-extends-ivf-reimbursement-to-unmarried-widowed-and-divorced-women-11798713663100.html",
+      "dateLocation": "Dec 31, 2026 | New Delhi"
+    },
+    {
+      "headline": "Governor Ashim Kumar Ghosh Relieved of Duties in Haryana",
+      "brief": "Haryana Governor Ashim Kumar Ghosh has been removed from his post after serving less than 18 months of his standard five-year tenure, prompting constitutional discussions.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/india/who-is-ashim-kumar-ghosh-why-he-was-removed-as-haryana-governor-less-than-18-months-into-his-tenure-11798716465049.html",
+      "dateLocation": "Dec 31, 2026 | New Delhi"
+    },
+    {
+      "headline": "Rose Parade Postponed for First Time Due to Severe Weather",
+      "brief": "Pasadena’s traditional Tournament of Roses Parade has been delayed for the first time in history due to severe weather forecasts warning of potentially catastrophic rainfall across Southern California.",
       "category": "general",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
-      "dateLocation": "December 31, 2026 | Reuters"
+      "sourceUrl": "https://www.livemint.com/news/us-news/rose-parade-postponed-for-first-time-here-s-why-new-year-s-day-tradition-has-been-delayed-when-was-it-last-cancelled-11798709872557.html",
+      "dateLocation": "Dec 31, 2026 | Los Angeles"
+    },
+    {
+      "headline": "Tamil Nadu Appoints Vijay’s Close Aides as Special Advisers",
+      "brief": "In a significant political move, Tamil Nadu Chief Minister Vijay has appointed two close aides, Jhon Arockiasamy and Vishnu Reddy, as special political and general advisers.",
+      "category": "politics",
+      "sourceUrl": "https://www.livemint.com/news/india/who-are-jhon-arockiasamy-and-vishnu-reddy-tamil-nadu-cm-vijay-s-close-advisers-appointed-as-special-advisers-11798707338527.html",
+      "dateLocation": "Dec 31, 2026 | Chennai"
+    },
+    {
+      "headline": "New Trade Deals Lower Import Tariffs on Consumer Goods",
+      "brief": "New bilateral trade agreements taking effect bring major price reductions on imported items across India, including Swiss chocolates, Scotch whisky, fine wines, and European luxury vehicles.",
+      "category": "business",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/trade-deals-bring-new-year-cheer-swiss-chocolates-scotch-whisky-british-cars-wines-more-to-get-cheaper-from-january-1-2027-check-full-list/articleshow/137200279.cms",
+      "dateLocation": "Dec 31, 2026 | New Delhi"
+    },
+    {
+      "headline": "Agarkar Endorses Shubman Gill to Retain ODI Ranking",
+      "brief": "Chief selector Ajit Agarkar has backed Indian captain Shubman Gill to maintain his status atop the ODI batting rankings, praising his leadership and form.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/hell-be-there-for-a-little-while-longer-ajit-agarkar-backs-shubman-gill-to-retain-no-1-odi-ranking-hails-vaibhav-sooryavanshis-rise/articleshow/137200852.cms",
+      "dateLocation": "Dec 31, 2026 | Mumbai"
+    },
+    {
+      "headline": "ICICI Bank Investigates App Outage Triggered by DDoS Filter",
+      "brief": "ICICI Bank customers experienced significant disruptions on its mobile application following automated security triggers responding to suspected distributed denial-of-service traffic spikes.",
+      "category": "finance",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-down-what-the-ddos-attack-detected-error-means-and-what-to-do-now/articleshow/137194386.cms",
+      "dateLocation": "Dec 31, 2026 | Mumbai"
+    },
+    {
+      "headline": "Florida Court Revives Restaurant Manager's Pregnancy Bias Suit",
+      "brief": "An appeals court in Florida reinstated a wrongful termination and pregnancy discrimination lawsuit filed by a restaurant manager who alleged she was fired shortly after announcing her pregnancy.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/a-florida-restaurant-manager-says-she-was-asked-to-wait-two-football-seasons-before-getting-pregnant-for-a-job-in-a-new-city-she-was-fired-four-weeks-after-sharing-her-news-and-judges-have-now-revived-her-case/articleshow/137200147.cms",
+      "dateLocation": "Dec 31, 2026 | Miami"
+    },
+    {
+      "headline": "Teenager Given Unnecessary Chemotherapy After Misdiagnosis",
+      "brief": "A 14-year-old boy in Ahmedabad underwent multiple rounds of chemotherapy following a severe medical misdiagnosis before subsequent tests at Tata Memorial Hospital revealed no cancer was present.",
+      "category": "health",
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-mother-alleges-son-14-was-wrongly-diagnosed-with-cancer-given-4-rounds-of-chemo-boy-faced-amputation/articleshow/137180788.cms",
+      "dateLocation": "Dec 31, 2026 | Ahmedabad"
+    },
+    {
+      "headline": "Trump Signs New Aviation Safety Bill Following Mid-Air Collision",
+      "brief": "United States President Donald Trump has signed a comprehensive bipartisan aviation safety legislative package aimed at modernizing air traffic protocols following a fatal collision.",
+      "category": "world",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/trump-signs-us-aviation-safety-bill-after-fatal-air-collision/articleshow/137199675.cms",
+      "dateLocation": "Dec 31, 2026 | Washington"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25116.1,
-      "change": 37.44999999999709,
-      "changePct": 0.14933020716823708
+      "level": 25309.9,
+      "change": 35.10000000000218,
+      "changePct": 0.1388735024609579
     },
     {
       "name": "SENSEX",
-      "level": 81680.83,
-      "change": 134.4100000000035,
-      "changePct": 0.16482636515496757
+      "level": 82115.24,
+      "change": -66.75999999999476,
+      "changePct": -0.08123433355235303
     },
     {
       "name": "USD/INR",
-      "level": 93.84,
-      "change": 0.16500000000000625,
-      "changePct": 0.1761409127301908
+      "level": 93.46,
+      "change": -0.2150000000000034,
+      "changePct": -0.22951694689084967
     },
     {
       "name": "GOLD",
-      "level": 3587.8,
-      "change": 23.600000000000364,
-      "changePct": 0.6621401717075464
+      "level": 3564,
+      "change": 30.40000000000009,
+      "changePct": 0.8603124292506252
     },
     {
       "name": "SILVER",
-      "level": 42.235,
-      "change": 0.7629999999999981,
-      "changePct": 1.8397955246913535
+      "level": 42.21,
+      "change": 1.6409999999999982,
+      "changePct": 4.044960437772679
     },
     {
       "name": "BRENT",
-      "level": 87.32,
-      "change": 0.13999999999998636,
-      "changePct": 0.16058729066298044
+      "level": 89.03,
+      "change": 4.710000000000008,
+      "changePct": 5.585863377609118
     },
     {
       "name": "FTSE 100",
-      "level": 10948.63,
-      "change": 3.1299999999991996,
-      "changePct": 0.028596226759848336
+      "level": 10954.15,
+      "change": 5.520000000000437,
+      "changePct": 0.050417266817861565
     },
     {
       "name": "NIKKEI 225",
@@ -177,15 +170,15 @@
     },
     {
       "name": "BTC",
-      "level": 51323.61,
-      "change": 1382.449999999997,
-      "changePct": 2.7681575678258112
+      "level": 50864.03,
+      "change": 922.8699999999953,
+      "changePct": 1.8479146259317871
     },
     {
       "name": "ETH",
-      "level": 1646.72,
-      "change": 52.17579999999998,
-      "changePct": 3.2721451057926134
+      "level": 1636.86,
+      "change": 42.315799999999854,
+      "changePct": 2.6537865805162286
     }
   ]
 }
