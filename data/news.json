@@ -1,154 +1,161 @@
 {
-  "lastUpdated": "2026-12-31T00:08:14.970Z",
+  "lastUpdated": "2026-12-31T04:56:23.148Z",
   "articles": [
     {
-      "headline": "NSA Identifies Vulnerable Cryptographic Algorithms Amid Ongoing Speculation",
-      "brief": "The NSA has formally identified vulnerable cryptographic algorithms following weeks of speculation within the cybersecurity community, prompting urgent reviews across institutional and governmental digital security frameworks worldwide.",
+      "headline": "NSA Identifies Vulnerable Cryptographic Algorithms Amid Escalating Cybersecurity Threats",
+      "brief": "Following weeks of widespread industry speculation, the National Security Agency has officially identified specific vulnerable cryptographic algorithms, triggering urgent calls for federal agencies and enterprise networks to upgrade their security architecture before sophisticated quantum threats materialize.",
       "category": "technology",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
-      "dateLocation": "December 30, 2026 | Washington / Reuters"
+      "dateLocation": "December 31, 2026 | Reuters"
     },
     {
-      "headline": "India Directs Banks to Simulate Cyberattacks Against AI Threats",
-      "brief": "Amid mounting AI-powered cyber threats, Indian authorities have instructed financial institutions to conduct rigorous simulations to test and fortify their digital infrastructure against sophisticated adversarial tactics.",
-      "category": "finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1T1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
-      "dateLocation": "December 30, 2026 | New Delhi / Reuters"
-    },
-    {
-      "headline": "Magnus Carlsen Wins Tenth World Blitz Chess Title",
-      "brief": "Norwegian chess grandmaster Magnus Carlsen secured his tenth world blitz title following a dominant victory over challenger Gurel, further cementing his historic legacy in competitive chess.",
-      "category": "sports",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOFRuZ0JJbnhXaExGTUZzd3dnd2lHMWJ4eWUycVh3WkNUZXNaa3BBVGo2WW56cmcwTldtMTdNVFV6cWF0RHNtbnhvQ0h5OXl1cDZpWHM5b05nSGRUQXpqUzdVV2l3b1ZQcHpfcDFzVUNrd0NqeFJFc2NYX2x4SE9nM1hVRzFOSVY5bGxSbloyX2p4NDBsdk1IODRrQ0ZqVWVTeVBJVmJRSnZDRnFqNEY3SWt1WFZ0bk5PbnJld0JqR0Zmcnd2ZGNF?oc=5",
-      "dateLocation": "December 30, 2026 | Oslo / Reuters"
-    },
-    {
-      "headline": "Turkey Confirms Russian S-400 Defense Systems Have Left",
-      "brief": "Turkish officials have officially confirmed that the controversial Russian-made S-400 air defense systems have been removed from the country, a move expected to significantly reshape bilateral diplomatic and security ties with the United States.",
-      "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5WNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
-      "dateLocation": "December 30, 2026 | Ankara / Reuters"
-    },
-    {
-      "headline": "Trump Formally Notifies Congress of Limited Cuba Strikes",
-      "brief": "President Donald Trump has formally notified Congress regarding military airstrikes targeting a naval shipyard in Havana, describing the operation as a limited, measured, and planned action necessary for protecting American national security interests.",
-      "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
-      "dateLocation": "December 30, 2026 | Washington / The Hindu"
-    },
-    {
-      "headline": "Russia Touts Potential New Peace Talks With Ukraine in Abu Dhabi",
-      "brief": "A close aide to Russian President Vladimir Putin announced that a new round of peace negotiations with Ukraine could take place in Abu Dhabi in January, as both nations exchange prisoners and enact a brief New Year ceasefire.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/world/russia-touts-new-peace-talks-with-ukraine-after-trump-call-11798662120450.html",
-      "dateLocation": "December 30, 2026 | Moscow / Livemint"
-    },
-    {
-      "headline": "Japan's SMBC Set to Take Control of Yes Bank",
-      "brief": "Japan's Sumitomo Mitsui Banking Corporation is poised to take a controlling stake in India's Yes Bank through a landmark Rs 70,000 crore transaction, marking a major foreign investment milestone in the country's banking sector.",
-      "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/japans-smbc-to-take-control-of-yes-bank-in-rs-70000-crore-deal/articleshow/137182283.cms",
-      "dateLocation": "December 30, 2026 | Mumbai / Times of India"
-    },
-    {
-      "headline": "SpaceX Secretly Used Anthropic Claude to Train Grok Chatbot",
-      "brief": "Reports reveal that Elon Musk's SpaceX secretly utilized Anthropic's Claude AI model to train its Grok chatbot for over a year, prompting Anthropic to lodge formal complaints and revoke engineering access across connected enterprises.",
+      "headline": "Zoho Reports Major Data Breach Following Targeted Social Engineering",
+      "brief": "Zoho has disclosed a security breach after attackers leveraged social engineering tactics to compromise two employee accounts, copying customer database records including contact details and financial documents. The company urges users to closely monitor official channels for payment requests.",
       "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-finds-out-spacex-was-using-claude-to-train-grok-a-complaint-to-spacex-leaders-access-cut-at-tesla-too-and-grok-projects-shut-down/articleshow/137178840.cms",
-      "dateLocation": "December 30, 2026 | New York / Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/zoho-hacked-company-want-everyone-to-read-its-full-security-notice-says-two-employees-/articleshow/137187886.cms",
+      "dateLocation": "December 31, 2026 | Times of India"
     },
     {
-      "headline": "RBI Warns Public Sector Banks Lag in Cyber Resilience",
-      "brief": "The Reserve Bank of India has flagged growing cyber threats to financial stability, highlighting that public sector banks remain the least prepared to counter emerging artificial intelligence-driven risks in the financial ecosystem.",
+      "headline": "Gold Heads for Worst Year Since 2013 on Rate Hikes",
+      "brief": "Gold prices are on track for their worst annual performance since 2013 as aggressive global interest rate hikes and sustained dollar strength heavily diminish the precious metal's safe-haven appeal among institutional investors.",
       "category": "finance",
-      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/gaps-in-public-sector-banks-cyber-resilience-rbi/articleshow/137184806.cms",
-      "dateLocation": "December 30, 2026 | Mumbai / Times of India"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+      "dateLocation": "December 31, 2026 | Reuters"
     },
     {
-      "headline": "Centre Constitutes Delimitation Commission With CEC as Member",
-      "brief": "The Indian central government has officially constituted a new delimitation commission, appointing Chief Election Commissioner Gyanesh Kumar to serve as an ex officio member for upcoming electoral constituency boundary adjustments.",
+      "headline": "Stock Markets Rebound in Early Trade Led by Banking Sector",
+      "brief": "Indian equity markets recovered ground during early trading sessions, driven by strong buying interest in major banking stocks, though rising crude oil prices and ongoing foreign capital outflows capped broader gains.",
+      "category": "finance",
+      "sourceUrl": "https://www.thehindu.com/business/markets/stock-markets-rebound-in-early-trade-on-buying-in-banks/article71875350.ece",
+      "dateLocation": "December 31, 2026 | The Hindu"
+    },
+    {
+      "headline": "India Establishes New Delimitation Commission Led by Justice Satish Sharma",
+      "brief": "The central government has officially constituted a new Delimitation Commission headed by retired Supreme Court judge Justice Satish Chandra Sharma to redraw Lok Sabha and Assembly constituencies ahead of upcoming national legislative frameworks.",
       "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms",
-      "dateLocation": "December 30, 2026 | New Delhi / Times of India"
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
+      "dateLocation": "December 31, 2026 | Times of India"
     },
     {
-      "headline": "California Prepares for Severe Flooding and Storms",
-      "brief": "California faces an imminent wave of El Niño-powered storms threatening the West Coast with catastrophic flooding, blizzards, and dangerous landslides as residents ring in the New Year under emergency watch.",
-      "category": "world",
-      "sourceUrl": "https://www.livemint.com/news/us-news/california-faces-catastrophic-flooding-as-el-ni-o-storms-takes-aim-at-the-west-coast-11798661328154.html",
-      "dateLocation": "December 30, 2026 | Los Angeles / Livemint"
+      "headline": "Modi Urges Ministries to Leverage Free Trade Agreements for Exports",
+      "brief": "Prime Minister Narendra Modi instructed government ministries to work closely with state administrations to fully capitalize on newly signed Free Trade Agreements to significantly accelerate India's international export targets.",
+      "category": "politics",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/year-end-council-of-ministers-meet-modi-asks-ministries-to-work-with-states-to-tap-fta-opportunities-and-boost-exports/articleshow/137180011.cms",
+      "dateLocation": "December 31, 2026 | Economic Times"
     },
     {
-      "headline": "India Premier League Announces Mega Auction Schedules",
-      "brief": "League organizers have officially finalized the dates and venues for the upcoming cricket season auctions, promising a massive reshuffle of international talent across various franchises ahead of the tournament opener.",
-      "category": "sports",
-      "sourceUrl": "https://news.google.com",
-      "dateLocation": "December 30, 2026 | Mumbai / ESPNcricinfo"
-    },
-    {
-      "headline": "Global Health Authorities Issue Advisory on Respiratory Illnesses",
-      "brief": "International public health agencies have issued a fresh joint advisory urging heightened surveillance and preventive measures against rising seasonal respiratory infections across urban population centers.",
-      "category": "health",
-      "sourceUrl": "https://news.google.com",
-      "dateLocation": "December 30, 2026 | Geneva / Reuters"
-    },
-    {
-      "headline": "Ericsson CEO Urges European Telecom Consolidation Against Starlink",
-      "brief": "Ericsson CEO Per Narvinger has called on Europe's 44 mobile operators to merge and build necessary scale, arguing that fragmentation undermines competitiveness against Starlink and hinders vital 6G infrastructure investment.",
+      "headline": "Sagar Defence Engineering Debuts at Massive $2.3 Billion Valuation",
+      "brief": "Sagar Defence Engineering made a stellar market debut, commanding a valuation of $2.3 billion following strong investor demand amid expanding domestic defense manufacturing initiatives in India.",
       "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/ericsson-ceo-sends-message-to-44-telecom-companies-across-europe-says-that-to-compete-with-elon-musks-starlink-all-of-us-need-to-/articleshow/137139217.cms",
-      "dateLocation": "December 30, 2026 | Stockholm / Times of India"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFlUlN1b20yQzNGRm9TYWJYNFFXVmhzdnjjLWF1T1NpM04yU1dDeE9YQlRCNXNhcks2RFBlV3FfMUszWXgxUFZ1V3p5bHdGYlREMkpiSER5SWJ3NGtiUGdENl9rTHR0amVlLWJsQTBKM3g0V3ZrbGdxTWdHam1wcnl0STZGUmI2SDF3Zll5aDZnOWdieVRVcWw0TGc3OC1pLXJ1M3hPdHJhclBlT3FVQ2c3Zi1KTHc?oc=5",
+      "dateLocation": "December 31, 2026 | Reuters"
     },
     {
-      "headline": "New Clinical Trials Show Promise for Advanced Diabetes Treatment",
-      "brief": "Recent clinical trials evaluating a novel once-weekly therapeutic peptide have demonstrated significant improvements in glycemic control and sustained weight loss outcomes among patients with type 2 diabetes.",
+      "headline": "Trump Signs Legislation Banning Chinese Vehicles Through 2042",
+      "brief": "US President Donald Trump has signed sweeping new legislation that strictly prevents Chinese-manufactured automobiles from entering American domestic transport networks for at least the next two decades.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/international/business/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/articleshow/137186905.cms",
+      "dateLocation": "December 31, 2026 | Economic Times"
+    },
+    {
+      "headline": "Kane Williamson Awarded Knighthood in New Zealand Honours List",
+      "brief": "Former New Zealand cricket captain Kane Williamson has received a knighthood in the country's New Year Honours List, honoring his illustrious 16-year international career and immense contributions to the sport.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/sir-kane-williamson-former-new-zealand-captain-receives-knighthood/articleshow/137187696.cms",
+      "dateLocation": "December 31, 2026 | Times of India"
+    },
+    {
+      "headline": "Ashwin Questions Jasprit Bumrah's Workload Management Authority",
+      "brief": "Veteran Indian spinner Ravichandran Ashwin stated that team support staff rather than players should exclusively determine fast bowler Jasprit Bumrah's availability and match workloads during high-profile Test series.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/he-should-not-have-that-power-ashwins-blunt-take-on-jasprit-bumrahs-workload-management/articleshow/137187648.cms",
+      "dateLocation": "December 31, 2026 | Times of India"
+    },
+    {
+      "headline": "Severe Cold Wave and Dense Fog Grips Northern India",
+      "brief": "The India Meteorological Department has issued severe cold wave and dense fog warnings across Delhi, Uttar Pradesh, and neighboring regions, disrupting daily transit as temperatures drop significantly below normal levels.",
       "category": "health",
-      "sourceUrl": "https://news.google.com",
-      "dateLocation": "December 30, 2026 | London / Reuters"
+      "sourceUrl": "https://www.livemint.com/news/india/delhi-braces-for-cold-new-year-imd-warns-of-severe-cold-wave-dense-fog-across-north-india-11798688071314.html",
+      "dateLocation": "December 31, 2026 | Livemint"
+    },
+    {
+      "headline": "California Braces for Catastrophic Flooding and Storms",
+      "brief": "California enters the New Year facing severe weather threats, including catastrophic flooding, landslides, and heavy mountain blizzards, as a powerful series of El Niño-driven storms targets the West Coast.",
+      "category": "health",
+      "sourceUrl": "https://www.livemint.com/news/us-news/california-faces-catastrophic-flooding-as-el-ni-o-fuels-storms-11798661328154.html",
+      "dateLocation": "December 31, 2026 | Livemint"
+    },
+    {
+      "headline": "Russia Anticipates New Peace Talks With Ukraine in Abu Dhabi",
+      "brief": "A senior aide to President Vladimir Putin announced that a fresh round of diplomatic peace talks between Russia and Ukraine could take place in Abu Dhabi in January, alongside temporary holiday ceasefires.",
+      "category": "world",
+      "sourceUrl": "https://www.livemint.com/news/world/russia-touts-new-peace-talks-with-ukraine-after-trump-call-11798662120450.html",
+      "dateLocation": "December 31, 2026 | Livemint"
+    },
+    {
+      "headline": "Turkey Confirms Russian S-400 Defense Systems Have Left Country",
+      "brief": "The Turkish government has officially confirmed that its controversial Russian-supplied S-400 air defense systems have been removed from the country, marking a notable shift in regional strategic alignments.",
+      "category": "world",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+      "dateLocation": "December 31, 2026 | Reuters"
+    },
+    {
+      "headline": "India Launches Financial Cybersecurity Simulations Amid AI-Driven Threats",
+      "brief": "In response to rapidly escalating artificial intelligence-powered threats, Indian authorities have directed commercial banks to execute comprehensive simulations of sophisticated cyberattacks to test system resilience.",
+      "category": "general",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+      "dateLocation": "December 31, 2026 | Reuters"
+    },
+    {
+      "headline": "Bangladesh Security Crackdown Follows Failed Return of Sheikh Hasina",
+      "brief": "Bangladesh security forces have launched a rigorous nationwide crackdown following the failed political return attempt of former leader Sheikh Hasina from India, prompting heightened diplomatic vigilance.",
+      "category": "general",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
+      "dateLocation": "December 31, 2026 | Reuters"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
-      "level": 25078.65,
-      "change": -312.0499999999993,
-      "changePct": -1.228993292819809
+      "level": 25116.1,
+      "change": 37.44999999999709,
+      "changePct": 0.14933020716823708
     },
     {
       "name": "SENSEX",
-      "level": 81642.69,
-      "change": -876.4100000000035,
-      "changePct": -1.0620692663880282
+      "level": 81680.83,
+      "change": 134.4100000000035,
+      "changePct": 0.16482636515496757
     },
     {
       "name": "USD/INR",
-      "level": 93.675,
-      "change": 0.10800000000000409,
-      "changePct": 0.11542531020552556
+      "level": 93.84,
+      "change": 0.16500000000000625,
+      "changePct": 0.1761409127301908
     },
     {
       "name": "GOLD",
-      "level": 3534.5,
-      "change": -29.699999999999818,
-      "changePct": -0.833286572021767
+      "level": 3587.8,
+      "change": 23.600000000000364,
+      "changePct": 0.6621401717075464
     },
     {
       "name": "SILVER",
-      "level": 40.65,
-      "change": -0.8220000000000027,
-      "changePct": -1.9820601851851916
+      "level": 42.235,
+      "change": 0.7629999999999981,
+      "changePct": 1.8397955246913535
     },
     {
       "name": "BRENT",
-      "level": 85.46,
-      "change": -1.720000000000013,
-      "changePct": -1.9729295710025383
+      "level": 87.32,
+      "change": 0.13999999999998636,
+      "changePct": 0.16058729066298044
     },
     {
       "name": "FTSE 100",
       "level": 10948.63,
-      "change": 3.1599999999998545,
-      "changePct": 0.028870391129845085
+      "change": 3.1299999999991996,
+      "changePct": 0.028596226759848336
     },
     {
       "name": "NIKKEI 225",
@@ -170,15 +177,15 @@
     },
     {
       "name": "BTC",
-      "level": 50011.68,
-      "change": 70.5199999999968,
-      "changePct": 0.14120617142252362
+      "level": 51323.61,
+      "change": 1382.449999999997,
+      "changePct": 2.7681575678258112
     },
     {
       "name": "ETH",
-      "level": 1598.46,
-      "change": 3.91579999999999,
-      "changePct": 0.2455748796427211
+      "level": 1646.72,
+      "change": 52.17579999999998,
+      "changePct": 3.2721451057926134
     }
   ]
 }
