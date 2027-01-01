@@ -1,96 +1,110 @@
 {
-  "lastUpdated": "2027-01-01T14:28:26.342Z",
+  "lastUpdated": "2027-01-02T00:00:00.000Z",
   "articles": [
     {
-      "headline": "Kashmir Avalanche Death Toll Rises Amid Severe Weather",
-      "brief": "Rescue operations continue at the Indian Kashmir avalanche site following decades-worst snowfall, with the death toll climbing significantly as deep snow and adverse weather severely hamper relief efforts by security forces.",
+      "headline": "U.S. and Israel Launch Fresh Strikes on Iran",
+      "brief": "The U.S. and Israel have initiated fresh military strikes targeting locations within Iran. The exact scope and specific targets of the operation remain unclear as initial reports emerge from the region.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
-      "dateLocation": "January 1, 2027 | Indian Kashmir"
+      "sourceUrl": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+      "dateLocation": "January 2, 2027 | Washington/Tehran"
     },
     {
-      "headline": "India and Bangladesh Discuss Bilateral Ties Reset",
-      "brief": "Indian Prime Minister Narendra Modi responded to New Year greetings from Bangladesh leadership, expressing mutual interest in advancing peace, progress, and stronger regional cooperation following recent political transitions.",
+      "headline": "U.S. Prepares for Potential Second Round of Strikes in Cuba",
+      "brief": "The Pentagon is reportedly positioning offensive military equipment for potential secondary strikes in Cuba if ordered by President Donald Trump, following earlier attacks on naval and shipyard facilities.",
       "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/pm-modi-responds-to-tarique-rahmans-new-year-greetings-calls-for-stronger-india-bangladesh-ties-amid-hasina-return-row/articleshow/137224864.cms",
-      "dateLocation": "January 1, 2027 | New Delhi"
+      "sourceUrl": "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece",
+      "dateLocation": "January 2, 2027 | Washington"
     },
     {
-      "headline": "Pakistan Reports Heavy Casualties in Separate Clashes",
-      "brief": "Pakistani authorities report that dozens of militants and multiple soldiers have been killed in two separate security clashes, marking a sharp escalation in regional counter-terrorism operations.",
+      "headline": "Deadly Clashes Erupt Between Security Forces and Activists in Bangladesh",
+      "brief": "At least six people were killed and 20 others injured during violent clashes between security forces and banned Awami League activists as authorities intensify their ongoing political crackdown.",
       "category": "world",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
-      "dateLocation": "January 1, 2027 | Islamabad"
+      "sourceUrl": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece",
+      "dateLocation": "January 2, 2027 | Dhaka"
     },
     {
-      "headline": "Trump Signs Executive Order Banning Money Transfers to Somalia",
-      "brief": "US President Donald Trump has signed an executive order prohibiting all money transfers to Somalia, marking another restrictive immigration and financial measure targeting the migrant community.",
+      "headline": "Death Toll in Gurez Avalanche Rises to 31 as Rescue Operations Continue",
+      "brief": "The death toll from the massive avalanche in Jammu and Kashmir's Gurez sector has risen to 31, with dozens still missing. Local residents initially had to dig through heavy snow independently before military rescue teams arrived.",
+      "category": "general",
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/srinagar/they-were-making-breakfast-after-a-night-without-sleep-when-tragedy-struck-the-harrowing-story-of-gurez-villagers-who-kept-their-shoes-and-socks-on-in-fear-before-a-massive-avalanche-claimed-31-lives/articleshow/137220666.cms",
+      "dateLocation": "January 2, 2027 | Jammu and Kashmir"
+    },
+    {
+      "headline": "New U.S. Immigration Rules Introduce Higher EB-5 Thresholds and Social Media Checks",
+      "brief": "Sweeping updates to U.S. immigration policies take effect, featuring increased investment thresholds for EB-5 Green Cards, updated application forms, and five-year social media disclosure mandates for naturalisation applicants.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/us-news/us-immigration-rules-from-january-2027-higher-green-card-investment-social-media-checks-new-forms-among-key-chan-11798826441983.html",
+      "dateLocation": "January 2, 2027 | Washington"
+    },
+    {
+      "headline": "India Discontinues Boarding Pass Stamping at Immigration Counters",
+      "brief": "The Bureau of Immigration in India has officially ended physical boarding pass stamping at international departure counters. Passengers can now present digital boarding passes on mobile devices for clearance.",
+      "category": "general",
+      "sourceUrl": "https://www.livemint.com/news/india/new-foreign-trip-rules-2027-travelling-abroad-good-news-as-india-ends-boarding-pass-stamping-at-immigration-counters-11798827112089.html",
+      "dateLocation": "January 2, 2027 | New Delhi"
+    },
+    {
+      "headline": "Hormuz Crisis Transforms Indian Ports Into Major Transshipment Hubs",
+      "brief": "Ongoing maritime security crises around the Strait of Hormuz have driven a 270% surge in container transshipment traffic at major Indian ports, as shipowners reroute cargo operations to the west coast.",
+      "category": "business",
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/hormuz-crisis-turns-indian-ports-into-transshipment-hub/articleshow/137233605.cms",
+      "dateLocation": "January 2, 2027 | New Delhi"
+    },
+    {
+      "headline": "FMCG Sector Reports Strongest Growth in Seven Quarters",
+      "brief": "India's fast-moving consumer goods sector has registered its most robust quarterly performance in seven quarters, driven by rebounding consumer demand across urban and rural markets alike.",
+      "category": "business",
+      "sourceUrl": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/fmcg-grows-at-its-best-in-seven-quarters-last-quarter-remains/articleshow/137232756.cms",
+      "dateLocation": "January 2, 2027 | Mumbai"
+    },
+    {
+      "headline": "UK Energy Price Cap Jumps by 26% for Millions of Households",
+      "brief": "Regulator Ofgem's newly adjusted energy price cap has officially come into effect, increasing domestic energy costs by 26% for consumers on variable tariffs across England, Scotland, and Wales.",
+      "category": "finance",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "dateLocation": "January 2, 2027 | London"
+    },
+    {
+      "headline": "RBI Governor Leaves Little Room for Delay in Tata Sons IPO Listing",
+      "brief": "Reserve Bank of India Governor Sanjay Malhotra stated that the statutory five-year window was entirely sufficient for Tata Sons to comply with regulations, signaling no tolerance for delays in its public listing.",
+      "category": "finance",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-dilemma-rbi-governor-sanjay-malhotra-says-five-years-was-enough-leaves-little-room-for-delay/articleshow/137217615.cms",
+      "dateLocation": "January 2, 2027 | Mumbai"
+    },
+    {
+      "headline": "Andhra Pradesh Anti-Corruption Bureau to Track Benami Assets Using AI",
+      "brief": "The Andhra Pradesh Anti-Corruption Bureau announced plans to deploy artificial intelligence tools to track hidden assets held by benamis of corrupt officials, following an increase in conviction rates.",
+      "category": "technology",
+      "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
+      "dateLocation": "January 2, 2027 | Vijayawada"
+    },
+    {
+      "headline": "Four Major Structural Challenges Hindering China's AI Chip Ambitions",
+      "brief": "Industry analysts break down the foundational manufacturing ecosystems and specialized component bottlenecks that continue to prevent Chinese firms from developing a domestic competitor to Nvidia.",
+      "category": "technology",
+      "sourceUrl": "https://www.livemint.com/news/world/why-cant-china-make-its-own-nvidia-the-four-big-challenges-holding-back-its-ai-chip-ambitions-11798817209209.html",
+      "dateLocation": "January 2, 2027 | Beijing"
+    },
+    {
+      "headline": "Federal Judge Blocks New York Delivery Worker Deactivation Law",
+      "brief": "A federal judge has temporarily blocked New York City's controversial delivery-worker protection law, which would have required major gig apps to show just cause before removing drivers from their platforms.",
       "category": "politics",
-      "sourceUrl": "https://www.livemint.com/news/us-news/trump-signs-order-to-prohibit-money-transfers-somalia-11798791554056.html",
-      "dateLocation": "January 1, 2027 | Washington"
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mandanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms",
+      "dateLocation": "January 2, 2027 | New York"
     },
     {
-      "headline": "India Gross GST Collections Surge 15.8% in April-December",
-      "brief": "India's gross GST collections reached ₹19.1 trillion during the April-December period, driven by a strong 24% December revenue jump fueled by robust import-related and domestic receipts.",
-      "category": "finance",
-      "sourceUrl": "https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html",
-      "dateLocation": "January 1, 2027 | New Delhi"
-    },
-    {
-      "headline": "RBI Governor Emphasizes Cyber Security and Financial Resilience",
-      "brief": "The Reserve Bank of India Governor highlighted robust digital safeguards and frameworks implemented by the central bank to manage rising cyber threats and maintain financial sector stability.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms",
-      "dateLocation": "January 1, 2027 | Mumbai"
-    },
-    {
-      "headline": "Maruti Suzuki Faces Severe Supply Chain Disruption",
-      "brief": "Maruti Suzuki reported that its dealer inventory has plunged to just one day following a major fire incident at a key parts supplier, forcing emergency adjustments across manufacturing operations.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
-      "dateLocation": "January 1, 2027 | New Delhi"
-    },
-    {
-      "headline": "TotalEnergies Expands Partnership with Adani Green",
-      "brief": "French energy giant TotalEnergies announced an additional $166 million investment into its renewable joint venture with India's Adani Green, reinforcing long-term green energy collaboration.",
-      "category": "business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
-      "dateLocation": "January 1, 2027 | Paris/New Delhi"
-    },
-    {
-      "headline": "NSA Identifies Vulnerable Cryptographic Algorithms",
-      "brief": "Following weeks of industry speculation, the US National Security Agency has officially identified and published details regarding vulnerable cryptographic algorithms requiring urgent security updates.",
-      "category": "technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
-      "dateLocation": "January 1, 2027 | Washington"
-    },
-    {
-      "headline": "USCIS Introduces Updated Immigration and Visa Rules",
-      "brief": "US Citizenship and Immigration Services has rolled out sweeping new compliance guidelines, form editions, and higher investment thresholds affecting Green Card applicants and H-1B visa holders.",
-      "category": "technology",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/uscis-to-change-and-update-these-rules-for-green-card-applicants-h-1b-visa-holders-and-more-starting-this-january/articleshow/137217324.cms",
-      "dateLocation": "January 1, 2027 | Washington"
-    },
-    {
-      "headline": "Ben Stokes Backs PSL's Financial Strategy to Challenge IPL",
-      "brief": "England cricketer Ben Stokes has endorsed the Pakistan Super League's high-spending overseas strategy, arguing that substantial financial investment is essential for global competitiveness.",
-      "category": "sports",
-      "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/after-rs-14-crore-kkr-deal-ben-stokes-backs-psls-big-money-strategy-to-challenge-ipl-cash-is-king/articleshow/137226269.cms",
-      "dateLocation": "January 1, 2027 | London"
-    },
-    {
-      "headline": "India's Cheetah Population Rises to 68 at Kuno National Park",
-      "brief": "Namibian cheetah Veera has given birth to five new cubs at Kuno National Park, bringing India's total cheetah population to 68 and marking a major milestone in ongoing conservation efforts.",
+      "headline": "Multiple Road Accidents Across India Leave 30 Dead on New Year's Day",
+      "brief": "At least 30 people were killed and 20 others injured in a series of severe road accidents across multiple Indian states on New Year's Eve and January 1, driven by dense fog, speeding, and hazardous weather.",
       "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/bhopal/a-new-year-gift-wrapped-in-spots-veeras-five-newborn-cubs-bring-smiles-to-kuno-as-indias-cheetah-family-grows-to-68-decades-after-the-graceful-animal-vanished-from-the-country/articleshow/137226667.cms",
-      "dateLocation": "January 1, 2027 | Bhopal"
+      "sourceUrl": "https://timesofindia.indiatimes.com/india/7-burnt-alive-in-andhra-pradesh-as-india-sees-30-road-deaths-on-1st-day-of-year/articleshow/137233264.cms",
+      "dateLocation": "January 2, 2027 | New Delhi"
     },
     {
-      "headline": "Wetland Restoration Boosts Endangered Bird Hopes in Assam",
-      "brief": "Recent wetland restoration projects in Nameri National Park have successfully recorded sightings of the critically endangered white-winged wood duck, raising hopes for regional wildlife conservation.",
+      "headline": "Maharashtra Cyber Police Arrests Student in Major SBI Data Theft Case",
+      "brief": "Maharashtra Cyber police have arrested a 20-year-old polytechnic student from Madhya Pradesh for allegedly operating a Telegram channel that circulated compromised customer data belonging to the State Bank of India.",
       "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/assam/nameri-wetland-restoration-raises-hopes-for-assams-white-winged-wood-duck/article71880169.ece",
-      "dateLocation": "January 1, 2027 | Guwahati"
+      "sourceUrl": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+      "dateLocation": "January 2, 2027 | Mumbai"
     }
   ],
   "markets": [
@@ -156,15 +170,15 @@
     },
     {
       "name": "BTC",
-      "level": 49218.47,
-      "change": -103.96800000000076,
-      "changePct": -0.21079249975437298
+      "level": 47257.32,
+      "change": -2065.118000000002,
+      "changePct": -4.186974699020357
     },
     {
       "name": "ETH",
-      "level": 1614.36,
-      "change": 16.74479999999994,
-      "changePct": 1.0481122112508658
+      "level": 1550.32,
+      "change": -47.29520000000002,
+      "changePct": -2.9603624201872907
     }
   ]
 }
