@@ -1,130 +1,116 @@
 {
-  "lastUpdated": "2027-01-02T00:00:00.000Z",
+  "lastUpdated": "2027-01-02T04:46:39.170Z",
   "articles": [
     {
-      "headline": "U.S. and Israel Launch Fresh Strikes on Iran",
-      "brief": "The U.S. and Israel have initiated fresh military strikes targeting locations within Iran. The exact scope and specific targets of the operation remain unclear as initial reports emerge from the region.",
+      "headline": "US and Israel Launch Major Joint Strikes on Iran",
+      "brief": "The United States and Israel launched extensive missile, aerial, and drone attacks targeting military infrastructure across Iran. President Trump stated there is a high probability that top Iranian figures, including Supreme Leader Mojtaba Khamenei, were eliminated. Tehran has vowed severe retaliation, raising profound concerns over regional stability and wider conflict.",
       "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
-      "dateLocation": "January 2, 2027 | Washington/Tehran"
+      "sourceUrl": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+      "dateLocation": "Jan 2, 2027 | Washington/Tehran"
     },
     {
-      "headline": "U.S. Prepares for Potential Second Round of Strikes in Cuba",
-      "brief": "The Pentagon is reportedly positioning offensive military equipment for potential secondary strikes in Cuba if ordered by President Donald Trump, following earlier attacks on naval and shipyard facilities.",
+      "headline": "Senior Iranian Leader Saeed Jalili Killed in Strikes",
+      "brief": "Former nuclear negotiator and hardline political figure Saeed Jalili was killed alongside members of his family during the joint US-Israeli strikes in Tehran. Iranian media confirmed his death as the conflict escalates significantly following coordinated attacks across several major Iranian cities.",
       "category": "politics",
-      "sourceUrl": "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece",
-      "dateLocation": "January 2, 2027 | Washington"
+      "sourceUrl": "https://www.livemint.com/news/world/who-was-saeed-jalili-irans-hardliner-and-former-chief-nuclear-negotiator-killed-in-us-israel-joint-strikes-in-tehran-11798861737243.html",
+      "dateLocation": "Jan 2, 2027 | Tehran"
     },
     {
-      "headline": "Deadly Clashes Erupt Between Security Forces and Activists in Bangladesh",
-      "brief": "At least six people were killed and 20 others injured during violent clashes between security forces and banned Awami League activists as authorities intensify their ongoing political crackdown.",
+      "headline": "US Deploys Massive MOAB Against Iranian Island Target",
+      "brief": "The United States military deployed a Massive Ordnance Air Blast bomb against an Islamic Revolutionary Guard Corps target on an island in the Hormuz region. CENTCOM confirmed the strikes aim to neutralize facilities threatening vital commercial shipping lanes as hostilities deepen.",
       "category": "world",
-      "sourceUrl": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece",
-      "dateLocation": "January 2, 2027 | Dhaka"
+      "sourceUrl": "https://timesofindia.indiatimes.com/world/us/us-drops-mother-of-all-bombs-on-island-used-by-irgc-in-fresh-strikes-on-iran/articleshow/137237389.cms",
+      "dateLocation": "Jan 2, 2027 | Middle East"
     },
     {
-      "headline": "Death Toll in Gurez Avalanche Rises to 31 as Rescue Operations Continue",
-      "brief": "The death toll from the massive avalanche in Jammu and Kashmir's Gurez sector has risen to 31, with dozens still missing. Local residents initially had to dig through heavy snow independently before military rescue teams arrived.",
-      "category": "general",
-      "sourceUrl": "https://timesofindia.indiatimes.com/city/srinagar/they-were-making-breakfast-after-a-night-without-sleep-when-tragedy-struck-the-harrowing-story-of-gurez-villagers-who-kept-their-shoes-and-socks-on-in-fear-before-a-massive-avalanche-claimed-31-lives/articleshow/137220666.cms",
-      "dateLocation": "January 2, 2027 | Jammu and Kashmir"
-    },
-    {
-      "headline": "New U.S. Immigration Rules Introduce Higher EB-5 Thresholds and Social Media Checks",
-      "brief": "Sweeping updates to U.S. immigration policies take effect, featuring increased investment thresholds for EB-5 Green Cards, updated application forms, and five-year social media disclosure mandates for naturalisation applicants.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/us-news/us-immigration-rules-from-january-2027-higher-green-card-investment-social-media-checks-new-forms-among-key-chan-11798826441983.html",
-      "dateLocation": "January 2, 2027 | Washington"
-    },
-    {
-      "headline": "India Discontinues Boarding Pass Stamping at Immigration Counters",
-      "brief": "The Bureau of Immigration in India has officially ended physical boarding pass stamping at international departure counters. Passengers can now present digital boarding passes on mobile devices for clearance.",
-      "category": "general",
-      "sourceUrl": "https://www.livemint.com/news/india/new-foreign-trip-rules-2027-travelling-abroad-good-news-as-india-ends-boarding-pass-stamping-at-immigration-counters-11798827112089.html",
-      "dateLocation": "January 2, 2027 | New Delhi"
-    },
-    {
-      "headline": "Hormuz Crisis Transforms Indian Ports Into Major Transshipment Hubs",
-      "brief": "Ongoing maritime security crises around the Strait of Hormuz have driven a 270% surge in container transshipment traffic at major Indian ports, as shipowners reroute cargo operations to the west coast.",
+      "headline": "Airlines Issue Advisories Amid Escalating West Asia Tensions",
+      "brief": "Major international carriers, including Air India and IndiGo, issued travel advisories warning passengers of potential international flight delays and cancellations. The advisories follow the sudden outbreak of joint military operations by the United States and Israel against Iran.",
       "category": "business",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/hormuz-crisis-turns-indian-ports-into-transshipment-hub/articleshow/137233605.cms",
-      "dateLocation": "January 2, 2027 | New Delhi"
+      "sourceUrl": "https://www.livemint.com/news/india/air-india-issues-travel-advisory-amid-fresh-west-asia-tensions-international-flights-may-face-delays-cancellations-11798860025180.html",
+      "dateLocation": "Jan 2, 2027 | New Delhi"
     },
     {
-      "headline": "FMCG Sector Reports Strongest Growth in Seven Quarters",
-      "brief": "India's fast-moving consumer goods sector has registered its most robust quarterly performance in seven quarters, driven by rebounding consumer demand across urban and rural markets alike.",
-      "category": "business",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/fmcg-grows-at-its-best-in-seven-quarters-last-quarter-remains/articleshow/137232756.cms",
-      "dateLocation": "January 2, 2027 | Mumbai"
+      "headline": "At Least 65 Dead in Indian Kashmir Avalanche Disaster",
+      "brief": "A massive avalanche triggered by decades-worst snowfall in Indian Kashmir has left at least 65 people dead. Severe weather conditions, deep snow, and blocked roads continue to severely hamper ongoing rescue and relief operations in the affected region.",
+      "category": "general",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
+      "dateLocation": "Jan 2, 2027 | Srinagar"
     },
     {
-      "headline": "UK Energy Price Cap Jumps by 26% for Millions of Households",
-      "brief": "Regulator Ofgem's newly adjusted energy price cap has officially come into effect, increasing domestic energy costs by 26% for consumers on variable tariffs across England, Scotland, and Wales.",
-      "category": "finance",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "dateLocation": "January 2, 2027 | London"
-    },
-    {
-      "headline": "RBI Governor Leaves Little Room for Delay in Tata Sons IPO Listing",
-      "brief": "Reserve Bank of India Governor Sanjay Malhotra stated that the statutory five-year window was entirely sufficient for Tata Sons to comply with regulations, signaling no tolerance for delays in its public listing.",
-      "category": "finance",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-dilemma-rbi-governor-sanjay-malhotra-says-five-years-was-enough-leaves-little-room-for-delay/articleshow/137217615.cms",
-      "dateLocation": "January 2, 2027 | Mumbai"
-    },
-    {
-      "headline": "Andhra Pradesh Anti-Corruption Bureau to Track Benami Assets Using AI",
-      "brief": "The Andhra Pradesh Anti-Corruption Bureau announced plans to deploy artificial intelligence tools to track hidden assets held by benamis of corrupt officials, following an increase in conviction rates.",
-      "category": "technology",
-      "sourceUrl": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
-      "dateLocation": "January 2, 2027 | Vijayawada"
-    },
-    {
-      "headline": "Four Major Structural Challenges Hindering China's AI Chip Ambitions",
-      "brief": "Industry analysts break down the foundational manufacturing ecosystems and specialized component bottlenecks that continue to prevent Chinese firms from developing a domestic competitor to Nvidia.",
-      "category": "technology",
-      "sourceUrl": "https://www.livemint.com/news/world/why-cant-china-make-its-own-nvidia-the-four-big-challenges-holding-back-its-ai-chip-ambitions-11798817209209.html",
-      "dateLocation": "January 2, 2027 | Beijing"
-    },
-    {
-      "headline": "Federal Judge Blocks New York Delivery Worker Deactivation Law",
-      "brief": "A federal judge has temporarily blocked New York City's controversial delivery-worker protection law, which would have required major gig apps to show just cause before removing drivers from their platforms.",
+      "headline": "Violence Flares in Bangladesh Following Ex-Premier's Failed Bid",
+      "brief": "Security forces in central Bangladesh opened fire on supporters of deposed Prime Minister Sheikh Hasina after a failed attempt to end her exile. The latest clashes resulted in at least six deaths and twenty injuries, heightening political instability in the country.",
       "category": "politics",
-      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mandanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms",
-      "dateLocation": "January 2, 2027 | New York"
+      "sourceUrl": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+      "dateLocation": "Jan 2, 2027 | Dhaka"
     },
     {
-      "headline": "Multiple Road Accidents Across India Leave 30 Dead on New Year's Day",
-      "brief": "At least 30 people were killed and 20 others injured in a series of severe road accidents across multiple Indian states on New Year's Eve and January 1, driven by dense fog, speeding, and hazardous weather.",
-      "category": "health",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/7-burnt-alive-in-andhra-pradesh-as-india-sees-30-road-deaths-on-1st-day-of-year/articleshow/137233264.cms",
-      "dateLocation": "January 2, 2027 | New Delhi"
+      "headline": "Pakistan Reports Heavy Casualties in Separate Clashes",
+      "brief": "Pakistani authorities announced that 45 militants and 23 soldiers were killed during two separate high-intensity clashes in the region. Security forces continue counter-militancy operations as border and internal security challenges persist.",
+      "category": "general",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+      "dateLocation": "Jan 2, 2027 | Islamabad"
     },
     {
-      "headline": "Maharashtra Cyber Police Arrests Student in Major SBI Data Theft Case",
-      "brief": "Maharashtra Cyber police have arrested a 20-year-old polytechnic student from Madhya Pradesh for allegedly operating a Telegram channel that circulated compromised customer data belonging to the State Bank of India.",
-      "category": "health",
-      "sourceUrl": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
-      "dateLocation": "January 2, 2027 | Mumbai"
+      "headline": "NSA Identifies Vulnerable Cryptographic Algorithms Amid Speculation",
+      "brief": "Following weeks of widespread industry speculation, the United States National Security Agency has officially identified specific vulnerable cryptographic algorithms. The announcement aims to prompt organizations worldwide to upgrade their security standards against advanced cyber threats.",
+      "category": "technology",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
+      "dateLocation": "Jan 2, 2027 | Washington"
+    },
+    {
+      "headline": "Italian Energy Giant A2A Suffers Cyberattack Utilizing AI Tools",
+      "brief": "Italian utility provider A2A reported that hackers leveraged artificial intelligence tools to breach company systems, compromising customer data including tax numbers and contact details. Digital channels remained offline for days as recovery efforts continued.",
+      "category": "technology",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/tech-news/italys-energy-giant-a2a-says-ai-tools-used-to-hack-into-companys-systems-website-and-app-continue-to-remain-down-since-past-7-days/articleshow/137238539.cms",
+      "dateLocation": "Jan 2, 2027 | Milan"
+    },
+    {
+      "headline": "Foreign Investment in Indian Bonds Jumps 65% in 2026",
+      "brief": "Foreign portfolio purchases of Indian bonds surged by 65% through 2026, driven by strong economic fundamentals and anticipated global index inclusions. Market analysts view broad index inclusion as a crucial catalyst for capital flows moving into 2027.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1N3aWYyekZJMlJINEhySzFoc2VwNXBVWjBKOTIzV0RrQlRVRnpVaDZRQkFNdUJtZUtPc2JjUHphQmxhM1VDQzlZQjNnSzF0ZlZUMWtkUTg4VjJxT3I3cUVqdTNobGZpakNKaE12bU93ejY3Szd5UWFxS1ZWd0ZWMTdROVdBV2R0RUwtU3BMLVA4YTV2cUVqMXpPWm1WV1dHR01lOFFrZURuQ1hYNXNWZjFWdG0?oc=5",
+      "dateLocation": "Jan 2, 2027 | Mumbai"
+    },
+    {
+      "headline": "RBI Receives $166 Billion Under Concessional Forex Swap Schemes",
+      "brief": "The Reserve Bank of India reported receiving $166.88 billion under its concessional forex swap schemes, successfully bolstering domestic liquidity and stabilizing foreign exchange reserves amid global financial market volatility.",
+      "category": "finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5",
+      "dateLocation": "Jan 2, 2027 | Mumbai"
+    },
+    {
+      "headline": "Maruti Suzuki Reports Minimal Inventory Following Supplier Fire",
+      "brief": "Automotive major Maruti Suzuki disclosed that its dealer inventory has dropped to just one day following a disruptive fire incident at a key component supplier. The company is working urgently to restore supply chain flows.",
+      "category": "business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
+      "dateLocation": "Jan 2, 2027 | New Delhi"
+    },
+    {
+      "headline": "Michael Schumacher Emerging from Long-Term Care, Report Says",
+      "brief": "A rare medical update regarding Formula One legend Michael Schumacher indicates he is no longer bedridden and is able to move around in a wheelchair. The racing icon has remained out of the public eye since his severe skiing accident in December 2013.",
+      "category": "sports",
+      "sourceUrl": "https://timesofindia.indiatimes.com/sports/racing/top-stories/no-longer-bedridden-rare-update-on-michael-schumachers-health-emerges-13-years-after-skiing-accident/articleshow/137237783.cms",
+      "dateLocation": "Jan 2, 2027 | Geneva"
     }
   ],
   "markets": [
     {
       "name": "NIFTY 50",
       "level": 25275.5,
-      "change": 196.79999999999927,
-      "changePct": 0.7847296709957026
+      "change": -34.400000000001455,
+      "changePct": -0.1359151952398131
     },
     {
       "name": "SENSEX",
       "level": 82228.83,
-      "change": 682.4300000000076,
-      "changePct": 0.8368609773086337
+      "change": -20.369999999995343,
+      "changePct": -0.024766198333838314
     },
     {
       "name": "USD/INR",
-      "level": 93.555,
-      "change": -0.024999999999991473,
-      "changePct": -0.026715110066244364
+      "level": 93.55,
+      "change": -0.030000000000001137,
+      "changePct": -0.032058132079505385
     },
     {
       "name": "GOLD",
@@ -170,15 +156,15 @@
     },
     {
       "name": "BTC",
-      "level": 47257.32,
-      "change": -2065.118000000002,
-      "changePct": -4.186974699020357
+      "level": 46971.03,
+      "change": -366.4100000000035,
+      "changePct": -0.7740384777884133
     },
     {
       "name": "ETH",
-      "level": 1550.32,
-      "change": -47.29520000000002,
-      "changePct": -2.9603624201872907
+      "level": 1534.96,
+      "change": -13.763300000000072,
+      "changePct": -0.8886868299844182
     }
   ]
 }
